@@ -36,8 +36,7 @@ exporting them as images or as code.
 Download `Kasane.zip` from the [latest release](../../releases/latest), unzip it and move
 `Kasane.app` to Applications. It needs macOS 26 on Apple silicon.
 
-The app is not notarised. The first time, right-click it and choose **Open**, or allow it under
-System Settings → Privacy & Security.
+The app is signed with a Developer ID and notarised by Apple, so it opens normally.
 
 ## Command line
 

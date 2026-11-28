@@ -17,10 +17,12 @@ TEAM=$(security find-identity -v -p codesigning | sed -n 's/.*"Developer ID Appl
 
 ./build-rust.sh
 xcodegen generate
-# Hardened runtime and a secure timestamp are what notarisation requires.
+# Hardened runtime and a secure timestamp are what notarisation requires. A plain `build` also adds
+# the debugging entitlement (get-task-allow), which Apple rejects, so that injection is turned off.
 xcodebuild -project Kasane.xcodeproj -scheme Kasane -configuration Release -derivedDataPath build \
     CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY="Developer ID Application" DEVELOPMENT_TEAM="$TEAM" \
-    ENABLE_HARDENED_RUNTIME=YES OTHER_CODE_SIGN_FLAGS=--timestamp build
+    ENABLE_HARDENED_RUNTIME=YES OTHER_CODE_SIGN_FLAGS=--timestamp \
+    CODE_SIGN_INJECT_BASE_ENTITLEMENTS=NO build
 codesign --verify --strict --deep "$APP"
 
 mkdir -p "$OUT"
