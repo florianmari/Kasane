@@ -3302,5 +3302,349 @@
 "english": "Lotus leaf green (dancheong)",
 "hex": "#2F5D45",
 "family": "korean"
+},
+{
+"id": "rose-mist",
+"name": "Rose mist",
+"native": "",
+"english": "Near-white wash, for light backgrounds",
+"hex": "#FEEAED",
+"family": "app"
+},
+{
+"id": "rose-soft",
+"name": "Rose soft",
+"native": "",
+"english": "Soft tint, for cards and highlights",
+"hex": "#FED0D6",
+"family": "app"
+},
+{
+"id": "rose-deep",
+"name": "Rose deep",
+"native": "",
+"english": "Deep tone, for dark mode",
+"hex": "#391D21",
+"family": "app"
+},
+{
+"id": "peach-mist",
+"name": "Peach mist",
+"native": "",
+"english": "Near-white wash, for light backgrounds",
+"hex": "#FEECE4",
+"family": "app"
+},
+{
+"id": "peach-soft",
+"name": "Peach soft",
+"native": "",
+"english": "Soft tint, for cards and highlights",
+"hex": "#FED3C0",
+"family": "app"
+},
+{
+"id": "peach-deep",
+"name": "Peach deep",
+"native": "",
+"english": "Deep tone, for dark mode",
+"hex": "#391F13",
+"family": "app"
+},
+{
+"id": "sand-mist",
+"name": "Sand mist",
+"native": "",
+"english": "Near-white wash, for light backgrounds",
+"hex": "#F9EEE0",
+"family": "app"
+},
+{
+"id": "sand-soft",
+"name": "Sand soft",
+"native": "",
+"english": "Soft tint, for cards and highlights",
+"hex": "#F4DAB6",
+"family": "app"
+},
+{
+"id": "sand-deep",
+"name": "Sand deep",
+"native": "",
+"english": "Deep tone, for dark mode",
+"hex": "#33230A",
+"family": "app"
+},
+{
+"id": "butter-mist",
+"name": "Butter mist",
+"native": "",
+"english": "Near-white wash, for light backgrounds",
+"hex": "#F4F1E0",
+"family": "app"
+},
+{
+"id": "butter-soft",
+"name": "Butter soft",
+"native": "",
+"english": "Soft tint, for cards and highlights",
+"hex": "#E7DFB6",
+"family": "app"
+},
+{
+"id": "butter-deep",
+"name": "Butter deep",
+"native": "",
+"english": "Deep tone, for dark mode",
+"hex": "#2C270A",
+"family": "app"
+},
+{
+"id": "lime-mist",
+"name": "Lime mist",
+"native": "",
+"english": "Near-white wash, for light backgrounds",
+"hex": "#EDF3E3",
+"family": "app"
+},
+{
+"id": "lime-soft",
+"name": "Lime soft",
+"native": "",
+"english": "Soft tint, for cards and highlights",
+"hex": "#D5E5BE",
+"family": "app"
+},
+{
+"id": "lime-deep",
+"name": "Lime deep",
+"native": "",
+"english": "Deep tone, for dark mode",
+"hex": "#212A10",
+"family": "app"
+},
+{
+"id": "mint-mist",
+"name": "Mint mist",
+"native": "",
+"english": "Near-white wash, for light backgrounds",
+"hex": "#E4F5EB",
+"family": "app"
+},
+{
+"id": "mint-soft",
+"name": "Mint soft",
+"native": "",
+"english": "Soft tint, for cards and highlights",
+"hex": "#C0EAD2",
+"family": "app"
+},
+{
+"id": "mint-deep",
+"name": "Mint deep",
+"native": "",
+"english": "Deep tone, for dark mode",
+"hex": "#0F2D1F",
+"family": "app"
+},
+{
+"id": "teal-mist",
+"name": "Teal mist",
+"native": "",
+"english": "Near-white wash, for light backgrounds",
+"hex": "#E0F5F5",
+"family": "app"
+},
+{
+"id": "teal-soft",
+"name": "Teal soft",
+"native": "",
+"english": "Soft tint, for cards and highlights",
+"hex": "#B4EAE9",
+"family": "app"
+},
+{
+"id": "teal-deep",
+"name": "Teal deep",
+"native": "",
+"english": "Deep tone, for dark mode",
+"hex": "#012D2D",
+"family": "app"
+},
+{
+"id": "sky-mist",
+"name": "Sky mist",
+"native": "",
+"english": "Near-white wash, for light backgrounds",
+"hex": "#E2F3FC",
+"family": "app"
+},
+{
+"id": "sky-soft",
+"name": "Sky soft",
+"native": "",
+"english": "Soft tint, for cards and highlights",
+"hex": "#BAE6FC",
+"family": "app"
+},
+{
+"id": "sky-deep",
+"name": "Sky deep",
+"native": "",
+"english": "Deep tone, for dark mode",
+"hex": "#0A2A38",
+"family": "app"
+},
+{
+"id": "blue-mist",
+"name": "Blue mist",
+"native": "",
+"english": "Near-white wash, for light backgrounds",
+"hex": "#E8F1FF",
+"family": "app"
+},
+{
+"id": "blue-soft",
+"name": "Blue soft",
+"native": "",
+"english": "Soft tint, for cards and highlights",
+"hex": "#CBE0FE",
+"family": "app"
+},
+{
+"id": "blue-deep",
+"name": "Blue deep",
+"native": "",
+"english": "Deep tone, for dark mode",
+"hex": "#18273C",
+"family": "app"
+},
+{
+"id": "iris-mist",
+"name": "Iris mist",
+"native": "",
+"english": "Near-white wash, for light backgrounds",
+"hex": "#EEEEFF",
+"family": "app"
+},
+{
+"id": "iris-soft",
+"name": "Iris soft",
+"native": "",
+"english": "Soft tint, for cards and highlights",
+"hex": "#DADAFF",
+"family": "app"
+},
+{
+"id": "iris-deep",
+"name": "Iris deep",
+"native": "",
+"english": "Deep tone, for dark mode",
+"hex": "#24233C",
+"family": "app"
+},
+{
+"id": "lilac-mist",
+"name": "Lilac mist",
+"native": "",
+"english": "Near-white wash, for light backgrounds",
+"hex": "#F6ECFB",
+"family": "app"
+},
+{
+"id": "lilac-soft",
+"name": "Lilac soft",
+"native": "",
+"english": "Soft tint, for cards and highlights",
+"hex": "#ECD4F8",
+"family": "app"
+},
+{
+"id": "lilac-deep",
+"name": "Lilac deep",
+"native": "",
+"english": "Deep tone, for dark mode",
+"hex": "#2F1F36",
+"family": "app"
+},
+{
+"id": "pink-mist",
+"name": "Pink mist",
+"native": "",
+"english": "Near-white wash, for light backgrounds",
+"hex": "#FCEBF3",
+"family": "app"
+},
+{
+"id": "pink-soft",
+"name": "Pink soft",
+"native": "",
+"english": "Soft tint, for cards and highlights",
+"hex": "#FAD0E6",
+"family": "app"
+},
+{
+"id": "pink-deep",
+"name": "Pink deep",
+"native": "",
+"english": "Deep tone, for dark mode",
+"hex": "#361D2B",
+"family": "app"
+},
+{
+"id": "paper",
+"name": "Paper",
+"native": "",
+"english": "Warm white",
+"hex": "#FBFAF7",
+"family": "app"
+},
+{
+"id": "cloud",
+"name": "Cloud",
+"native": "",
+"english": "Cool white",
+"hex": "#F4F7FB",
+"family": "app"
+},
+{
+"id": "fog",
+"name": "Fog",
+"native": "",
+"english": "Light grey",
+"hex": "#E2E5E8",
+"family": "app"
+},
+{
+"id": "stone",
+"name": "Stone",
+"native": "",
+"english": "Warm mid grey",
+"hex": "#A29E98",
+"family": "app"
+},
+{
+"id": "slate",
+"name": "Slate",
+"native": "",
+"english": "Cool dark grey",
+"hex": "#3B434D",
+"family": "app"
+},
+{
+"id": "graphite",
+"name": "Graphite",
+"native": "",
+"english": "Near black, cool",
+"hex": "#171B20",
+"family": "app"
+},
+{
+"id": "ink",
+"name": "Ink",
+"native": "",
+"english": "Black with a hint of blue",
+"hex": "#080B12",
+"family": "app"
 }
 ]

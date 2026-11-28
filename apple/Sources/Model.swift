@@ -2,7 +2,7 @@ import CoreGraphics
 import Observation
 import SwiftUI
 
-/// App state. Every pixel and every export comes from the Rust engine (gradient8-core).
+/// App state. Every pixel and every export comes from the Rust engine (kasane-core).
 @MainActor @Observable
 final class Model {
     let families = allFamilies()
@@ -11,10 +11,17 @@ final class Model {
     let sizes = allSizes()
     let thumbnails: [String: CGImage]
 
-    var spec: Spec
+    var spec: Spec {
+        didSet {
+            // A whole new set of colours (a preset, shades): fresh identities.
+            if spec.colors.count != stopIDs.count { stopIDs = spec.colors.map { _ in UUID() } }
+        }
+    }
+    /// One identity per colour stop, so the dots can animate in and out individually.
+    private(set) var stopIDs: [UUID] = []
     /// Index of the colour stop being edited.
     var stop = 0
-    var sizeName = "iphone-17-pro"
+    var sizeName = "iphone-18-pro"
     var customWidth = 2000
     var customHeight = 2000
     var format: Format = .png
@@ -27,7 +34,11 @@ final class Model {
     var closedFolders: Set<String>
 
     init() {
-        spec = presets[0]
+        // Start on the first preset of the first family, the folder that opens by default.
+        let (all, lead) = (presets, families.first?.id)
+        let first = all.first { $0.family == lead } ?? all[0]
+        spec = first
+        stopIDs = first.colors.map { _ in UUID() }
         closedFolders = Set(families.dropFirst().flatMap { ["presets/\($0.id)", "colours/\($0.id)"] })
         thumbnails = Dictionary(uniqueKeysWithValues: presets.compactMap { preset in
             Engine.image(preset, width: 96, height: 60).map { (preset.name, $0) }
@@ -88,21 +99,30 @@ final class Model {
     }
 
     func addStop() {
-        spec.colors.append(spec.colors.last ?? "#FFFFFF")
-        stop = spec.colors.count - 1
+        withAnimation(.bouncy(duration: 0.35)) {
+            stopIDs.append(UUID())
+            spec.colors.append(spec.colors.last ?? "#FFFFFF")
+            stop = spec.colors.count - 1
+        }
     }
 
     func removeStop() {
         guard spec.colors.count > 2, spec.colors.indices.contains(stop) else { return }
-        spec.colors.remove(at: stop)
-        stop = max(stop - 1, 0)
+        withAnimation(.bouncy(duration: 0.35)) {
+            stopIDs.remove(at: stop)
+            spec.colors.remove(at: stop)
+            stop = max(stop - 1, 0)
+        }
     }
 
     /// Replaces the stops with a light-to-dark ramp of the selected colour.
     func makeMono() {
         guard spec.colors.indices.contains(stop), let ramp = try? monoSpec(color: spec.colors[stop]) else { return }
-        spec.colors = ramp.colors
-        stop = 2
+        withAnimation(.bouncy(duration: 0.35)) {
+            stopIDs = ramp.colors.map { _ in UUID() }
+            spec.colors = ramp.colors
+            stop = 2
+        }
     }
 
     func shuffle() {
@@ -144,12 +164,17 @@ struct PreviewKey: Hashable {
 enum Engine {
     /// Renders with the Rust engine and wraps the RGBA bytes as an image.
     nonisolated static func image(_ spec: Spec, width: Int, height: Int) -> CGImage? {
-        guard let data = try? renderRgba(spec: spec, width: UInt32(width), height: UInt32(height)),
-              let provider = CGDataProvider(data: data as CFData) else { return nil }
+        guard let data = try? renderRgba(spec: spec, width: UInt32(width), height: UInt32(height)) else { return nil }
+        return image(rgba: data, width: width, height: height, alpha: false)
+    }
+
+    /// Straight RGBA8 bytes as an image; `alpha` keeps the fourth channel as transparency.
+    nonisolated static func image(rgba data: Data, width: Int, height: Int, alpha: Bool) -> CGImage? {
+        guard data.count == width * height * 4, let provider = CGDataProvider(data: data as CFData) else { return nil }
         return CGImage(
             width: width, height: height, bitsPerComponent: 8, bitsPerPixel: 32, bytesPerRow: width * 4,
             space: CGColorSpace(name: CGColorSpace.sRGB)!,
-            bitmapInfo: CGBitmapInfo(rawValue: CGImageAlphaInfo.noneSkipLast.rawValue),
+            bitmapInfo: CGBitmapInfo(rawValue: (alpha ? CGImageAlphaInfo.last : .noneSkipLast).rawValue),
             provider: provider, decode: nil, shouldInterpolate: true, intent: .defaultIntent)
     }
 }

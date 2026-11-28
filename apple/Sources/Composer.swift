@@ -38,7 +38,8 @@ struct Composer: View {
 
     private var stops: some View {
         HStack(spacing: 10) {
-            ForEach(Array(model.spec.colors.enumerated()), id: \.offset) { index, value in
+            ForEach(Array(zip(model.stopIDs, model.spec.colors).enumerated()), id: \.element.0) { index, pair in
+                let value = pair.1
                 let selected = index == model.stop
                 Button {
                     withAnimation(.bouncy(duration: 0.25)) { model.stop = index }
@@ -52,7 +53,19 @@ struct Composer: View {
                         .shadow(color: Color(gradient: value).opacity(selected ? 0.6 : 0), radius: 8)
                 }
                 .buttonStyle(.plain)
-                .help("Edit this colour")
+                .help("Click to edit, right-click for more")
+                .transition(.scale(scale: 0.2).combined(with: .opacity))
+                .contextMenu {
+                    Button("Make Shades of This Colour", systemImage: "circle.lefthalf.filled") {
+                        model.stop = index
+                        model.makeMono()
+                    }
+                    Button("Remove", systemImage: "trash", role: .destructive) {
+                        model.stop = index
+                        model.removeStop()
+                    }
+                    .disabled(model.spec.colors.count <= 2)
+                }
                 .popover(isPresented: Binding(get: { editing == index }, set: { if !$0 { editing = nil } }), arrowEdge: .top) {
                     StopEditor { editing = nil }
                 }
@@ -68,28 +81,12 @@ struct Composer: View {
 /// Edits the selected colour stop.
 private struct StopEditor: View {
     @Environment(Model.self) private var model
-    @Environment(\.self) private var environment
     let close: () -> Void
 
     var body: some View {
-        let value = model.spec.colors.indices.contains(model.stop) ? model.spec.colors[model.stop] : "#808080"
         VStack(alignment: .leading, spacing: 12) {
-            HStack(spacing: 10) {
-                ColorPicker("Colour", selection: Binding(
-                    get: { Color(gradient: value) },
-                    set: { model.paint($0.hex(in: environment)) }
-                ), supportsOpacity: false)
-                .labelsHidden()
-                Text((try? colorHex(color: value)) ?? value)
-                    .font(.system(size: 13).monospaced())
-                Spacer()
-                Button("Remove", systemImage: "trash", role: .destructive) {
-                    model.removeStop()
-                    close()
-                }
-                .disabled(model.spec.colors.count <= 2)
-            }
-            Text("Click the swatch for any colour, or pick a traditional one in the sidebar under Colours.")
+            ColourPicker()
+            Text("Traditional colours are in the sidebar under Colours.")
                 .font(.caption)
                 .foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
@@ -104,6 +101,11 @@ private struct StopEditor: View {
                 .font(.caption)
                 .foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
+            Button("Remove this colour", systemImage: "trash", role: .destructive) {
+                model.removeStop()
+                close()
+            }
+            .disabled(model.spec.colors.count <= 2)
         }
         .padding(16)
         .frame(width: 300)
@@ -144,6 +146,7 @@ private struct StyleKnobs: View {
         }
         .padding(16)
         .frame(width: 260)
+        .tint(Metrics.accent)
     }
 }
 
@@ -162,6 +165,7 @@ private struct GrainKnobs: View {
         }
         .padding(16)
         .frame(width: 260)
+        .tint(Metrics.accent)
     }
 }
 

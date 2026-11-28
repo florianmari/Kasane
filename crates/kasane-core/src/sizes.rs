@@ -11,6 +11,11 @@ pub const SIZES: &[(&str, u32, u32)] = &[
     ("iphone-air", 1260, 2736),
     ("iphone-17-pro", 1206, 2622),
     ("iphone-17-pro-max", 1320, 2868),
+    ("iphone-18-pro", 1206, 2622),
+    ("iphone-18-pro-max", 1320, 2868),
+    // the foldable: inner display unfolded, outer display folded
+    ("iphone-duo-open", 1878, 2670),
+    ("iphone-duo-closed", 1398, 2034),
     ("ipad-mini", 1488, 2266),
     ("ipad-11", 1640, 2360),
     ("ipad-air-13", 2048, 2732),
@@ -41,7 +46,7 @@ pub fn parse(s: &str) -> Result<(u32, u32), String> {
     if let Some(&(_, w, h)) = SIZES.iter().find(|(name, ..)| *name == s) {
         return Ok((w, h));
     }
-    let bad = || format!("'{s}' is not a size: use WIDTHxHEIGHT (e.g. 8000x8000) or a name from `gradient8 list sizes`");
+    let bad = || format!("'{s}' is not a size: use WIDTHxHEIGHT (e.g. 8000x8000) or a name from `kasane list sizes`");
     let (w, h) = s.split_once('x').ok_or_else(bad)?;
     match (w.parse::<u32>(), h.parse::<u32>()) {
         (Ok(w), Ok(h)) if w > 0 && h > 0 => Ok((w, h)),
@@ -56,6 +61,8 @@ mod tests {
     #[test]
     fn parses_names_and_dimensions() {
         assert_eq!(parse("iphone-17-pro"), Ok((1206, 2622)));
+        assert_eq!(parse("iphone-duo-open"), Ok((1878, 2670)));
+        assert_eq!(parse("iphone-duo-closed"), Ok((1398, 2034)));
         assert_eq!(parse("8000x8000"), Ok((8000, 8000)));
         assert_eq!(parse(" 4K "), Ok((3840, 2160)));
         for bad in ["", "big", "0x100", "100x", "100x-5", "1e3x10"] {

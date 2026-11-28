@@ -1,25 +1,27 @@
 # Generate the Xcode project with `xcodegen` (run ./build-rust.sh first).
-name: Gradient8
+name: Kasane
 options:
-  bundleIdPrefix: app.gradient8
+  bundleIdPrefix: app.kasane
   deploymentTarget:
     macOS: "26.0"
   createIntermediateGroups: true
 targets:
-  Gradient8:
+  Kasane:
     type: application
     platform: macOS
     sources:
       - Sources
-      - path: Generated/gradient8_core.swift
+      - Assets.xcassets
+      - path: Generated/kasane_core.swift
         group: Generated
     dependencies:
-      - framework: Gradient8Core.xcframework
+      - framework: KasaneCore.xcframework
         embed: false
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: app.gradient8.Gradient8
+        PRODUCT_BUNDLE_IDENTIFIER: app.kasane.Kasane
         GENERATE_INFOPLIST_FILE: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.graphics-design
         MARKETING_VERSION: "0.1.0"
         CURRENT_PROJECT_VERSION: "1"

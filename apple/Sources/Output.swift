@@ -25,7 +25,8 @@ struct OutputButtons: View {
                 .popover(isPresented: $sizing, arrowEdge: .top) { SizePanel() }
 
                 Button("Export", systemImage: "square.and.arrow.up") { exporting = true }
-                    .buttonStyle(.glassProminent)
+                    .buttonStyle(.glass)
+                    .fontWeight(.semibold)
                     .keyboardShortcut("e", modifiers: .command)
                     .help("Export this gradient (⌘E)")
                     .popover(isPresented: $exporting, arrowEdge: .top) { ExportPanel { exporting = false } }
@@ -119,7 +120,7 @@ private struct ExportPanel: View {
         (.svg, "SVG", "Vector, scales freely"),
         (.css, "CSS", "Code for the web"),
         (.swift, "SwiftUI", "Code for Apple apps"),
-        (.json, "JSON", "Gradient8 preset"),
+        (.json, "JSON", "Kasane preset"),
     ]
 
     var body: some View {
@@ -171,7 +172,8 @@ private struct ExportPanel: View {
                 }
                 Spacer()
                 Button("Save…", systemImage: "arrow.down.circle") { save() }
-                    .buttonStyle(.glassProminent)
+                    .buttonStyle(.glass)
+                    .fontWeight(.semibold)
                     .keyboardShortcut(.defaultAction)
             }
             .controlSize(.large)

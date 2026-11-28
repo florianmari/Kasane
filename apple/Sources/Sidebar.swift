@@ -141,7 +141,7 @@ private struct Folder<Rows: View>: View {
         } label: {
             Image(systemName: open ? "folder.fill" : "folder")
                 .font(.system(size: 14))
-                .foregroundStyle(.tint)
+                .foregroundStyle(Metrics.accent)
                 .frame(width: 22)
             Text(title).font(.system(size: 13, weight: .semibold)).lineLimit(1)
             Image(systemName: "chevron.right")

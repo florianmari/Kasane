@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct Gradient8App: App {
+struct KasaneApp: App {
     @State private var model = Model()
 
     var body: some Scene {
@@ -127,6 +127,9 @@ enum Metrics {
     static let card: CGFloat = window - inset
     static let sidebar: CGFloat = 236
     static let header: CGFloat = 52
+    /// A quiet warm sand instead of system blue, for folders, sliders and toggles.
+    /// Applied where needed, not app-wide: as a global tint it floods every glass button.
+    static let accent = Color(red: 0.87, green: 0.77, blue: 0.66)
     /// Surfaces arrive without bounce.
     static let arrive = Animation.timingCurve(0.2, 0.8, 0.2, 1, duration: 0.22)
 }

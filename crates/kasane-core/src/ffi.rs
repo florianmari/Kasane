@@ -86,6 +86,41 @@ pub fn color_hex(color: String) -> Result<String, GradientError> {
     Ok(crate::color::to_hex(crate::resolve(&color)?))
 }
 
+#[derive(uniffi::Record)]
+pub struct Oklch {
+    /// 0..1
+    pub lightness: f32,
+    /// About 0..0.37 within sRGB.
+    pub chroma: f32,
+    /// Degrees, 0..360.
+    pub hue: f32,
+}
+
+/// A palette id or #RRGGBB as OKLCH.
+#[uniffi::export]
+pub fn color_oklch(color: String) -> Result<Oklch, GradientError> {
+    let [lightness, chroma, hue] = crate::color::to_lch(crate::resolve(&color)?);
+    Ok(Oklch { lightness, chroma, hue })
+}
+
+/// OKLCH as #RRGGBB; chroma sRGB cannot show is reduced until it fits.
+#[uniffi::export]
+pub fn oklch_hex(lightness: f32, chroma: f32, hue: f32) -> String {
+    crate::color::to_hex(crate::color::from_lch([lightness, chroma, hue]))
+}
+
+/// Straight RGBA8, `size * size * 4` bytes: every hue and chroma at one lightness, for a picker.
+#[uniffi::export]
+pub fn oklch_disc(lightness: f32, size: u32) -> Vec<u8> {
+    crate::color::lch_disc(lightness, size)
+}
+
+/// The chroma at the rim of `oklch_disc`.
+#[uniffi::export]
+pub fn oklch_disc_chroma() -> f32 {
+    crate::color::DISC_CHROMA
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;

@@ -246,7 +246,7 @@ mod tests {
 
     #[test]
     fn image_files_are_written_and_decode_back() {
-        let dir = std::env::temp_dir().join(format!("gradient8-test-{}", std::process::id()));
+        let dir = std::env::temp_dir().join(format!("kasane-test-{}", std::process::id()));
         std::fs::create_dir_all(&dir).unwrap();
         let s = spec(Style::Linear);
         let expected = render(&s, 40, 30).unwrap();

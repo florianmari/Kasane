@@ -1,11 +1,11 @@
 use clap::{Args, Parser, Subcommand};
-use gradient8_core::export::{Format, export};
-use gradient8_core::{Pattern, Spec, Style, hash01, mono, palette, parse_enum, presets, sizes};
+use kasane_core::export::{Format, export};
+use kasane_core::{Pattern, Spec, Style, hash01, mono, palette, parse_enum, presets, sizes};
 use std::path::PathBuf;
 use std::process::ExitCode;
 
 #[derive(Parser)]
-#[command(name = "gradient8", about = "Generate gradients from traditional Japanese colours, at any size")]
+#[command(name = "kasane", about = "Generate gradients from traditional and app colour collections, at any size")]
 struct Cli {
     #[command(subcommand)]
     command: Command,
@@ -31,7 +31,7 @@ struct Render {
     /// Every built-in preset
     #[arg(long)]
     all: bool,
-    /// With --all, only this family: japanese, wada or korean
+    /// With --all, only this family: app, japanese, wada or korean
     #[arg(long)]
     family: Option<String>,
     /// A gradient JSON file, as written by `--format json` (repeatable)
@@ -113,13 +113,13 @@ fn run(r: Render) -> Result<(), String> {
     let mut specs: Vec<Spec> = Vec::new();
     for name in &r.preset {
         let found = presets().iter().find(|p| &p.name == name);
-        specs.push(found.cloned().ok_or(format!("no preset named '{name}' (see `gradient8 list presets`)"))?);
+        specs.push(found.cloned().ok_or(format!("no preset named '{name}' (see `kasane list presets`)"))?);
     }
     if r.all {
         if let Some(f) = &r.family
-            && !gradient8_core::FAMILIES.iter().any(|(id, _)| id == f)
+            && !kasane_core::FAMILIES.iter().any(|(id, _)| id == f)
         {
-            return Err(format!("no family named '{f}': use japanese, wada or korean"));
+            return Err(format!("no family named '{f}': use app, japanese, wada or korean"));
         }
         specs.extend(presets().iter().filter(|p| r.family.as_ref().is_none_or(|f| &p.family == f)).cloned());
     }
@@ -220,7 +220,7 @@ mod tests {
         for i in 0..50 {
             let s = random(7, i);
             assert_eq!(s, random(7, i));
-            gradient8_core::render(&s, 8, 8).unwrap();
+            kasane_core::render(&s, 8, 8).unwrap();
         }
         assert_ne!(random(7, 0).colors, random(8, 0).colors);
     }

@@ -1,4 +1,4 @@
-//! Gradient8 render core: a `Spec` describes a gradient, `render` turns it into pixels.
+//! Kasane render core: a `Spec` describes a gradient, `render` turns it into pixels.
 
 pub mod color;
 pub mod export;
@@ -106,7 +106,7 @@ pub struct PaletteColor {
 }
 
 /// The collections of colours and presets, as (id, title), in display order. Sources: data/NOTICE.md.
-pub const FAMILIES: &[(&str, &str)] = &[("japanese", "Japanese"), ("wada", "Sanzo Wada"), ("korean", "Korean")];
+pub const FAMILIES: &[(&str, &str)] = &[("app", "App"), ("japanese", "Japanese"), ("wada", "Sanzo Wada"), ("korean", "Korean")];
 
 /// Every built-in colour, all families.
 pub fn palette() -> &'static [PaletteColor] {

@@ -4131,5 +4131,332 @@
   "pattern": "bayer4",
   "angle": 135,
   "family": "korean"
+ },
+ {
+  "name": "first-light",
+  "style": "linear",
+  "colors": [
+   "paper",
+   "peach-mist",
+   "rose-mist"
+  ],
+  "angle": 160,
+  "family": "app"
+ },
+ {
+  "name": "clean-sky",
+  "style": "linear",
+  "colors": [
+   "cloud",
+   "sky-mist",
+   "blue-mist"
+  ],
+  "family": "app"
+ },
+ {
+  "name": "fresh-mint",
+  "style": "linear",
+  "colors": [
+   "paper",
+   "mint-mist",
+   "teal-mist"
+  ],
+  "angle": 150,
+  "family": "app"
+ },
+ {
+  "name": "warm-paper",
+  "style": "linear",
+  "colors": [
+   "paper",
+   "sand-mist",
+   "butter-mist"
+  ],
+  "family": "app"
+ },
+ {
+  "name": "quiet-lilac",
+  "style": "linear",
+  "colors": [
+   "cloud",
+   "lilac-mist",
+   "iris-mist"
+  ],
+  "angle": 200,
+  "family": "app"
+ },
+ {
+  "name": "soft-blush",
+  "style": "linear",
+  "colors": [
+   "rose-mist",
+   "pink-soft"
+  ],
+  "angle": 135,
+  "family": "app"
+ },
+ {
+  "name": "glass-blue",
+  "style": "linear",
+  "colors": [
+   "sky-mist",
+   "sky-soft",
+   "blue-soft"
+  ],
+  "family": "app"
+ },
+ {
+  "name": "oat-milk",
+  "style": "linear",
+  "colors": [
+   "paper",
+   "sand-mist",
+   "sand-soft"
+  ],
+  "angle": 170,
+  "family": "app"
+ },
+ {
+  "name": "fog-bank",
+  "style": "linear",
+  "colors": [
+   "cloud",
+   "fog"
+  ],
+  "family": "app"
+ },
+ {
+  "name": "pastel-air",
+  "style": "air",
+  "colors": [
+   "peach-soft",
+   "pink-soft",
+   "lilac-soft",
+   "sky-mist"
+  ],
+  "softness": 0.34,
+  "seed": 3,
+  "family": "app"
+ },
+ {
+  "name": "sea-glass",
+  "style": "air",
+  "colors": [
+   "mint-soft",
+   "teal-soft",
+   "sky-soft",
+   "paper"
+  ],
+  "softness": 0.36,
+  "seed": 11,
+  "family": "app"
+ },
+ {
+  "name": "sorbet",
+  "style": "air",
+  "colors": [
+   "butter-soft",
+   "peach-soft",
+   "rose-soft",
+   "paper"
+  ],
+  "softness": 0.34,
+  "seed": 7,
+  "family": "app"
+ },
+ {
+  "name": "iris-air",
+  "style": "air",
+  "colors": [
+   "iris-soft",
+   "blue-soft",
+   "lilac-mist",
+   "cloud"
+  ],
+  "softness": 0.36,
+  "seed": 5,
+  "family": "app"
+ },
+ {
+  "name": "meadow",
+  "style": "air",
+  "colors": [
+   "lime-soft",
+   "mint-soft",
+   "butter-mist",
+   "paper"
+  ],
+  "softness": 0.38,
+  "seed": 14,
+  "family": "app"
+ },
+ {
+  "name": "candy-floss",
+  "style": "air",
+  "colors": [
+   "pink-soft",
+   "sky-soft",
+   "lilac-soft",
+   "cloud"
+  ],
+  "softness": 0.32,
+  "seed": 22,
+  "family": "app"
+ },
+ {
+  "name": "spotlight",
+  "style": "radial",
+  "colors": [
+   "paper",
+   "cloud",
+   "fog"
+  ],
+  "center_y": 0.3,
+  "family": "app"
+ },
+ {
+  "name": "warm-glow",
+  "style": "radial",
+  "colors": [
+   "butter-mist",
+   "peach-mist",
+   "rose-mist"
+  ],
+  "center_y": 0.2,
+  "family": "app"
+ },
+ {
+  "name": "midnight",
+  "style": "linear",
+  "colors": [
+   "ink",
+   "blue-deep"
+  ],
+  "family": "app"
+ },
+ {
+  "name": "deep-space",
+  "style": "linear",
+  "colors": [
+   "ink",
+   "iris-deep",
+   "lilac-deep"
+  ],
+  "angle": 160,
+  "family": "app"
+ },
+ {
+  "name": "forest-night",
+  "style": "linear",
+  "colors": [
+   "ink",
+   "teal-deep",
+   "mint-deep"
+  ],
+  "family": "app"
+ },
+ {
+  "name": "ember",
+  "style": "linear",
+  "colors": [
+   "ink",
+   "rose-deep",
+   "peach-deep"
+  ],
+  "angle": 200,
+  "family": "app"
+ },
+ {
+  "name": "graphite",
+  "style": "linear",
+  "colors": [
+   "ink",
+   "graphite",
+   "slate"
+  ],
+  "family": "app"
+ },
+ {
+  "name": "aurora",
+  "style": "air",
+  "colors": [
+   "ink",
+   "teal-deep",
+   "iris-deep",
+   "mint-deep"
+  ],
+  "softness": 0.32,
+  "seed": 9,
+  "family": "app"
+ },
+ {
+  "name": "nebula",
+  "style": "air",
+  "colors": [
+   "ink",
+   "lilac-deep",
+   "blue-deep",
+   "pink-deep"
+  ],
+  "softness": 0.32,
+  "seed": 4,
+  "family": "app"
+ },
+ {
+  "name": "deep-sea",
+  "style": "air",
+  "colors": [
+   "ink",
+   "blue-deep",
+   "teal-deep",
+   "sky-deep"
+  ],
+  "softness": 0.36,
+  "seed": 16,
+  "family": "app"
+ },
+ {
+  "name": "dusk-glow",
+  "style": "radial",
+  "colors": [
+   "rose-deep",
+   "iris-deep",
+   "ink"
+  ],
+  "center_y": 1.0,
+  "family": "app"
+ },
+ {
+  "name": "stage-light",
+  "style": "radial",
+  "colors": [
+   "slate",
+   "graphite",
+   "ink"
+  ],
+  "center_y": 0.0,
+  "family": "app"
+ },
+ {
+  "name": "dither-paper",
+  "style": "dither",
+  "colors": [
+   "paper",
+   "fog"
+  ],
+  "pattern": "bayer4",
+  "cells": 200,
+  "family": "app"
+ },
+ {
+  "name": "dither-ink",
+  "style": "dither",
+  "colors": [
+   "ink",
+   "slate"
+  ],
+  "pattern": "bayer8",
+  "cells": 200,
+  "family": "app"
  }
 ]

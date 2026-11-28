@@ -1,5 +1,8 @@
 # Data sources
 
+- **App colours** (`family: app`): our own. Twelve hues in three strengths (a near-white wash, a soft
+  tint, a deep tone for dark mode) plus neutrals, generated at even steps in OKLCH. The presets are
+  our own compositions.
 - **Japanese traditional colours** (`family: japanese` in `colors.json`): names and values from
   Wikipedia, "Traditional colors of Japan" (CC BY-SA 4.0). The Japanese presets are our own selection.
 - **Korean traditional colours** (`family: korean`): the obangsaek, ogansaek and dancheong pigment
