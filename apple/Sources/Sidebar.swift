@@ -24,13 +24,9 @@ struct Sidebar: View {
             }
             .padding(.leading, 94)
             .frame(height: Metrics.header)
-            Picker("Section", selection: $model.showingColours) {
-                Text("Presets").tag(false)
-                Text("Colours").tag(true)
-            }
-            .pickerStyle(.segmented)
-            .labelsHidden()
-            .padding(.horizontal, Metrics.inset)
+
+            GlassSegments(options: [(false, "Presets"), (true, "Colours")], selection: $model.showingColours, fills: true)
+                .padding(.horizontal, Metrics.inset)
 
             if model.showingColours {
                 HStack(spacing: 6) {
@@ -38,21 +34,28 @@ struct Sidebar: View {
                     TextField("Search \(model.palette.count) colours", text: $model.search).textFieldStyle(.plain)
                 }
                 .font(.system(size: 12))
-                .padding(.horizontal, 10)
-                .frame(height: 28)
-                .background(.white.opacity(0.07), in: .rect(cornerRadius: 8, style: .continuous))
+                .padding(.horizontal, 12)
+                .frame(height: 30)
+                .background(.white.opacity(0.07), in: .capsule)
                 .padding(.horizontal, Metrics.inset)
             }
 
             ScrollView {
                 LazyVStack(spacing: 5) {
-                    if model.showingColours {
-                        ForEach(matches, id: \.id) { color in
-                            ColourRow(color: color)
-                        }
-                    } else {
-                        ForEach(model.presets, id: \.name) { preset in
-                            PresetRow(preset: preset)
+                    ForEach(model.families, id: \.id) { family in
+                        if model.showingColours {
+                            let colors = matches(in: family)
+                            // While searching, every folder with a match is open.
+                            if !colors.isEmpty {
+                                Folder(key: "colours/\(family.id)", title: family.title, count: colors.count, forcedOpen: searching) {
+                                    ForEach(colors, id: \.id) { ColourRow(color: $0) }
+                                }
+                            }
+                        } else {
+                            let presets = model.presets.filter { $0.family == family.id }
+                            Folder(key: "presets/\(family.id)", title: family.title, count: presets.count, forcedOpen: false) {
+                                ForEach(presets, id: \.name) { PresetRow(preset: $0) }
+                            }
                         }
                     }
                 }
@@ -63,10 +66,97 @@ struct Sidebar: View {
         }
     }
 
-    private var matches: [PaletteColor] {
+    private var searching: Bool { !model.search.trimmingCharacters(in: .whitespaces).isEmpty }
+
+    private func matches(in family: Family) -> [PaletteColor] {
         let q = model.search.trimmingCharacters(in: .whitespaces).lowercased()
-        guard !q.isEmpty else { return model.palette }
-        return model.palette.filter { "\($0.id) \($0.romaji) \($0.english) \($0.kanji) \($0.hex)".lowercased().contains(q) }
+        return model.palette.filter { color in
+            color.family == family.id && (q.isEmpty || "\(color.id) \(color.name) \(color.english) \(color.native) \(color.hex)".lowercased().contains(q))
+        }
+    }
+}
+
+/// A rounded glass selector: the chosen segment is a lighter capsule that slides between options.
+struct GlassSegments<Value: Hashable>: View {
+    let options: [(value: Value, title: String)]
+    @Binding var selection: Value
+    /// Stretch to the available width, each segment equal.
+    var fills = false
+    /// Inside a bar that is already glass, draw a plain track instead of glass on glass.
+    var onGlass = false
+    @Namespace private var thumb
+
+    var body: some View {
+        let track = HStack(spacing: 2) {
+            ForEach(options, id: \.value) { option in
+                let selected = option.value == selection
+                Button {
+                    withAnimation(.snappy(duration: 0.22)) { selection = option.value }
+                } label: {
+                    Text(option.title)
+                        .font(.system(size: 12, weight: selected ? .semibold : .regular))
+                        .foregroundStyle(.white.opacity(selected ? 1 : 0.7))
+                        .padding(.horizontal, 14)
+                        .frame(maxWidth: fills ? .infinity : nil)
+                        .frame(height: 26)
+                        .background {
+                            if selected {
+                                Capsule()
+                                    .fill(.white.opacity(0.18))
+                                    .overlay(Capsule().strokeBorder(.white.opacity(0.14)))
+                                    .shadow(color: .black.opacity(0.14), radius: 4, y: 1)
+                                    .matchedGeometryEffect(id: "thumb", in: thumb)
+                            }
+                        }
+                        .contentShape(.capsule)
+                }
+                .buttonStyle(.plain)
+                .accessibilityAddTraits(selected ? .isSelected : [])
+            }
+        }
+        .padding(3)
+        if onGlass {
+            track.background(.white.opacity(0.07), in: .capsule)
+        } else {
+            track.glassEffect(.regular, in: .capsule)
+        }
+    }
+}
+
+/// A collapsible group of rows: a family of presets or colours.
+private struct Folder<Rows: View>: View {
+    @Environment(Model.self) private var model
+    let key: String
+    let title: String
+    let count: Int
+    let forcedOpen: Bool
+    @ViewBuilder let rows: Rows
+
+    var body: some View {
+        let open = forcedOpen || !model.closedFolders.contains(key)
+        RowButton {
+            withAnimation(Metrics.arrive) {
+                if model.closedFolders.contains(key) { model.closedFolders.remove(key) } else { model.closedFolders.insert(key) }
+            }
+        } label: {
+            Image(systemName: open ? "folder.fill" : "folder")
+                .font(.system(size: 14))
+                .foregroundStyle(.tint)
+                .frame(width: 22)
+            Text(title).font(.system(size: 13, weight: .semibold)).lineLimit(1)
+            Image(systemName: "chevron.right")
+                .font(.system(size: 9, weight: .bold))
+                .foregroundStyle(.secondary)
+                .rotationEffect(.degrees(open ? 90 : 0))
+            Spacer(minLength: 0)
+            Text("\(count)")
+                .font(.system(size: 11).monospacedDigit())
+                .foregroundStyle(.tertiary)
+                .fixedSize()
+        }
+        if open {
+            rows
+        }
     }
 }
 
@@ -134,20 +224,20 @@ private struct ColourRow: View {
     var body: some View {
         RowButton {
             model.paint(color.id)
-            model.status = "\(color.kanji) · \(color.romaji) · \(color.english)"
+            model.status = [color.native, color.name, color.english].filter { !$0.isEmpty }.joined(separator: " · ")
         } label: {
             RoundedRectangle(cornerRadius: 6, style: .continuous)
                 .fill(Color(gradient: color.hex))
                 .frame(width: 22, height: 22)
                 .overlay(RoundedRectangle(cornerRadius: 6, style: .continuous).strokeBorder(.white.opacity(0.14)))
-            Text(color.romaji)
+            Text(color.name)
                 .font(.system(size: 13))
                 .lineLimit(1)
             Spacer(minLength: 4)
-            Text(color.kanji)
+            Text(color.native)
                 .font(.system(size: 12))
                 .foregroundStyle(.tertiary)
         }
-        .help("\(color.english) · \(color.hex)")
+        .help([color.english, color.hex].filter { !$0.isEmpty }.joined(separator: " · "))
     }
 }

@@ -23,7 +23,7 @@ struct Stage: View {
                 artwork
                     .padding(.horizontal, 40)
                     .padding(.top, 6)
-                    .padding(.bottom, 22)
+                    .padding(.bottom, 18)
                 Composer()
                     .padding([.horizontal, .bottom], 18)
             }

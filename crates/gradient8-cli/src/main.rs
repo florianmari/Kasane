@@ -31,6 +31,9 @@ struct Render {
     /// Every built-in preset
     #[arg(long)]
     all: bool,
+    /// With --all, only this family: japanese, wada or korean
+    #[arg(long)]
+    family: Option<String>,
     /// A gradient JSON file, as written by `--format json` (repeatable)
     #[arg(long)]
     spec: Vec<PathBuf>,
@@ -98,8 +101,8 @@ fn main() -> ExitCode {
 
 fn list(what: &str) -> Result<(), String> {
     match what {
-        "presets" => presets().iter().for_each(|p| println!("{:<16} {:<7} {}", p.name, format!("{:?}", p.style).to_lowercase(), p.colors.join(" "))),
-        "colors" | "colours" => palette().iter().for_each(|c| println!("{:<22} {}  {}  {}", c.id, c.hex, c.kanji, c.english)),
+        "presets" => presets().iter().for_each(|p| println!("{:<16} {:<9} {:<7} {}", p.name, p.family, format!("{:?}", p.style).to_lowercase(), p.colors.join(" "))),
+        "colors" | "colours" => palette().iter().for_each(|c| println!("{:<26} {:<9} {}  {}  {}", c.id, c.family, c.hex, c.native, c.english)),
         "sizes" => sizes::SIZES.iter().for_each(|(n, w, h)| println!("{n:<20} {w}x{h}")),
         _ => return Err(format!("cannot list '{what}': use presets, colors or sizes")),
     }
@@ -113,7 +116,12 @@ fn run(r: Render) -> Result<(), String> {
         specs.push(found.cloned().ok_or(format!("no preset named '{name}' (see `gradient8 list presets`)"))?);
     }
     if r.all {
-        specs.extend(presets().iter().cloned());
+        if let Some(f) = &r.family
+            && !gradient8_core::FAMILIES.iter().any(|(id, _)| id == f)
+        {
+            return Err(format!("no family named '{f}': use japanese, wada or korean"));
+        }
+        specs.extend(presets().iter().filter(|p| r.family.as_ref().is_none_or(|f| &p.family == f)).cloned());
     }
     for path in &r.spec {
         let text = std::fs::read_to_string(path).map_err(|e| format!("{}: {e}", path.display()))?;

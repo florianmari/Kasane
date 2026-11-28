@@ -6,7 +6,8 @@
    "sakura-iro",
    "akebono-iro",
    "fuji-iro"
-  ]
+  ],
+  "family": "japanese"
  },
  {
   "name": "sakura",
@@ -15,7 +16,8 @@
    "shironeri",
    "sakura-iro",
    "momo-iro"
-  ]
+  ],
+  "family": "japanese"
  },
  {
   "name": "kobai",
@@ -25,7 +27,8 @@
    "kobai-iro",
    "nakabeni"
   ],
-  "angle": 160
+  "angle": 160,
+  "family": "japanese"
  },
  {
   "name": "fuji-dana",
@@ -34,7 +37,8 @@
    "fuji-iro",
    "fujimurasaki",
    "kikyo-iro"
-  ]
+  ],
+  "family": "japanese"
  },
  {
   "name": "wakatake",
@@ -44,7 +48,8 @@
    "wakatake-iro",
    "aotake-iro"
   ],
-  "angle": 200
+  "angle": 200,
+  "family": "japanese"
  },
  {
   "name": "matsu",
@@ -54,7 +59,8 @@
    "mo-egi",
    "matsuba-iro",
    "chitosemidori"
-  ]
+  ],
+  "family": "japanese"
  },
  {
   "name": "natsu-umi",
@@ -64,7 +70,8 @@
    "asagi-iro",
    "hanada",
    "kon"
-  ]
+  ],
+  "family": "japanese"
  },
  {
   "name": "ai-zome",
@@ -77,7 +84,8 @@
    "ai-iro",
    "kon"
   ],
-  "angle": 90
+  "angle": 90,
+  "family": "japanese"
  },
  {
   "name": "yuyake",
@@ -88,7 +96,8 @@
    "shu-iro",
    "kanzo-iro",
    "yamabuki-iro"
-  ]
+  ],
+  "family": "japanese"
  },
  {
   "name": "momiji",
@@ -100,7 +109,8 @@
    "benihi",
    "ebicha"
   ],
-  "angle": 135
+  "angle": 135,
+  "family": "japanese"
  },
  {
   "name": "kaki",
@@ -110,7 +120,8 @@
    "araigaki",
    "terigaki",
    "kakishibu-iro"
-  ]
+  ],
+  "family": "japanese"
  },
  {
   "name": "yoake",
@@ -121,7 +132,8 @@
    "fuji-iro",
    "akebono-iro",
    "tamago-iro"
-  ]
+  ],
+  "family": "japanese"
  },
  {
   "name": "fuyu-zora",
@@ -131,7 +143,8 @@
    "minatonezumi",
    "ainezumi",
    "tetsu-iro"
-  ]
+  ],
+  "family": "japanese"
  },
  {
   "name": "yuki",
@@ -141,7 +154,8 @@
    "shironezumi",
    "ginnezumi"
   ],
-  "angle": 160
+  "angle": 160,
+  "family": "japanese"
  },
  {
   "name": "sumi",
@@ -152,7 +166,8 @@
    "sunezumi",
    "sumi-iro",
    "kokushoku"
-  ]
+  ],
+  "family": "japanese"
  },
  {
   "name": "murasaki",
@@ -162,7 +177,8 @@
    "hashita-iro",
    "murasaki",
    "kokimurasaki"
-  ]
+  ],
+  "family": "japanese"
  },
  {
   "name": "beni",
@@ -173,7 +189,8 @@
    "akabeni",
    "enji-iro"
   ],
-  "angle": 135
+  "angle": 135,
+  "family": "japanese"
  },
  {
   "name": "cha",
@@ -183,7 +200,8 @@
    "kincha",
    "kabacha",
    "kogecha"
-  ]
+  ],
+  "family": "japanese"
  },
  {
   "name": "rikyu",
@@ -193,7 +211,8 @@
    "rikyucha",
    "rikyunezumi"
   ],
-  "angle": 45
+  "angle": 45,
+  "family": "japanese"
  },
  {
   "name": "koke-niwa",
@@ -203,7 +222,8 @@
    "koke-iro",
    "miru-iro",
    "sensaicha"
-  ]
+  ],
+  "family": "japanese"
  },
  {
   "name": "ruri",
@@ -213,7 +233,8 @@
    "gunjo-iro",
    "ruri-iro",
    "rurikon"
-  ]
+  ],
+  "family": "japanese"
  },
  {
   "name": "kikyo",
@@ -223,7 +244,8 @@
    "kikyo-iro",
    "konkikyo"
   ],
-  "angle": 200
+  "angle": 200,
+  "family": "japanese"
  },
  {
   "name": "ayame",
@@ -233,7 +255,8 @@
    "ayame-iro",
    "kakitsubata"
   ],
-  "angle": 135
+  "angle": 135,
+  "family": "japanese"
  },
  {
   "name": "botan",
@@ -242,7 +265,8 @@
    "sakura-iro",
    "botan",
    "umemurasaki"
-  ]
+  ],
+  "family": "japanese"
  },
  {
   "name": "tasogare",
@@ -253,7 +277,8 @@
    "shion-iro",
    "benikakehana-iro",
    "kanzo-iro"
-  ]
+  ],
+  "family": "japanese"
  },
  {
   "name": "seiji",
@@ -263,7 +288,8 @@
    "seiji-iro",
    "sabiseiji"
   ],
-  "angle": 120
+  "angle": 120,
+  "family": "japanese"
  },
  {
   "name": "kohaku",
@@ -272,7 +298,8 @@
    "tamago-iro",
    "kohaku-iro",
    "kitsune-iro"
-  ]
+  ],
+  "family": "japanese"
  },
  {
   "name": "yamabuki",
@@ -283,7 +310,8 @@
    "yamabuki-iro",
    "ukon-iro"
   ],
-  "angle": 150
+  "angle": 150,
+  "family": "japanese"
  },
  {
   "name": "hinode",
@@ -294,7 +322,8 @@
    "enji-iro",
    "kachi-iro"
   ],
-  "center_y": 1.0
+  "center_y": 1.0,
+  "family": "japanese"
  },
  {
   "name": "tsuki",
@@ -305,7 +334,8 @@
    "kon",
    "kachi-iro"
   ],
-  "center_y": 0.35
+  "center_y": 0.35,
+  "family": "japanese"
  },
  {
   "name": "hotaru",
@@ -316,7 +346,8 @@
    "tetsu-iro",
    "kokushoku"
   ],
-  "center_y": 0.6
+  "center_y": 0.6,
+  "family": "japanese"
  },
  {
   "name": "chochin",
@@ -326,7 +357,8 @@
    "kanzo-iro",
    "benihi",
    "kurotobi"
-  ]
+  ],
+  "family": "japanese"
  },
  {
   "name": "kasumi",
@@ -338,7 +370,8 @@
    "shironeri"
   ],
   "softness": 0.3,
-  "seed": 3
+  "seed": 3,
+  "family": "japanese"
  },
  {
   "name": "asagiri",
@@ -350,7 +383,8 @@
    "usu-iro"
   ],
   "softness": 0.35,
-  "seed": 8
+  "seed": 8,
+  "family": "japanese"
  },
  {
   "name": "ajisai",
@@ -363,7 +397,8 @@
    "benifuji"
   ],
   "softness": 0.25,
-  "seed": 5
+  "seed": 5,
+  "family": "japanese"
  },
  {
   "name": "hanabi",
@@ -376,7 +411,8 @@
    "kachi-iro"
   ],
   "softness": 0.22,
-  "seed": 12
+  "seed": 12,
+  "family": "japanese"
  },
  {
   "name": "shinryoku",
@@ -388,7 +424,8 @@
    "byakuroku"
   ],
   "softness": 0.3,
-  "seed": 21
+  "seed": 21,
+  "family": "japanese"
  },
  {
   "name": "yugure",
@@ -400,7 +437,8 @@
    "kanzo-iro"
   ],
   "softness": 0.3,
-  "seed": 4
+  "seed": 4,
+  "family": "japanese"
  },
  {
   "name": "umi-no-soko",
@@ -412,7 +450,8 @@
    "kachi-iro"
   ],
   "softness": 0.28,
-  "seed": 9
+  "seed": 9,
+  "family": "japanese"
  },
  {
   "name": "dither-ai",
@@ -421,7 +460,8 @@
    "shironeri",
    "ai-iro"
   ],
-  "pattern": "bayer4"
+  "pattern": "bayer4",
+  "family": "japanese"
  },
  {
   "name": "dither-sumi",
@@ -431,7 +471,8 @@
    "kokushoku"
   ],
   "pattern": "bayer8",
-  "angle": 135
+  "angle": 135,
+  "family": "japanese"
  },
  {
   "name": "dither-shu",
@@ -441,7 +482,8 @@
    "shu-iro"
   ],
   "pattern": "dot",
-  "cells": 120
+  "cells": 120,
+  "family": "japanese"
  },
  {
   "name": "dither-matsu",
@@ -450,7 +492,8 @@
    "byakuroku",
    "chitosemidori"
   ],
-  "pattern": "lines"
+  "pattern": "lines",
+  "family": "japanese"
  },
  {
   "name": "dither-kon",
@@ -460,7 +503,8 @@
    "kon"
   ],
   "pattern": "noise",
-  "cells": 240
+  "cells": 240,
+  "family": "japanese"
  },
  {
   "name": "dither-beni",
@@ -470,6 +514,3622 @@
    "enji-iro"
   ],
   "pattern": "bayer2",
-  "angle": 90
+  "angle": 90,
+  "family": "japanese"
+ },
+ {
+  "name": "wada-001",
+  "style": "linear",
+  "colors": [
+   "english-red",
+   "cerulian-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-002",
+  "style": "linear",
+  "colors": [
+   "yellow-orange",
+   "dark-tyrian-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-003",
+  "style": "linear",
+  "colors": [
+   "pale-lemon-yellow",
+   "raw-sienna"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-004",
+  "style": "linear",
+  "colors": [
+   "isabella-color",
+   "red-violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-005",
+  "style": "linear",
+  "colors": [
+   "cossack-green",
+   "vandar-poel-s-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-006",
+  "style": "linear",
+  "colors": [
+   "grenadine-pink",
+   "deep-indigo"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-007",
+  "style": "linear",
+  "colors": [
+   "glaucous-green",
+   "orange"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-008",
+  "style": "linear",
+  "colors": [
+   "grayish-lavender-a",
+   "cinnamon-rufous"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-009",
+  "style": "linear",
+  "colors": [
+   "dull-blue-violet",
+   "violet-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-010",
+  "style": "linear",
+  "colors": [
+   "cinnamon-rufous",
+   "dark-citrine"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-011",
+  "style": "linear",
+  "colors": [
+   "ivory-buff",
+   "mineral-gray"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-012",
+  "style": "linear",
+  "colors": [
+   "isabella-color",
+   "green-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-013",
+  "style": "linear",
+  "colors": [
+   "raw-sienna",
+   "veronia-purple"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-014",
+  "style": "linear",
+  "colors": [
+   "naples-yellow",
+   "spinel-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-015",
+  "style": "linear",
+  "colors": [
+   "grayish-lavender-a",
+   "benzol-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-016",
+  "style": "linear",
+  "colors": [
+   "pale-king-s-blue",
+   "vandyke-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-017",
+  "style": "linear",
+  "colors": [
+   "sea-green",
+   "eugenia-red-b"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-018",
+  "style": "linear",
+  "colors": [
+   "fawn",
+   "dusky-madder-violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-019",
+  "style": "linear",
+  "colors": [
+   "night-green",
+   "mars-brown-tobacco"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-020",
+  "style": "linear",
+  "colors": [
+   "calamine-blue",
+   "laelia-pink"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-021",
+  "style": "linear",
+  "colors": [
+   "grenadine-pink",
+   "sea-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-022",
+  "style": "linear",
+  "colors": [
+   "yellow",
+   "deep-lyons-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-023",
+  "style": "linear",
+  "colors": [
+   "cinnamon-buff",
+   "light-mauve"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-024",
+  "style": "linear",
+  "colors": [
+   "veronia-purple",
+   "sepia"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-025",
+  "style": "linear",
+  "colors": [
+   "nile-blue",
+   "etruscan-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-026",
+  "style": "linear",
+  "colors": [
+   "golden-yellow",
+   "pale-raw-umber"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-027",
+  "style": "linear",
+  "colors": [
+   "corinthian-pink",
+   "slate-color"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-028",
+  "style": "linear",
+  "colors": [
+   "madder-brown",
+   "deep-indigo"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-029",
+  "style": "linear",
+  "colors": [
+   "salvia-blue",
+   "krongbergs-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-030",
+  "style": "linear",
+  "colors": [
+   "mineral-gray",
+   "pompeian-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-031",
+  "style": "linear",
+  "colors": [
+   "pale-lemon-yellow",
+   "red-orange"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-032",
+  "style": "linear",
+  "colors": [
+   "night-green",
+   "ochraceous-salmon"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-033",
+  "style": "linear",
+  "colors": [
+   "raw-sienna",
+   "slate-color"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-034",
+  "style": "linear",
+  "colors": [
+   "neutral-gray",
+   "eosine-pink"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-035",
+  "style": "linear",
+  "colors": [
+   "light-brown-drab",
+   "carmine-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-036",
+  "style": "linear",
+  "colors": [
+   "turquoise-green",
+   "sulphine-yellow"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-037",
+  "style": "linear",
+  "colors": [
+   "brick-red",
+   "red-violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-038",
+  "style": "linear",
+  "colors": [
+   "diamine-green",
+   "deep-lyons-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-039",
+  "style": "linear",
+  "colors": [
+   "carmine",
+   "helvetia-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-040",
+  "style": "linear",
+  "colors": [
+   "citron-yellow",
+   "vinaceous-tawny"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-041",
+  "style": "linear",
+  "colors": [
+   "calamine-blue",
+   "dark-citrine"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-042",
+  "style": "linear",
+  "colors": [
+   "yellow-ocher",
+   "violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-043",
+  "style": "linear",
+  "colors": [
+   "corinthian-pink",
+   "aconite-violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-044",
+  "style": "linear",
+  "colors": [
+   "light-porcelain-green",
+   "olympic-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-045",
+  "style": "linear",
+  "colors": [
+   "lemon-yellow",
+   "seashell-pink"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-046",
+  "style": "linear",
+  "colors": [
+   "orange",
+   "black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-047",
+  "style": "linear",
+  "colors": [
+   "grayish-lavender-b",
+   "etruscan-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-048",
+  "style": "linear",
+  "colors": [
+   "rosolanc-purple",
+   "helvetia-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-049",
+  "style": "linear",
+  "colors": [
+   "pale-king-s-blue",
+   "blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-050",
+  "style": "linear",
+  "colors": [
+   "ivory-buff",
+   "dusky-madder-violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-051",
+  "style": "linear",
+  "colors": [
+   "blue",
+   "carmine-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-052",
+  "style": "linear",
+  "colors": [
+   "sulpher-yellow",
+   "black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-053",
+  "style": "linear",
+  "colors": [
+   "yellow-orange",
+   "dusky-madder-violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-054",
+  "style": "linear",
+  "colors": [
+   "light-glaucous-blue",
+   "benzol-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-055",
+  "style": "linear",
+  "colors": [
+   "white",
+   "old-rose"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-056",
+  "style": "linear",
+  "colors": [
+   "grayish-lavender-b",
+   "violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-057",
+  "style": "linear",
+  "colors": [
+   "taupe-brown",
+   "slate-color"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-058",
+  "style": "linear",
+  "colors": [
+   "sea-green",
+   "hay-s-russet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-059",
+  "style": "linear",
+  "colors": [
+   "eosine-pink",
+   "citrine"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-060",
+  "style": "linear",
+  "colors": [
+   "pale-lemon-yellow",
+   "dark-tyrian-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-061",
+  "style": "linear",
+  "colors": [
+   "light-green-yellow",
+   "cotinga-purple"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-062",
+  "style": "linear",
+  "colors": [
+   "yellow",
+   "black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-063",
+  "style": "linear",
+  "colors": [
+   "cerulian-blue",
+   "vistoris-lake"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-064",
+  "style": "linear",
+  "colors": [
+   "aconite-violet",
+   "dark-soft-violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-065",
+  "style": "linear",
+  "colors": [
+   "calamine-blue",
+   "sulphine-yellow"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-066",
+  "style": "linear",
+  "colors": [
+   "olive-ocher",
+   "olive-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-067",
+  "style": "linear",
+  "colors": [
+   "olympic-blue",
+   "dark-tyrian-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-068",
+  "style": "linear",
+  "colors": [
+   "yellow",
+   "light-brown-drab"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-069",
+  "style": "linear",
+  "colors": [
+   "warm-gray",
+   "black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-070",
+  "style": "linear",
+  "colors": [
+   "raw-sienna",
+   "lincoln-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-071",
+  "style": "linear",
+  "colors": [
+   "ochraceous-salmon",
+   "pompeian-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-072",
+  "style": "linear",
+  "colors": [
+   "sulpher-yellow",
+   "pale-king-s-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-073",
+  "style": "linear",
+  "colors": [
+   "rainette-green",
+   "pale-raw-umber"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-074",
+  "style": "linear",
+  "colors": [
+   "turquoise-green",
+   "green-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-075",
+  "style": "linear",
+  "colors": [
+   "pale-king-s-blue",
+   "violet-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-076",
+  "style": "linear",
+  "colors": [
+   "pale-lemon-yellow",
+   "warm-gray"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-077",
+  "style": "linear",
+  "colors": [
+   "eugenia-red-b",
+   "vandar-poel-s-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-078",
+  "style": "linear",
+  "colors": [
+   "pinkish-cinnamon",
+   "venice-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-079",
+  "style": "linear",
+  "colors": [
+   "green-blue",
+   "madder-brown"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-080",
+  "style": "linear",
+  "colors": [
+   "sulpher-yellow",
+   "light-mauve"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-081",
+  "style": "linear",
+  "colors": [
+   "golden-yellow",
+   "warm-gray"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-082",
+  "style": "linear",
+  "colors": [
+   "hay-s-russet",
+   "dusky-madder-violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-083",
+  "style": "linear",
+  "colors": [
+   "olive-buff",
+   "violet-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-084",
+  "style": "linear",
+  "colors": [
+   "seashell-pink",
+   "deep-slate-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-085",
+  "style": "linear",
+  "colors": [
+   "vinaceous-tawny",
+   "antwarp-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-086",
+  "style": "linear",
+  "colors": [
+   "sea-green",
+   "raw-sienna"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-087",
+  "style": "linear",
+  "colors": [
+   "corinthian-pink",
+   "citron-yellow"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-088",
+  "style": "linear",
+  "colors": [
+   "seashell-pink",
+   "blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-089",
+  "style": "linear",
+  "colors": [
+   "yellow-orange",
+   "violet-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-090",
+  "style": "linear",
+  "colors": [
+   "eosine-pink",
+   "aconite-violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-091",
+  "style": "linear",
+  "colors": [
+   "orange-rufous",
+   "vistoris-lake"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-092",
+  "style": "linear",
+  "colors": [
+   "coral-red",
+   "benzol-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-093",
+  "style": "linear",
+  "colors": [
+   "light-glaucous-blue",
+   "citrine"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-094",
+  "style": "linear",
+  "colors": [
+   "ivory-buff",
+   "dusky-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-095",
+  "style": "linear",
+  "colors": [
+   "hay-s-russet",
+   "dull-violet-black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-096",
+  "style": "linear",
+  "colors": [
+   "yellow-ocher",
+   "olive"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-097",
+  "style": "linear",
+  "colors": [
+   "corinthian-pink",
+   "etruscan-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-098",
+  "style": "linear",
+  "colors": [
+   "violet-blue",
+   "madder-brown"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-099",
+  "style": "linear",
+  "colors": [
+   "pale-lemon-yellow",
+   "cerulian-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-100",
+  "style": "linear",
+  "colors": [
+   "buffy-citrine",
+   "dull-blue-violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-101",
+  "style": "linear",
+  "colors": [
+   "cameo-pink",
+   "deep-lyons-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-102",
+  "style": "linear",
+  "colors": [
+   "ivory-buff",
+   "orange-rufous"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-103",
+  "style": "linear",
+  "colors": [
+   "cinnamon-rufous",
+   "dusky-madder-violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-104",
+  "style": "linear",
+  "colors": [
+   "sulpher-yellow",
+   "carmine-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-105",
+  "style": "linear",
+  "colors": [
+   "cameo-pink",
+   "chromium-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-106",
+  "style": "linear",
+  "colors": [
+   "antwarp-blue",
+   "dull-violet-black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-107",
+  "style": "linear",
+  "colors": [
+   "apricot-yellow",
+   "light-grayish-olive"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-108",
+  "style": "linear",
+  "colors": [
+   "eosine-pink",
+   "brick-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-109",
+  "style": "linear",
+  "colors": [
+   "pale-lemon-yellow",
+   "blackish-olive"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-110",
+  "style": "linear",
+  "colors": [
+   "brown",
+   "vandyke-brown"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-111",
+  "style": "linear",
+  "colors": [
+   "pale-lemon-yellow",
+   "yellow-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-112",
+  "style": "linear",
+  "colors": [
+   "grenadine-pink",
+   "black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-113",
+  "style": "linear",
+  "colors": [
+   "seashell-pink",
+   "vandyke-brown"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-114",
+  "style": "linear",
+  "colors": [
+   "orange-yellow",
+   "antwarp-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-115",
+  "style": "linear",
+  "colors": [
+   "naples-yellow",
+   "peach-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-116",
+  "style": "linear",
+  "colors": [
+   "cameo-pink",
+   "blue-violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-117",
+  "style": "linear",
+  "colors": [
+   "carmine",
+   "black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-118",
+  "style": "linear",
+  "colors": [
+   "yellow-ocher",
+   "vandyke-brown"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-119",
+  "style": "linear",
+  "colors": [
+   "light-glaucous-blue",
+   "dark-tyrian-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-120",
+  "style": "linear",
+  "colors": [
+   "cameo-pink",
+   "pompeian-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-121",
+  "style": "linear",
+  "colors": [
+   "ochraceous-salmon",
+   "lincoln-green",
+   "brown"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-122",
+  "style": "linear",
+  "colors": [
+   "cream-yellow",
+   "benzol-green",
+   "carmine"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-123",
+  "style": "linear",
+  "colors": [
+   "lemon-yellow",
+   "coral-red",
+   "taupe-brown"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-124",
+  "style": "linear",
+  "colors": [
+   "yellow-ocher",
+   "olive-yellow",
+   "pale-burnt-lake"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-125",
+  "style": "linear",
+  "colors": [
+   "fawn",
+   "cerulian-blue",
+   "violet-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-126",
+  "style": "linear",
+  "colors": [
+   "ivory-buff",
+   "yellow-ocher",
+   "deep-lyons-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-127",
+  "style": "linear",
+  "colors": [
+   "cinnamon-buff",
+   "pistachio-green",
+   "dark-soft-violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-128",
+  "style": "linear",
+  "colors": [
+   "corinthian-pink",
+   "venice-green",
+   "light-mauve"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-129",
+  "style": "linear",
+  "colors": [
+   "apricot-yellow",
+   "salvia-blue",
+   "khaki"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-130",
+  "style": "linear",
+  "colors": [
+   "raw-sienna",
+   "carmine-red",
+   "violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-131",
+  "style": "linear",
+  "colors": [
+   "english-red",
+   "raw-sienna",
+   "peacock-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-132",
+  "style": "linear",
+  "colors": [
+   "sulpher-yellow",
+   "golden-yellow",
+   "citrine"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-133",
+  "style": "linear",
+  "colors": [
+   "citrine",
+   "sea-green",
+   "vandyke-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-134",
+  "style": "linear",
+  "colors": [
+   "eosine-pink",
+   "light-mauve",
+   "red-violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-135",
+  "style": "linear",
+  "colors": [
+   "sulpher-yellow",
+   "salvia-blue",
+   "cossack-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-136",
+  "style": "linear",
+  "colors": [
+   "dull-viridian-green",
+   "scarlet",
+   "red-violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-137",
+  "style": "linear",
+  "colors": [
+   "cinnamon-buff",
+   "pistachio-green",
+   "etruscan-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-138",
+  "style": "linear",
+  "colors": [
+   "lemon-yellow",
+   "golden-yellow",
+   "venice-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-139",
+  "style": "linear",
+  "colors": [
+   "neutral-gray",
+   "salvia-blue",
+   "deep-indigo"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-140",
+  "style": "linear",
+  "colors": [
+   "golden-yellow",
+   "antwarp-blue",
+   "slate-color"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-141",
+  "style": "linear",
+  "colors": [
+   "yellow-green",
+   "orange",
+   "dark-tyrian-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-142",
+  "style": "linear",
+  "colors": [
+   "salvia-blue",
+   "sulphine-yellow",
+   "hydrangea-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-143",
+  "style": "linear",
+  "colors": [
+   "warm-gray",
+   "lilac",
+   "blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-144",
+  "style": "linear",
+  "colors": [
+   "orange",
+   "rosolanc-purple",
+   "black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-145",
+  "style": "linear",
+  "colors": [
+   "citron-yellow",
+   "brown",
+   "dull-violet-black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-146",
+  "style": "linear",
+  "colors": [
+   "khaki",
+   "diamine-green",
+   "deep-grayish-olive"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-147",
+  "style": "linear",
+  "colors": [
+   "turquoise-green",
+   "spinel-red",
+   "vandyke-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-148",
+  "style": "linear",
+  "colors": [
+   "orange-yellow",
+   "olive-ocher",
+   "cerulian-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-149",
+  "style": "linear",
+  "colors": [
+   "olive-ocher",
+   "orange",
+   "deep-slate-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-150",
+  "style": "linear",
+  "colors": [
+   "seashell-pink",
+   "glaucous-green",
+   "citron-yellow"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-151",
+  "style": "linear",
+  "colors": [
+   "sulpher-yellow",
+   "yellow-orange",
+   "vandar-poel-s-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-152",
+  "style": "linear",
+  "colors": [
+   "light-glaucous-blue",
+   "etruscan-red",
+   "hay-s-russet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-153",
+  "style": "linear",
+  "colors": [
+   "orange-yellow",
+   "citron-yellow",
+   "eosine-pink"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-154",
+  "style": "linear",
+  "colors": [
+   "yellow",
+   "carmine",
+   "blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-155",
+  "style": "linear",
+  "colors": [
+   "jasper-red",
+   "benzol-green",
+   "deep-indigo"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-156",
+  "style": "linear",
+  "colors": [
+   "cobalt-green",
+   "olive-ocher",
+   "violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-157",
+  "style": "linear",
+  "colors": [
+   "olive-ocher",
+   "olympic-blue",
+   "pansy-purple"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-158",
+  "style": "linear",
+  "colors": [
+   "lemon-yellow",
+   "night-green",
+   "cinnamon-rufous"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-159",
+  "style": "linear",
+  "colors": [
+   "calamine-blue",
+   "grayish-lavender-a",
+   "khaki"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-160",
+  "style": "linear",
+  "colors": [
+   "sulphine-yellow",
+   "dark-medici-blue",
+   "pale-raw-umber"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-161",
+  "style": "linear",
+  "colors": [
+   "pinkish-cinnamon",
+   "helvetia-blue",
+   "brown"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-162",
+  "style": "linear",
+  "colors": [
+   "rainette-green",
+   "lilac",
+   "old-rose"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-163",
+  "style": "linear",
+  "colors": [
+   "apricot-yellow",
+   "turquoise-green",
+   "antwarp-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-164",
+  "style": "linear",
+  "colors": [
+   "orange-yellow",
+   "red-orange",
+   "violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-165",
+  "style": "linear",
+  "colors": [
+   "cameo-pink",
+   "spinel-red",
+   "vistoris-lake"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-166",
+  "style": "linear",
+  "colors": [
+   "naples-yellow",
+   "grenadine-pink",
+   "deep-slate-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-167",
+  "style": "linear",
+  "colors": [
+   "pale-king-s-blue",
+   "ecru",
+   "vandar-poel-s-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-168",
+  "style": "linear",
+  "colors": [
+   "lemon-yellow",
+   "veronia-purple",
+   "vandar-poel-s-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-169",
+  "style": "linear",
+  "colors": [
+   "pale-lemon-yellow",
+   "corinthian-pink",
+   "warm-gray"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-170",
+  "style": "linear",
+  "colors": [
+   "orange-yellow",
+   "rosolanc-purple",
+   "red-violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-171",
+  "style": "linear",
+  "colors": [
+   "glaucous-green",
+   "yellow-orange",
+   "pale-burnt-lake"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-172",
+  "style": "linear",
+  "colors": [
+   "cinnamon-rufous",
+   "antwarp-blue",
+   "red-violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-173",
+  "style": "linear",
+  "colors": [
+   "lemon-yellow",
+   "turquoise-green",
+   "madder-brown"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-174",
+  "style": "linear",
+  "colors": [
+   "corinthian-pink",
+   "grayish-lavender-b",
+   "taupe-brown"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-175",
+  "style": "linear",
+  "colors": [
+   "olive-buff",
+   "pinkish-cinnamon",
+   "blue-violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-176",
+  "style": "linear",
+  "colors": [
+   "seashell-pink",
+   "hermosa-pink",
+   "calamine-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-177",
+  "style": "linear",
+  "colors": [
+   "grayish-lavender-a",
+   "buffy-citrine",
+   "pale-burnt-lake"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-178",
+  "style": "linear",
+  "colors": [
+   "ivory-buff",
+   "light-glaucous-blue",
+   "green-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-179",
+  "style": "linear",
+  "colors": [
+   "golden-yellow",
+   "red-orange",
+   "deep-lyons-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-180",
+  "style": "linear",
+  "colors": [
+   "cinnamon-buff",
+   "neutral-gray",
+   "light-mauve"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-181",
+  "style": "linear",
+  "colors": [
+   "carmine-red",
+   "violet",
+   "cotinga-purple"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-182",
+  "style": "linear",
+  "colors": [
+   "raw-sienna",
+   "vandyke-brown",
+   "deep-indigo"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-183",
+  "style": "linear",
+  "colors": [
+   "deep-violet-plumbeous",
+   "veronia-purple",
+   "red-violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-184",
+  "style": "linear",
+  "colors": [
+   "ivory-buff",
+   "spinel-red",
+   "light-grayish-olive"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-185",
+  "style": "linear",
+  "colors": [
+   "pale-lemon-yellow",
+   "light-brown-drab",
+   "etruscan-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-186",
+  "style": "linear",
+  "colors": [
+   "ochraceous-salmon",
+   "blue",
+   "hay-s-russet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-187",
+  "style": "linear",
+  "colors": [
+   "grayish-lavender-b",
+   "aconite-violet",
+   "helvetia-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-188",
+  "style": "linear",
+  "colors": [
+   "cobalt-green",
+   "salvia-blue",
+   "rainette-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-189",
+  "style": "linear",
+  "colors": [
+   "lemon-yellow",
+   "venice-green",
+   "deep-slate-olive"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-190",
+  "style": "linear",
+  "colors": [
+   "ivory-buff",
+   "english-red",
+   "black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-191",
+  "style": "linear",
+  "colors": [
+   "yellow-ocher",
+   "light-brown-drab",
+   "blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-192",
+  "style": "linear",
+  "colors": [
+   "cream-yellow",
+   "deep-violet-plumbeous",
+   "vandyke-brown"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-193",
+  "style": "linear",
+  "colors": [
+   "naples-yellow",
+   "grenadine-pink",
+   "light-porcelain-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-194",
+  "style": "linear",
+  "colors": [
+   "seashell-pink",
+   "jasper-red",
+   "olympic-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-195",
+  "style": "linear",
+  "colors": [
+   "pale-lemon-yellow",
+   "neutral-gray",
+   "spinel-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-196",
+  "style": "linear",
+  "colors": [
+   "pale-king-s-blue",
+   "citron-yellow",
+   "blue-violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-197",
+  "style": "linear",
+  "colors": [
+   "neutral-gray",
+   "eosine-pink",
+   "dark-soft-violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-198",
+  "style": "linear",
+  "colors": [
+   "apricot-yellow",
+   "green",
+   "burnt-sienna"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-199",
+  "style": "linear",
+  "colors": [
+   "light-brownish-olive",
+   "ochre-red",
+   "deep-lyons-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-200",
+  "style": "linear",
+  "colors": [
+   "olive-buff",
+   "chromium-green",
+   "carmine-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-201",
+  "style": "linear",
+  "colors": [
+   "cobalt-green",
+   "grenadine-pink",
+   "olive"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-202",
+  "style": "linear",
+  "colors": [
+   "turquoise-green",
+   "cobalt-green",
+   "slate-color"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-203",
+  "style": "linear",
+  "colors": [
+   "pale-lemon-yellow",
+   "vinaceous-cinnamon",
+   "lincoln-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-204",
+  "style": "linear",
+  "colors": [
+   "light-glaucous-blue",
+   "cinnamon-rufous",
+   "rosolanc-purple"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-205",
+  "style": "linear",
+  "colors": [
+   "vinaceous-cinnamon",
+   "violet",
+   "pale-burnt-lake"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-206",
+  "style": "linear",
+  "colors": [
+   "corinthian-pink",
+   "golden-yellow",
+   "cinnamon-rufous"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-207",
+  "style": "linear",
+  "colors": [
+   "glaucous-green",
+   "sudan-brown",
+   "black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-208",
+  "style": "linear",
+  "colors": [
+   "sulpher-yellow",
+   "green-blue",
+   "antwarp-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-209",
+  "style": "linear",
+  "colors": [
+   "ivory-buff",
+   "yellow-orange",
+   "salvia-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-210",
+  "style": "linear",
+  "colors": [
+   "lemon-yellow",
+   "cinnamon-buff",
+   "lincoln-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-211",
+  "style": "linear",
+  "colors": [
+   "apricot-orange",
+   "olive-yellow",
+   "deep-indigo"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-212",
+  "style": "linear",
+  "colors": [
+   "salvia-blue",
+   "orange-citrine",
+   "pompeian-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-213",
+  "style": "linear",
+  "colors": [
+   "apricot-yellow",
+   "pale-king-s-blue",
+   "vinaceous-cinnamon"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-214",
+  "style": "linear",
+  "colors": [
+   "ivory-buff",
+   "sudan-brown",
+   "violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-215",
+  "style": "linear",
+  "colors": [
+   "cream-yellow",
+   "eupatorium-purple",
+   "blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-216",
+  "style": "linear",
+  "colors": [
+   "green",
+   "jasper-red",
+   "black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-217",
+  "style": "linear",
+  "colors": [
+   "ochraceous-salmon",
+   "diamine-green",
+   "pale-burnt-lake"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-218",
+  "style": "linear",
+  "colors": [
+   "grayish-lavender-a",
+   "deep-violet-plumbeous",
+   "helvetia-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-219",
+  "style": "linear",
+  "colors": [
+   "chromium-green",
+   "jasper-red",
+   "dusky-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-220",
+  "style": "linear",
+  "colors": [
+   "ochraceous-salmon",
+   "aconite-violet",
+   "pomegranite-purple"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-221",
+  "style": "linear",
+  "colors": [
+   "neutral-gray",
+   "carmine-red",
+   "black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-222",
+  "style": "linear",
+  "colors": [
+   "yellow-ocher",
+   "yellow-orange",
+   "orange-rufous"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-223",
+  "style": "linear",
+  "colors": [
+   "turquoise-green",
+   "ochraceous-salmon",
+   "light-brown-drab"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-224",
+  "style": "linear",
+  "colors": [
+   "spinel-red",
+   "dark-medici-blue",
+   "taupe-brown"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-225",
+  "style": "linear",
+  "colors": [
+   "carmine",
+   "dark-slate-purple",
+   "dusky-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-226",
+  "style": "linear",
+  "colors": [
+   "cream-yellow",
+   "vistoris-lake",
+   "violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-227",
+  "style": "linear",
+  "colors": [
+   "hermosa-pink",
+   "light-glaucous-blue",
+   "cerulian-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-228",
+  "style": "linear",
+  "colors": [
+   "pale-lemon-yellow",
+   "neutral-gray",
+   "carmine-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-229",
+  "style": "linear",
+  "colors": [
+   "neutral-gray",
+   "golden-yellow",
+   "deep-slate-olive"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-230",
+  "style": "linear",
+  "colors": [
+   "turquoise-green",
+   "cobalt-green",
+   "grenadine-pink"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-231",
+  "style": "linear",
+  "colors": [
+   "cameo-pink",
+   "olympic-blue",
+   "hay-s-russet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-232",
+  "style": "linear",
+  "colors": [
+   "pinkish-cinnamon",
+   "carmine",
+   "deep-indigo"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-233",
+  "style": "linear",
+  "colors": [
+   "buffy-citrine",
+   "carmine-red",
+   "violet-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-234",
+  "style": "linear",
+  "colors": [
+   "cinnamon-buff",
+   "pale-king-s-blue",
+   "pale-raw-umber"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-235",
+  "style": "linear",
+  "colors": [
+   "ivory-buff",
+   "yellow-orange",
+   "grayish-lavender-b"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-236",
+  "style": "linear",
+  "colors": [
+   "khaki",
+   "purple-drab",
+   "deep-lyons-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-237",
+  "style": "linear",
+  "colors": [
+   "salvia-blue",
+   "carmine-red",
+   "madder-brown"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-238",
+  "style": "linear",
+  "colors": [
+   "ochraceous-salmon",
+   "warm-gray",
+   "cotinga-purple"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-239",
+  "style": "linear",
+  "colors": [
+   "glaucous-green",
+   "pyrite-yellow",
+   "light-brown-drab"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-240",
+  "style": "linear",
+  "colors": [
+   "yellow",
+   "fresh-color",
+   "cerulian-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-241",
+  "style": "linear",
+  "colors": [
+   "pale-lemon-yellow",
+   "isabella-color",
+   "red-orange",
+   "dark-medici-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-242",
+  "style": "linear",
+  "colors": [
+   "eosine-pink",
+   "burnt-sienna",
+   "diamine-green",
+   "black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-243",
+  "style": "linear",
+  "colors": [
+   "ivory-buff",
+   "raw-sienna",
+   "olive-green",
+   "slate-color"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-244",
+  "style": "linear",
+  "colors": [
+   "light-brown-drab",
+   "vinaceous-tawny",
+   "andover-green",
+   "antwarp-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-245",
+  "style": "linear",
+  "colors": [
+   "oil-green",
+   "carmine-red",
+   "slate-color",
+   "dark-tyrian-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-246",
+  "style": "linear",
+  "colors": [
+   "sulpher-yellow",
+   "cinnamon-buff",
+   "corinthian-pink",
+   "brick-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-247",
+  "style": "linear",
+  "colors": [
+   "apricot-yellow",
+   "raw-sienna",
+   "benzol-green",
+   "deep-lyons-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-248",
+  "style": "linear",
+  "colors": [
+   "grayish-lavender-a",
+   "eosine-pink",
+   "khaki",
+   "dark-slate-purple"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-249",
+  "style": "linear",
+  "colors": [
+   "olive-ocher",
+   "ecru",
+   "dark-medici-blue",
+   "hay-s-russet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-250",
+  "style": "linear",
+  "colors": [
+   "nile-blue",
+   "pyrite-yellow",
+   "sea-green",
+   "peach-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-251",
+  "style": "linear",
+  "colors": [
+   "yellow",
+   "diamine-green",
+   "red",
+   "slate-color"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-252",
+  "style": "linear",
+  "colors": [
+   "sulphine-yellow",
+   "raw-sienna",
+   "eugenia-red-b",
+   "green-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-253",
+  "style": "linear",
+  "colors": [
+   "lemon-yellow",
+   "apricot-orange",
+   "slate-color",
+   "cotinga-purple"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-254",
+  "style": "linear",
+  "colors": [
+   "sulpher-yellow",
+   "corinthian-pink",
+   "laelia-pink",
+   "olive"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-255",
+  "style": "linear",
+  "colors": [
+   "calamine-blue",
+   "pyrite-yellow",
+   "raw-sienna",
+   "black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-256",
+  "style": "linear",
+  "colors": [
+   "vinaceous-cinnamon",
+   "orange",
+   "dull-viridian-green",
+   "black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-257",
+  "style": "linear",
+  "colors": [
+   "orange-yellow",
+   "aconite-violet",
+   "spectrum-red",
+   "blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-258",
+  "style": "linear",
+  "colors": [
+   "pinkish-cinnamon",
+   "olive",
+   "antwarp-blue",
+   "pale-burnt-lake"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-259",
+  "style": "linear",
+  "colors": [
+   "lemon-yellow",
+   "warm-gray",
+   "green-blue",
+   "helvetia-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-260",
+  "style": "linear",
+  "colors": [
+   "glaucous-green",
+   "vinaceous-cinnamon",
+   "sea-green",
+   "old-rose"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-261",
+  "style": "linear",
+  "colors": [
+   "pale-lemon-yellow",
+   "calamine-blue",
+   "warm-gray",
+   "red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-262",
+  "style": "linear",
+  "colors": [
+   "ivory-buff",
+   "citrine",
+   "eugenia-red-b",
+   "cossack-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-263",
+  "style": "linear",
+  "colors": [
+   "turquoise-green",
+   "pinkish-cinnamon",
+   "burnt-sienna",
+   "slate-color"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-264",
+  "style": "linear",
+  "colors": [
+   "corinthian-pink",
+   "dark-greenish-glaucous",
+   "cerulian-blue",
+   "red-orange"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-265",
+  "style": "linear",
+  "colors": [
+   "apricot-yellow",
+   "olive-yellow",
+   "old-rose",
+   "dull-violet-black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-266",
+  "style": "linear",
+  "colors": [
+   "ivory-buff",
+   "rainette-green",
+   "benzol-green",
+   "spectrum-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-267",
+  "style": "linear",
+  "colors": [
+   "cream-yellow",
+   "yellow-orange",
+   "benzol-green",
+   "blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-268",
+  "style": "linear",
+  "colors": [
+   "nile-blue",
+   "light-brown-drab",
+   "raw-sienna",
+   "deep-slate-olive"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-269",
+  "style": "linear",
+  "colors": [
+   "raw-sienna",
+   "aconite-violet",
+   "pale-burnt-lake",
+   "black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-270",
+  "style": "linear",
+  "colors": [
+   "sulpher-yellow",
+   "eugenia-red-b",
+   "olive-green",
+   "cossack-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-271",
+  "style": "linear",
+  "colors": [
+   "cobalt-green",
+   "green-blue",
+   "pomegranite-purple",
+   "deep-slate-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-272",
+  "style": "linear",
+  "colors": [
+   "pale-lemon-yellow",
+   "turquoise-green",
+   "salvia-blue",
+   "orange"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-273",
+  "style": "linear",
+  "colors": [
+   "hermosa-pink",
+   "neutral-gray",
+   "sudan-brown",
+   "pansy-purple"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-274",
+  "style": "linear",
+  "colors": [
+   "peach-red",
+   "dark-citrine",
+   "light-mauve",
+   "olympic-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-275",
+  "style": "linear",
+  "colors": [
+   "ecru",
+   "etruscan-red",
+   "taupe-brown",
+   "madder-brown"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-276",
+  "style": "linear",
+  "colors": [
+   "seashell-pink",
+   "yellow-green",
+   "eosine-pink",
+   "black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-277",
+  "style": "linear",
+  "colors": [
+   "spinel-red",
+   "olive",
+   "rosolanc-purple",
+   "dull-violet-black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-278",
+  "style": "linear",
+  "colors": [
+   "cream-yellow",
+   "olive-ocher",
+   "cossack-green",
+   "dusky-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-279",
+  "style": "linear",
+  "colors": [
+   "vinaceous-cinnamon",
+   "ecru",
+   "raw-sienna",
+   "dark-tyrian-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-280",
+  "style": "linear",
+  "colors": [
+   "laelia-pink",
+   "eugenia-red-b",
+   "lincoln-green",
+   "taupe-brown"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-281",
+  "style": "linear",
+  "colors": [
+   "pale-lemon-yellow",
+   "cobalt-green",
+   "benzol-green",
+   "antwarp-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-282",
+  "style": "linear",
+  "colors": [
+   "cobalt-green",
+   "maple",
+   "lilac",
+   "eugenia-red-b"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-283",
+  "style": "linear",
+  "colors": [
+   "venice-green",
+   "chromium-green",
+   "ochre-red",
+   "pale-burnt-lake"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-284",
+  "style": "linear",
+  "colors": [
+   "apricot-yellow",
+   "sea-green",
+   "eugenia-red-a",
+   "dusky-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-285",
+  "style": "linear",
+  "colors": [
+   "turquoise-green",
+   "light-brown-drab",
+   "peach-red",
+   "burnt-sienna"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-286",
+  "style": "linear",
+  "colors": [
+   "orange-yellow",
+   "peacock-blue",
+   "burnt-sienna",
+   "violet-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-287",
+  "style": "linear",
+  "colors": [
+   "pale-king-s-blue",
+   "calamine-blue",
+   "pyrite-yellow",
+   "eosine-pink"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-288",
+  "style": "linear",
+  "colors": [
+   "yellow-orange",
+   "taupe-brown",
+   "sepia",
+   "black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-289",
+  "style": "linear",
+  "colors": [
+   "lemon-yellow",
+   "light-green-yellow",
+   "violet-blue",
+   "dull-violet-black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-290",
+  "style": "linear",
+  "colors": [
+   "pale-lemon-yellow",
+   "cobalt-green",
+   "lincoln-green",
+   "vistoris-lake"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-291",
+  "style": "linear",
+  "colors": [
+   "light-green-yellow",
+   "cobalt-green",
+   "calamine-blue",
+   "sea-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-292",
+  "style": "linear",
+  "colors": [
+   "pale-lemon-yellow",
+   "pinkish-cinnamon",
+   "ecru",
+   "isabella-color"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-293",
+  "style": "linear",
+  "colors": [
+   "turquoise-green",
+   "artemesia-green",
+   "green",
+   "raw-sienna"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-294",
+  "style": "linear",
+  "colors": [
+   "sulpher-yellow",
+   "cream-yellow",
+   "salvia-blue",
+   "cossack-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-295",
+  "style": "linear",
+  "colors": [
+   "yellow",
+   "cream-yellow",
+   "blue",
+   "dull-violet-black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-296",
+  "style": "linear",
+  "colors": [
+   "sulpher-yellow",
+   "ochraceous-salmon",
+   "pale-raw-umber",
+   "slate-color"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-297",
+  "style": "linear",
+  "colors": [
+   "yellow-orange",
+   "burnt-sienna",
+   "olive-green",
+   "violet-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-298",
+  "style": "linear",
+  "colors": [
+   "lemon-yellow",
+   "peach-red",
+   "raw-sienna",
+   "black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-299",
+  "style": "linear",
+  "colors": [
+   "vinaceous-cinnamon",
+   "oil-green",
+   "indian-lake",
+   "antwarp-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-300",
+  "style": "linear",
+  "colors": [
+   "turquoise-green",
+   "cream-yellow",
+   "calamine-blue",
+   "grenadine-pink"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-301",
+  "style": "linear",
+  "colors": [
+   "ivory-buff",
+   "rainette-green",
+   "aconite-violet",
+   "spectrum-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-302",
+  "style": "linear",
+  "colors": [
+   "nile-blue",
+   "cream-yellow",
+   "ecru",
+   "antwarp-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-303",
+  "style": "linear",
+  "colors": [
+   "naples-yellow",
+   "neutral-gray",
+   "peach-red",
+   "deep-slate-olive"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-304",
+  "style": "linear",
+  "colors": [
+   "cream-yellow",
+   "dark-citrine",
+   "benzol-green",
+   "hay-s-russet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-305",
+  "style": "linear",
+  "colors": [
+   "apricot-yellow",
+   "turquoise-green",
+   "pinkish-cinnamon",
+   "citron-yellow"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-306",
+  "style": "linear",
+  "colors": [
+   "lemon-yellow",
+   "nile-blue",
+   "benzol-green",
+   "dull-viridian-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-307",
+  "style": "linear",
+  "colors": [
+   "grayish-lavender-a",
+   "aconite-violet",
+   "carmine",
+   "cotinga-purple"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-308",
+  "style": "linear",
+  "colors": [
+   "cobalt-green",
+   "fawn",
+   "english-red",
+   "scarlet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-309",
+  "style": "linear",
+  "colors": [
+   "golden-yellow",
+   "apricot-orange",
+   "vandar-poel-s-blue",
+   "violet-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-310",
+  "style": "linear",
+  "colors": [
+   "sulpher-yellow",
+   "pinkish-cinnamon",
+   "olive",
+   "deep-slate-olive"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-311",
+  "style": "linear",
+  "colors": [
+   "cream-yellow",
+   "light-green-yellow",
+   "dark-greenish-glaucous",
+   "pompeian-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-312",
+  "style": "linear",
+  "colors": [
+   "yellow-orange",
+   "artemesia-green",
+   "burnt-sienna",
+   "helvetia-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-313",
+  "style": "linear",
+  "colors": [
+   "yellow",
+   "carmine",
+   "diamine-green",
+   "black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-314",
+  "style": "linear",
+  "colors": [
+   "eosine-pink",
+   "hay-s-russet",
+   "deep-lyons-blue",
+   "dusky-madder-violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-315",
+  "style": "linear",
+  "colors": [
+   "sulpher-yellow",
+   "golden-yellow",
+   "grenadine-pink",
+   "eupatorium-purple"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-316",
+  "style": "linear",
+  "colors": [
+   "dull-viridian-green",
+   "violet",
+   "vandyke-red",
+   "red-violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-317",
+  "style": "linear",
+  "colors": [
+   "lemon-yellow",
+   "turquoise-green",
+   "light-pinkish-cinnamon",
+   "ecru"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-318",
+  "style": "linear",
+  "colors": [
+   "light-brownish-olive",
+   "blackish-olive",
+   "dusky-green",
+   "deep-slate-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-319",
+  "style": "linear",
+  "colors": [
+   "apricot-yellow",
+   "yellow-orange",
+   "raw-sienna",
+   "cossack-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-320",
+  "style": "linear",
+  "colors": [
+   "sulpher-yellow",
+   "light-glaucous-blue",
+   "coral-red",
+   "oil-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-321",
+  "style": "linear",
+  "colors": [
+   "sulpher-yellow",
+   "salvia-blue",
+   "light-brown-drab",
+   "deep-slate-olive"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-322",
+  "style": "linear",
+  "colors": [
+   "eupatorium-purple",
+   "spectrum-red",
+   "brick-red",
+   "blue-violet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-323",
+  "style": "linear",
+  "colors": [
+   "cinnamon-buff",
+   "citron-yellow",
+   "madder-brown",
+   "black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-324",
+  "style": "linear",
+  "colors": [
+   "neutral-gray",
+   "olympic-blue",
+   "aconite-violet",
+   "pompeian-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-325",
+  "style": "linear",
+  "colors": [
+   "naples-yellow",
+   "yellow-ocher",
+   "eugenia-red-b",
+   "deep-slate-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-326",
+  "style": "linear",
+  "colors": [
+   "sulpher-yellow",
+   "yellow-green",
+   "night-green",
+   "peach-red"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-327",
+  "style": "linear",
+  "colors": [
+   "ecru",
+   "grayish-lavender-b",
+   "eosine-pink",
+   "raw-sienna"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-328",
+  "style": "linear",
+  "colors": [
+   "apricot-orange",
+   "light-porcelain-green",
+   "brick-red",
+   "vandyke-brown"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-329",
+  "style": "linear",
+  "colors": [
+   "cream-yellow",
+   "grayish-lavender-b",
+   "slate-color",
+   "cotinga-purple"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-330",
+  "style": "linear",
+  "colors": [
+   "nile-blue",
+   "olive-buff",
+   "salvia-blue",
+   "green-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-331",
+  "style": "linear",
+  "colors": [
+   "light-mauve",
+   "indian-lake",
+   "violet",
+   "dull-violet-black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-332",
+  "style": "linear",
+  "colors": [
+   "coral-red",
+   "scarlet",
+   "dusky-green",
+   "deep-slate-olive"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-333",
+  "style": "linear",
+  "colors": [
+   "lemon-yellow",
+   "cobalt-green",
+   "burnt-sienna",
+   "blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-334",
+  "style": "linear",
+  "colors": [
+   "seashell-pink",
+   "yellow-green",
+   "olive",
+   "antwarp-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-335",
+  "style": "linear",
+  "colors": [
+   "yellow-orange",
+   "violet",
+   "vandyke-red",
+   "slate-color"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-336",
+  "style": "linear",
+  "colors": [
+   "pale-lemon-yellow",
+   "eosine-pink",
+   "blackish-olive",
+   "hay-s-russet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-337",
+  "style": "linear",
+  "colors": [
+   "laelia-pink",
+   "vistoris-lake",
+   "violet-carmine",
+   "black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-338",
+  "style": "linear",
+  "colors": [
+   "orange-yellow",
+   "grayish-lavender-b",
+   "carmine-red",
+   "dusky-green"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-339",
+  "style": "linear",
+  "colors": [
+   "light-glaucous-blue",
+   "ochraceous-salmon",
+   "english-red",
+   "violet-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-340",
+  "style": "linear",
+  "colors": [
+   "neutral-gray",
+   "sea-green",
+   "peach-red",
+   "black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-341",
+  "style": "linear",
+  "colors": [
+   "light-glaucous-blue",
+   "grenadine-pink",
+   "cossack-green",
+   "deep-slate-olive"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-342",
+  "style": "linear",
+  "colors": [
+   "cream-yellow",
+   "corinthian-pink",
+   "orange-citrine",
+   "deep-slate-olive"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-343",
+  "style": "linear",
+  "colors": [
+   "ivory-buff",
+   "burnt-sienna",
+   "deep-grayish-olive",
+   "vandar-poel-s-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-344",
+  "style": "linear",
+  "colors": [
+   "cinnamon-buff",
+   "aconite-violet",
+   "deep-lyons-blue",
+   "black"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-345",
+  "style": "linear",
+  "colors": [
+   "nile-blue",
+   "venice-green",
+   "blue-violet",
+   "hay-s-russet"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-346",
+  "style": "linear",
+  "colors": [
+   "turquoise-green",
+   "light-green-yellow",
+   "andover-green",
+   "rosolanc-purple"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-347",
+  "style": "linear",
+  "colors": [
+   "olive-yellow",
+   "sea-green",
+   "lilac",
+   "helvetia-blue"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "wada-348",
+  "style": "linear",
+  "colors": [
+   "olive-buff",
+   "cossack-green",
+   "deep-slate-olive",
+   "cotinga-purple"
+  ],
+  "family": "wada"
+ },
+ {
+  "name": "obangsaek",
+  "style": "linear",
+  "colors": [
+   "jeok",
+   "hwang",
+   "baek",
+   "cheong",
+   "heuk"
+  ],
+  "angle": 90,
+  "family": "korean"
+ },
+ {
+  "name": "ogansaek",
+  "style": "linear",
+  "colors": [
+   "hong",
+   "yuhwang",
+   "nok",
+   "byeok",
+   "ja"
+  ],
+  "angle": 90,
+  "family": "korean"
+ },
+ {
+  "name": "dancheong",
+  "style": "linear",
+  "colors": [
+   "seokganju",
+   "jangdan",
+   "yuksaek",
+   "noerok",
+   "samcheong"
+  ],
+  "family": "korean"
+ },
+ {
+  "name": "saekdong",
+  "style": "linear",
+  "colors": [
+   "dahong",
+   "bunhong",
+   "hwang",
+   "yeondu",
+   "byeok",
+   "ja"
+  ],
+  "angle": 90,
+  "family": "korean"
+ },
+ {
+  "name": "cheongja",
+  "style": "linear",
+  "colors": [
+   "baek",
+   "oksaek",
+   "bisaek",
+   "hayeop"
+  ],
+  "family": "korean"
+ },
+ {
+  "name": "jjokbit",
+  "style": "linear",
+  "colors": [
+   "baek",
+   "byeok",
+   "jjok",
+   "namsaek"
+  ],
+  "family": "korean"
+ },
+ {
+  "name": "songhwa",
+  "style": "linear",
+  "colors": [
+   "baek",
+   "songhwa",
+   "chija",
+   "juhwang"
+  ],
+  "angle": 160,
+  "family": "korean"
+ },
+ {
+  "name": "taegeuk",
+  "style": "radial",
+  "colors": [
+   "baek",
+   "jeok",
+   "cheong",
+   "namsaek"
+  ],
+  "family": "korean"
+ },
+ {
+  "name": "gung",
+  "style": "radial",
+  "colors": [
+   "jangdan",
+   "seokganju",
+   "hayeop",
+   "heuk"
+  ],
+  "center_y": 0.4,
+  "family": "korean"
+ },
+ {
+  "name": "hanbok",
+  "style": "air",
+  "colors": [
+   "bunhong",
+   "jaju",
+   "namsaek",
+   "oksaek"
+  ],
+  "softness": 0.3,
+  "seed": 6,
+  "family": "korean"
+ },
+ {
+  "name": "norigae",
+  "style": "air",
+  "colors": [
+   "dahong",
+   "hwang",
+   "yangnok",
+   "samcheong",
+   "ja"
+  ],
+  "softness": 0.24,
+  "seed": 15,
+  "family": "korean"
+ },
+ {
+  "name": "dither-taegeuk",
+  "style": "dither",
+  "colors": [
+   "baek",
+   "cheong"
+  ],
+  "pattern": "bayer4",
+  "angle": 135,
+  "family": "korean"
  }
 ]

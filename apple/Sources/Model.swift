@@ -5,6 +5,7 @@ import SwiftUI
 /// App state. Every pixel and every export comes from the Rust engine (gradient8-core).
 @MainActor @Observable
 final class Model {
+    let families = allFamilies()
     let presets = allPresets()
     let palette = allColors()
     let sizes = allSizes()
@@ -22,9 +23,12 @@ final class Model {
     /// Sidebar state lives here so the docked and floating sidebars agree.
     var showingColours = false
     var search = ""
+    /// Closed sidebar folders, as "presets/wada" or "colours/korean". The first family starts open.
+    var closedFolders: Set<String>
 
     init() {
         spec = presets[0]
+        closedFolders = Set(families.dropFirst().flatMap { ["presets/\($0.id)", "colours/\($0.id)"] })
         thumbnails = Dictionary(uniqueKeysWithValues: presets.compactMap { preset in
             Engine.image(preset, width: 96, height: 60).map { (preset.name, $0) }
         })

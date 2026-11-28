@@ -10,35 +10,34 @@ struct Composer: View {
 
     var body: some View {
         @Bindable var model = model
-        GlassEffectContainer {
-            HStack(spacing: 12) {
+        // Two bars: what the gradient is made of, then how it is drawn.
+        GlassEffectContainer(spacing: 10) {
+            VStack(spacing: 10) {
                 stops
-                Divider().frame(height: 22)
-                Picker("Style", selection: $model.spec.style) {
-                    Text("Linear").tag(Style.linear)
-                    Text("Radial").tag(Style.radial)
-                    Text("Air").tag(Style.air)
-                    Text("Dither").tag(Style.dither)
+                    .buttonStyle(.glass)
+                    .padding(.horizontal, 14)
+                    .padding(.vertical, 9)
+                    .glassEffect(.regular, in: .capsule)
+
+                HStack(spacing: 12) {
+                    GlassSegments(options: [(Style.linear, "Linear"), (.radial, "Radial"), (.air, "Air"), (.dither, "Dither")], selection: $model.spec.style, onGlass: true)
+                    Divider().frame(height: 22)
+                    Button("Adjust", systemImage: "slider.horizontal.3") { adjusting = true }
+                        .popover(isPresented: $adjusting, arrowEdge: .top) { StyleKnobs() }
+                    Button("Grain", systemImage: "circle.dotted") { graining = true }
+                        .popover(isPresented: $graining, arrowEdge: .top) { GrainKnobs() }
                 }
-                .pickerStyle(.segmented)
-                .labelsHidden()
-                .fixedSize()
-                Divider().frame(height: 22)
-                Button("Adjust", systemImage: "slider.horizontal.3") { adjusting = true }
-                    .popover(isPresented: $adjusting, arrowEdge: .top) { StyleKnobs() }
-                Button("Grain", systemImage: "circle.dotted") { graining = true }
-                    .popover(isPresented: $graining, arrowEdge: .top) { GrainKnobs() }
+                .buttonStyle(.glass)
+                .buttonBorderShape(.capsule)
+                .padding(.horizontal, 16)
+                .padding(.vertical, 10)
+                .glassEffect(.regular, in: .capsule)
             }
-            .buttonStyle(.glass)
-            .buttonBorderShape(.capsule)
-            .padding(.horizontal, 16)
-            .padding(.vertical, 10)
-            .glassEffect(.regular, in: .capsule)
         }
     }
 
     private var stops: some View {
-        HStack(spacing: 8) {
+        HStack(spacing: 10) {
             ForEach(Array(model.spec.colors.enumerated()), id: \.offset) { index, value in
                 let selected = index == model.stop
                 Button {
@@ -47,7 +46,7 @@ struct Composer: View {
                 } label: {
                     Circle()
                         .fill(Color(gradient: value))
-                        .frame(width: 26, height: 26)
+                        .frame(width: 30, height: 30)
                         .overlay(Circle().strokeBorder(.white.opacity(selected ? 0.95 : 0.25), lineWidth: selected ? 2 : 1))
                         .scaleEffect(selected ? 1.15 : 1)
                         .shadow(color: Color(gradient: value).opacity(selected ? 0.6 : 0), radius: 8)

@@ -65,6 +65,8 @@ pub struct Spec {
     pub grain_mono: bool,
     /// Drives grain, air blob positions and the noise dither pattern.
     pub seed: u32,
+    /// Which collection a built-in preset belongs to (an id from `FAMILIES`); empty for your own.
+    pub family: String,
 }
 
 impl Default for Spec {
@@ -83,6 +85,7 @@ impl Default for Spec {
             grain_size: 1.,
             grain_mono: true,
             seed: 1,
+            family: String::new(),
         }
     }
 }
@@ -91,19 +94,27 @@ impl Default for Spec {
 #[cfg_attr(feature = "ffi", derive(uniffi::Record))]
 pub struct PaletteColor {
     pub id: String,
-    pub kanji: String,
-    pub romaji: String,
+    /// Romanised or English name.
+    pub name: String,
+    /// The name in its own script (kanji, hangul); may be empty.
+    pub native: String,
+    /// What the name means; may be empty.
     pub english: String,
     pub hex: String,
+    /// An id from `FAMILIES`.
+    pub family: String,
 }
 
-/// Traditional Japanese colours (from Wikipedia's "Traditional colors of Japan").
+/// The collections of colours and presets, as (id, title), in display order. Sources: data/NOTICE.md.
+pub const FAMILIES: &[(&str, &str)] = &[("japanese", "Japanese"), ("wada", "Sanzo Wada"), ("korean", "Korean")];
+
+/// Every built-in colour, all families.
 pub fn palette() -> &'static [PaletteColor] {
     static P: OnceLock<Vec<PaletteColor>> = OnceLock::new();
     P.get_or_init(|| serde_json::from_str(include_str!("../data/colors.json")).expect("colors.json"))
 }
 
-/// Curated gradient sets.
+/// Every built-in gradient, all families.
 pub fn presets() -> &'static [Spec] {
     static P: OnceLock<Vec<Spec>> = OnceLock::new();
     P.get_or_init(|| serde_json::from_str(include_str!("../data/presets.json")).expect("presets.json"))
@@ -148,11 +159,19 @@ mod tests {
 
     #[test]
     fn data_files_load_and_every_preset_colour_resolves() {
-        assert!(palette().len() > 200);
+        let known = |family: &str| FAMILIES.iter().any(|(id, _)| *id == family);
+        let mut ids: Vec<_> = palette().iter().map(|c| &c.id).collect();
+        ids.sort();
+        ids.dedup();
+        assert_eq!(ids.len(), palette().len(), "duplicate colour ids");
         for c in palette() {
             color::parse_hex(&c.hex).unwrap();
+            assert!(known(&c.family), "{}: family '{}'", c.id, c.family);
         }
-        assert!(presets().len() >= 40);
+        for (family, _) in FAMILIES {
+            assert!(palette().iter().any(|c| c.family == *family) && presets().iter().any(|p| p.family == *family), "{family} is empty");
+        }
+        assert!(presets().iter().all(|p| known(&p.family)));
         let mut names: Vec<_> = presets().iter().map(|p| &p.name).collect();
         names.sort();
         names.dedup();

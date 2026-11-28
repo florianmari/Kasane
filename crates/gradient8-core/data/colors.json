@@ -1,1570 +1,3306 @@
 [
 {
 "id": "ikkonzome",
-"kanji": "一斤染",
-"romaji": "Ikkonzome",
+"name": "Ikkonzome",
+"native": "一斤染",
 "english": "One kin () dye",
-"hex": "#F08F90"
+"hex": "#F08F90",
+"family": "japanese"
 },
 {
 "id": "momo-iro",
-"kanji": "桃色",
-"romaji": "Momo-iro",
+"name": "Momo-iro",
+"native": "桃色",
 "english": "Peach-colored",
-"hex": "#F47983"
+"hex": "#F47983",
+"family": "japanese"
 },
 {
 "id": "kobai-iro",
-"kanji": "紅梅色",
-"romaji": "Kōbai-iro",
+"name": "Kōbai-iro",
+"native": "紅梅色",
 "english": "Red plum colored",
-"hex": "#DB5A6B"
+"hex": "#DB5A6B",
+"family": "japanese"
 },
 {
 "id": "nakabeni",
-"kanji": "中紅",
-"romaji": "Nakabeni",
+"name": "Nakabeni",
+"native": "中紅",
 "english": "Medium crimson (dye)",
-"hex": "#C93756"
+"hex": "#C93756",
+"family": "japanese"
 },
 {
 "id": "sakura-iro",
-"kanji": "桜色",
-"romaji": "Sakura-iro",
+"name": "Sakura-iro",
+"native": "桜色",
 "english": "Cherry blossom color",
-"hex": "#FCC9B9"
+"hex": "#FCC9B9",
+"family": "japanese"
 },
 {
 "id": "arazome",
-"kanji": "退紅",
-"romaji": "Arazome",
+"name": "Arazome",
+"native": "退紅",
 "english": "Washed-out crimson (dye)",
-"hex": "#FFB3A7"
+"hex": "#FFB3A7",
+"family": "japanese"
 },
 {
 "id": "usubeni",
-"kanji": "薄紅",
-"romaji": "Usubeni",
+"name": "Usubeni",
+"native": "薄紅",
 "english": "Pale crimson (dye)",
-"hex": "#F2666C"
+"hex": "#F2666C",
+"family": "japanese"
 },
 {
 "id": "tokiha-iro",
-"kanji": "鴇羽色",
-"romaji": "Tokiha-iro",
+"name": "Tokiha-iro",
+"native": "鴇羽色",
 "english": "Ibis wing color",
-"hex": "#F58F84"
+"hex": "#F58F84",
+"family": "japanese"
 },
 {
 "id": "sakuranezumi",
-"kanji": "桜鼠",
-"romaji": "Sakuranezumi",
+"name": "Sakuranezumi",
+"native": "桜鼠",
 "english": "Cherry blossom mouse grey",
-"hex": "#AC8181"
+"hex": "#AC8181",
+"family": "japanese"
 },
 {
 "id": "choshun-iro",
-"kanji": "長春色",
-"romaji": "Chōshun-iro",
+"name": "Chōshun-iro",
+"native": "長春色",
 "english": "Long spring (season) color",
-"hex": "#B95754"
+"hex": "#B95754",
+"family": "japanese"
 },
 {
 "id": "karakurenai",
-"kanji": "唐紅/韓紅",
-"romaji": "Karakurenai",
+"name": "Karakurenai",
+"native": "唐紅/韓紅",
 "english": "Foreign crimson (here also  means Korea;  means red), people started to call the deep red formerly known as  by the new designation  (here, however,  means China).\"}}",
-"hex": "#C91F37"
+"hex": "#C91F37",
+"family": "japanese"
 },
 {
 "id": "enji-iro",
-"kanji": "臙脂色",
-"romaji": "Enji-iro",
+"name": "Enji-iro",
+"native": "臙脂色",
 "english": "Cochineal red/rouge",
-"hex": "#9D2933"
+"hex": "#9D2933",
+"family": "japanese"
 },
 {
 "id": "kokiake",
-"kanji": "深緋",
-"romaji": "Kokiake",
+"name": "Kokiake",
+"native": "深緋",
 "english": "Deep scarlet",
-"hex": "#7B3B3A"
+"hex": "#7B3B3A",
+"family": "japanese"
 },
 {
 "id": "jinzamomi",
-"kanji": "甚三紅",
-"romaji": "Jinzamomi",
+"name": "Jinzamomi",
+"native": "甚三紅",
 "english": "Thrice-dyed crimson",
-"hex": "#F7665A"
+"hex": "#F7665A",
+"family": "japanese"
 },
 {
 "id": "mizugaki",
-"kanji": "水がき",
-"romaji": "Mizugaki",
+"name": "Mizugaki",
+"native": "水がき",
 "english": "Water persimmon",
-"hex": "#B56C60"
+"hex": "#B56C60",
+"family": "japanese"
 },
 {
 "id": "umenezumi",
-"kanji": "梅鼠",
-"romaji": "Umenezumi",
+"name": "Umenezumi",
+"native": "梅鼠",
 "english": "Plum-blossom mouse grey",
-"hex": "#97645A"
+"hex": "#97645A",
+"family": "japanese"
 },
 {
 "id": "su-oko",
-"kanji": "蘇芳香",
-"romaji": "Su'ōkō",
+"name": "Su'ōkō",
+"native": "蘇芳香",
 "english": "Sappanwood incense",
-"hex": "#A24F46"
+"hex": "#A24F46",
+"family": "japanese"
 },
 {
 "id": "akabeni",
-"kanji": "赤紅",
-"romaji": "Akabeni",
+"name": "Akabeni",
+"native": "赤紅",
 "english": "Pure crimson (dye)",
-"hex": "#C3272B"
+"hex": "#C3272B",
+"family": "japanese"
 },
 {
 "id": "shinshu",
-"kanji": "真朱",
-"romaji": "Shinshu",
+"name": "Shinshu",
+"native": "真朱",
 "english": "True red",
-"hex": "#8F1D21"
+"hex": "#8F1D21",
+"family": "japanese"
 },
 {
 "id": "azuki-iro",
-"kanji": "小豆色",
-"romaji": "Azuki-iro",
+"name": "Azuki-iro",
+"native": "小豆色",
 "english": "Azuki bean color",
-"hex": "#672422"
+"hex": "#672422",
+"family": "japanese"
 },
 {
 "id": "ginshu",
-"kanji": "銀朱",
-"romaji": "Ginshu",
+"name": "Ginshu",
+"native": "銀朱",
 "english": "Greyed red (lit. silvered red)",
-"hex": "#BC2D29"
+"hex": "#BC2D29",
+"family": "japanese"
 },
 {
 "id": "ebicha",
-"kanji": "海老茶",
-"romaji": "Ebicha",
+"name": "Ebicha",
+"native": "海老茶",
 "english": "Maroon (shrimp brown)",
-"hex": "#5E2824"
+"hex": "#5E2824",
+"family": "japanese"
 },
 {
 "id": "kiriume",
-"kanji": "栗梅",
-"romaji": "Kiriume",
+"name": "Kiriume",
+"native": "栗梅",
 "english": "Red-brown (lit. chestnut-plum)",
-"hex": "#8B352D"
+"hex": "#8B352D",
+"family": "japanese"
 },
 {
 "id": "akebono-iro",
-"kanji": "曙色",
-"romaji": "Akebono-iro",
+"name": "Akebono-iro",
+"native": "曙色",
 "english": "Dawn-color",
-"hex": "#FA7B62"
+"hex": "#FA7B62",
+"family": "japanese"
 },
 {
 "id": "sango-iro",
-"kanji": "珊瑚色",
-"romaji": "Sango-iro",
+"name": "Sango-iro",
+"native": "珊瑚色",
 "english": "Coral color",
-"hex": "#F8674F"
+"hex": "#F8674F",
+"family": "japanese"
 },
 {
 "id": "shojohi",
-"kanji": "猩々緋",
-"romaji": "Shōjōhi",
+"name": "Shōjōhi",
+"native": "猩々緋",
 "english": "Red-orange (lit. orangutan-colored)",
-"hex": "#DC3023"
+"hex": "#DC3023",
+"family": "japanese"
 },
 {
 "id": "shikancha",
-"kanji": "芝翫茶",
-"romaji": "Shikancha",
+"name": "Shikancha",
+"native": "芝翫茶",
 "english": "Wilted brown (lit. wilted lawn-clippings)",
-"hex": "#AB4C3D"
+"hex": "#AB4C3D",
+"family": "japanese"
 },
 {
 "id": "kakishibu-iro",
-"kanji": "柿渋色",
-"romaji": "Kakishibu-iro",
+"name": "Kakishibu-iro",
+"native": "柿渋色",
 "english": "Persimmon-juice color",
-"hex": "#934337"
+"hex": "#934337",
+"family": "japanese"
 },
 {
 "id": "benikaba",
-"kanji": "紅樺",
-"romaji": "Benikaba",
+"name": "Benikaba",
+"native": "紅樺",
 "english": "Red birch",
-"hex": "#9D2B22"
+"hex": "#9D2B22",
+"family": "japanese"
 },
 {
 "id": "benitobi",
-"kanji": "紅鳶",
-"romaji": "Benitobi",
+"name": "Benitobi",
+"native": "紅鳶",
 "english": "Red kite (bird species)",
-"hex": "#913228"
+"hex": "#913228",
+"family": "japanese"
 },
 {
 "id": "benihibata",
-"kanji": "紅檜皮",
-"romaji": "Benihibata",
+"name": "Benihibata",
+"native": "紅檜皮",
 "english": "Cypress bark red",
-"hex": "#6F3028"
+"hex": "#6F3028",
+"family": "japanese"
 },
 {
 "id": "kurotobi",
-"kanji": "黒鳶",
-"romaji": "Kurotobi",
+"name": "Kurotobi",
+"native": "黒鳶",
 "english": "Black kite (bird species)",
-"hex": "#351E1C"
+"hex": "#351E1C",
+"family": "japanese"
 },
 {
 "id": "benihi",
-"kanji": "紅緋",
-"romaji": "Benihi",
+"name": "Benihi",
+"native": "紅緋",
 "english": "Blood red",
-"hex": "#F35336"
+"hex": "#F35336",
+"family": "japanese"
 },
 {
 "id": "terigaki",
-"kanji": "照柿",
-"romaji": "Terigaki",
+"name": "Terigaki",
+"native": "照柿",
 "english": "Glazed persimmon",
-"hex": "#D34E36"
+"hex": "#D34E36",
+"family": "japanese"
 },
 {
 "id": "ake",
-"kanji": "緋",
-"romaji": "Ake",
+"name": "Ake",
+"native": "緋",
 "english": "Scarlet (blood)",
-"hex": "#CF3A24"
+"hex": "#CF3A24",
+"family": "japanese"
 },
 {
 "id": "edocha",
-"kanji": "江戸茶",
-"romaji": "Edocha",
+"name": "Edocha",
+"native": "江戸茶",
 "english": "Red-brown (Edo brown)",
-"hex": "#A13D2D"
+"hex": "#A13D2D",
+"family": "japanese"
 },
 {
 "id": "bengara-iro",
-"kanji": "紅柄色",
-"romaji": "Bengara-iro",
+"name": "Bengara-iro",
+"native": "紅柄色",
 "english": "Dyestalk red (lit. the color from dying with the stalk of the  (safflower) plant)",
-"hex": "#913225"
+"hex": "#913225",
+"family": "japanese"
 },
 {
 "id": "hihada-iro",
-"kanji": "檜皮色",
-"romaji": "Hihada-iro",
+"name": "Hihada-iro",
+"native": "檜皮色",
 "english": "Cypress bark color",
-"hex": "#752E23"
+"hex": "#752E23",
+"family": "japanese"
 },
 {
 "id": "shishi-iro",
-"kanji": "宍色",
-"romaji": "Shishi-iro",
+"name": "Shishi-iro",
+"native": "宍色",
 "english": "Meat-color",
-"hex": "#F9906F"
+"hex": "#F9906F",
+"family": "japanese"
 },
 {
 "id": "araishu",
-"kanji": "洗朱",
-"romaji": "Araishu",
+"name": "Araishu",
+"native": "洗朱",
 "english": "Rinsed-out red",
-"hex": "#FF7952"
+"hex": "#FF7952",
+"family": "japanese"
 },
 {
 "id": "akako-iro",
-"kanji": "赤香色",
-"romaji": "Akakō-iro",
+"name": "Akakō-iro",
+"native": "赤香色",
 "english": "Red incense-colored",
-"hex": "#F07F5E"
+"hex": "#F07F5E",
+"family": "japanese"
 },
 {
 "id": "tokigaracha",
-"kanji": "ときがら茶",
-"romaji": "Tokigaracha",
+"name": "Tokigaracha",
+"native": "ときがら茶",
 "english": "Brewed mustard-brown",
-"hex": "#E68364"
+"hex": "#E68364",
+"family": "japanese"
 },
 {
 "id": "otan",
-"kanji": "黄丹",
-"romaji": "Ōtan",
+"name": "Ōtan",
+"native": "黄丹",
 "english": "Ochre (earthen yellow-red-brown)",
-"hex": "#FF4E20"
+"hex": "#FF4E20",
+"family": "japanese"
 },
 {
 "id": "sohi",
-"kanji": "蘇比",
-"romaji": "Sohi",
+"name": "Sohi",
+"native": "蘇比",
 "english": "Overdyed/refreshed red-brown",
-"hex": "#E35C38"
+"hex": "#E35C38",
+"family": "japanese"
 },
 {
 "id": "enshucha",
-"kanji": "遠州茶",
-"romaji": "Enshūcha",
+"name": "Enshūcha",
+"native": "遠州茶",
 "english": "Muddy brown (lit. the brown of a distant river)",
-"hex": "#CB6649"
+"hex": "#CB6649",
+"family": "japanese"
 },
 {
 "id": "karacha",
-"kanji": "唐茶",
-"romaji": "Karacha",
+"name": "Karacha",
+"native": "唐茶",
 "english": "Spicy red-brown (Chinese tea brown)",
-"hex": "#B35C44"
+"hex": "#B35C44",
+"family": "japanese"
 },
 {
 "id": "kabacha",
-"kanji": "樺茶",
-"romaji": "Kabacha",
+"name": "Kabacha",
+"native": "樺茶",
 "english": "Birch brown",
-"hex": "#B14A30"
+"hex": "#B14A30",
+"family": "japanese"
 },
 {
 "id": "sodenkaracha",
-"kanji": "宗傳唐茶",
-"romaji": "Sōdenkaracha",
+"name": "Sōdenkaracha",
+"native": "宗傳唐茶",
 "english": "Faded spicy red-brown",
-"hex": "#9B533F"
+"hex": "#9B533F",
+"family": "japanese"
 },
 {
 "id": "suzumecha",
-"kanji": "雀茶",
-"romaji": "Suzumecha",
+"name": "Suzumecha",
+"native": "雀茶",
 "english": "Sparrow-brown",
-"hex": "#8C4736"
+"hex": "#8C4736",
+"family": "japanese"
 },
 {
 "id": "kurikawacha",
-"kanji": "栗皮茶",
-"romaji": "Kurikawacha",
+"name": "Kurikawacha",
+"native": "栗皮茶",
 "english": "Chestnut-leather brown",
-"hex": "#60281E"
+"hex": "#60281E",
+"family": "japanese"
 },
 {
 "id": "momoshiocha",
-"kanji": "百塩茶",
-"romaji": "Momoshiocha",
+"name": "Momoshiocha",
+"native": "百塩茶",
 "english": "Boiled red bean brown",
-"hex": "#542D24"
+"hex": "#542D24",
+"family": "japanese"
 },
 {
 "id": "tobi-iro",
-"kanji": "鳶色",
-"romaji": "Tobi-iro",
+"name": "Tobi-iro",
+"native": "鳶色",
 "english": "Ibis-color",
-"hex": "#4C221B"
+"hex": "#4C221B",
+"family": "japanese"
 },
 {
 "id": "shu-iro",
-"kanji": "朱色",
-"romaji": "Shu-iro",
+"name": "Shu-iro",
+"native": "朱色",
 "english": "Cinnabar-color",
-"hex": "#FF3500"
+"hex": "#FF3500",
+"family": "japanese"
 },
 {
 "id": "kurumizome",
-"kanji": "胡桃染",
-"romaji": "Kurumizome",
+"name": "Kurumizome",
+"native": "胡桃染",
 "english": "Walnut-dyed",
-"hex": "#9F7462"
+"hex": "#9F7462",
+"family": "japanese"
 },
 {
 "id": "kaba-iro",
-"kanji": "蒲色",
-"romaji": "Kaba-iro",
+"name": "Kaba-iro",
+"native": "蒲色",
 "english": "Cattail color",
-"hex": "#B64925"
+"hex": "#B64925",
+"family": "japanese"
 },
 {
 "id": "korozen",
-"kanji": "黄櫨染",
-"romaji": "Kōrozen",
+"name": "Kōrozen",
+"native": "黄櫨染",
 "english": "Sumac-dyed",
-"hex": "#592B1F"
+"hex": "#592B1F",
+"family": "japanese"
 },
 {
 "id": "kogecha",
-"kanji": "焦茶",
-"romaji": "Kogecha",
+"name": "Kogecha",
+"native": "焦茶",
 "english": "Scorched brown",
-"hex": "#351F19"
+"hex": "#351F19",
+"family": "japanese"
 },
 {
 "id": "kokikuchinashi",
-"kanji": "深支子",
-"romaji": "Kokikuchinashi",
+"name": "Kokikuchinashi",
+"native": "深支子",
 "english": "Rich gardenia",
-"hex": "#F57F4F"
+"hex": "#F57F4F",
+"family": "japanese"
 },
 {
 "id": "araigaki",
-"kanji": "洗柿",
-"romaji": "Araigaki",
+"name": "Araigaki",
+"native": "洗柿",
 "english": "Washed-out persimmon",
-"hex": "#EC8254"
+"hex": "#EC8254",
+"family": "japanese"
 },
 {
 "id": "taisha-iro",
-"kanji": "代赭色",
-"romaji": "Taisha-iro",
+"name": "Taisha-iro",
+"native": "代赭色",
 "english": "Red ochre color",
-"hex": "#9F5233"
+"hex": "#9F5233",
+"family": "japanese"
 },
 {
 "id": "akashirotsurubami",
-"kanji": "赤白橡",
-"romaji": "Akashirotsurubami",
+"name": "Akashirotsurubami",
+"native": "赤白橡",
 "english": "Sawtooth oak",
-"hex": "#EC956C"
+"hex": "#EC956C",
+"family": "japanese"
 },
 {
 "id": "tonocha",
-"kanji": "礪茶",
-"romaji": "Tonocha",
+"name": "Tonocha",
+"native": "礪茶",
 "english": "Polished brown",
-"hex": "#985538"
+"hex": "#985538",
+"family": "japanese"
 },
 {
 "id": "sencha-iro",
-"kanji": "煎茶色",
-"romaji": "Sencha-iro",
+"name": "Sencha-iro",
+"native": "煎茶色",
 "english": "Green tea-colored",
-"hex": "#824B35"
+"hex": "#824B35",
+"family": "japanese"
 },
 {
 "id": "sharegaki",
-"kanji": "洒落柿",
-"romaji": "Sharegaki",
+"name": "Sharegaki",
+"native": "洒落柿",
 "english": "Stylish persimmon",
-"hex": "#FFA26B"
+"hex": "#FFA26B",
+"family": "japanese"
 },
 {
 "id": "usugaki",
-"kanji": "薄柿",
-"romaji": "Usugaki",
+"name": "Usugaki",
+"native": "薄柿",
 "english": "Pale persimmon",
-"hex": "#FCA474"
+"hex": "#FCA474",
+"family": "japanese"
 },
 {
 "id": "kanzo-iro",
-"kanji": "萱草色",
-"romaji": "Kanzō-iro",
+"name": "Kanzō-iro",
+"native": "萱草色",
 "english": "Daylily-colored",
-"hex": "#FF8936"
+"hex": "#FF8936",
+"family": "japanese"
 },
 {
 "id": "umezome",
-"kanji": "梅染",
-"romaji": "Umezome",
+"name": "Umezome",
+"native": "梅染",
 "english": "Plum-dyed",
-"hex": "#FA9258"
+"hex": "#FA9258",
+"family": "japanese"
 },
 {
 "id": "beni-ukon",
-"kanji": "紅鬱金",
-"romaji": "Beni'ukon",
+"name": "Beni'ukon",
+"native": "紅鬱金",
 "english": "Red-bronze (lit. red dye and turmeric)",
-"hex": "#FB8136"
+"hex": "#FB8136",
+"family": "japanese"
 },
 {
 "id": "chojicha",
-"kanji": "丁子茶",
-"romaji": "Chōjicha",
+"name": "Chōjicha",
+"native": "丁子茶",
 "english": "Clove-brown",
-"hex": "#8F583C"
+"hex": "#8F583C",
+"family": "japanese"
 },
 {
 "id": "kenpozome",
-"kanji": "憲法染",
-"romaji": "Kenpōzome",
+"name": "Kenpōzome",
+"native": "憲法染",
 "english": "named after the swordsman Yoshioka Kenpo (lit. Legal dye)",
-"hex": "#2E211B"
+"hex": "#2E211B",
+"family": "japanese"
 },
 {
 "id": "biwacha",
-"kanji": "枇杷茶",
-"romaji": "Biwacha",
+"name": "Biwacha",
+"native": "枇杷茶",
 "english": "Loquat tree-brown",
-"hex": "#AB6134"
+"hex": "#AB6134",
+"family": "japanese"
 },
 {
 "id": "kohaku-iro",
-"kanji": "琥珀色",
-"romaji": "Kohaku-iro",
+"name": "Kohaku-iro",
+"native": "琥珀色",
 "english": "Amber color",
-"hex": "#CA6924"
+"hex": "#CA6924",
+"family": "japanese"
 },
 {
 "id": "usuko",
-"kanji": "淡香",
-"romaji": "Usukō",
+"name": "Usukō",
+"native": "淡香",
 "english": "Pale incense",
-"hex": "#FFA565"
+"hex": "#FFA565",
+"family": "japanese"
 },
 {
 "id": "kuchiba-iro",
-"kanji": "朽葉色",
-"romaji": "Kuchiba-iro",
+"name": "Kuchiba-iro",
+"native": "朽葉色",
 "english": "Decaying leaves color",
-"hex": "#D57835"
+"hex": "#D57835",
+"family": "japanese"
 },
 {
 "id": "kincha",
-"kanji": "金茶",
-"romaji": "Kincha",
+"name": "Kincha",
+"native": "金茶",
 "english": "Golden brown",
-"hex": "#C66B27"
+"hex": "#C66B27",
+"family": "japanese"
 },
 {
 "id": "chojizome",
-"kanji": "丁子染",
-"romaji": "Chōjizome",
+"name": "Chōjizome",
+"native": "丁子染",
 "english": "Clove-dyed",
-"hex": "#A96232"
+"hex": "#A96232",
+"family": "japanese"
 },
 {
 "id": "kitsune-iro",
-"kanji": "狐色",
-"romaji": "Kitsune-iro",
+"name": "Kitsune-iro",
+"native": "狐色",
 "english": "Fox-color",
-"hex": "#985629"
+"hex": "#985629",
+"family": "japanese"
 },
 {
 "id": "fushizome",
-"kanji": "柴染",
-"romaji": "Fushizome",
+"name": "Fushizome",
+"native": "柴染",
 "english": "Brushwood-dyed",
-"hex": "#8C5939"
+"hex": "#8C5939",
+"family": "japanese"
 },
 {
 "id": "kyara-iro",
-"kanji": "伽羅色",
-"romaji": "Kyara-iro",
+"name": "Kyara-iro",
+"native": "伽羅色",
 "english": "Aloewood-color",
-"hex": "#6A432D"
+"hex": "#6A432D",
+"family": "japanese"
 },
 {
 "id": "susutake-iro",
-"kanji": "煤竹色",
-"romaji": "Susutake-iro",
+"name": "Susutake-iro",
+"native": "煤竹色",
 "english": "Weathered bamboo (lit. \"sooty\")",
-"hex": "#593A27"
+"hex": "#593A27",
+"family": "japanese"
 },
 {
 "id": "shiracha",
-"kanji": "白茶",
-"romaji": "Shiracha",
+"name": "Shiracha",
+"native": "白茶",
 "english": "White tea-colored",
-"hex": "#C48E69"
+"hex": "#C48E69",
+"family": "japanese"
 },
 {
 "id": "odo-iro",
-"kanji": "黄土色",
-"romaji": "Ōdo-iro",
+"name": "Ōdo-iro",
+"native": "黄土色",
 "english": "Ochre (lit. earthen yellow)",
-"hex": "#BE7F51"
+"hex": "#BE7F51",
+"family": "japanese"
 },
 {
 "id": "kinsusutake",
-"kanji": "銀煤竹",
-"romaji": "Kinsusutake",
+"name": "Kinsusutake",
+"native": "銀煤竹",
 "english": "Golden-grey bamboo (dried and weathered)",
-"hex": "#7D4E2D"
+"hex": "#7D4E2D",
+"family": "japanese"
 },
 {
 "id": "kigaracha",
-"kanji": "黄唐茶",
-"romaji": "Kigaracha",
+"name": "Kigaracha",
+"native": "黄唐茶",
 "english": "Chinese yellow tea-colored",
-"hex": "#B7702D"
+"hex": "#B7702D",
+"family": "japanese"
 },
 {
 "id": "kobicha",
-"kanji": "媚茶",
-"romaji": "Kobicha",
+"name": "Kobicha",
+"native": "媚茶",
 "english": "Kobi tea",
-"hex": "#6B4423"
+"hex": "#6B4423",
+"family": "japanese"
 },
 {
 "id": "akakuchiba",
-"kanji": "赤朽葉",
-"romaji": "Akakuchiba",
+"name": "Akakuchiba",
+"native": "赤朽葉",
 "english": "Red fallen leaves",
-"hex": "#DB8449"
+"hex": "#DB8449",
+"family": "japanese"
 },
 {
 "id": "asagi",
-"kanji": "浅黄",
-"romaji": "Asagi",
+"name": "Asagi",
+"native": "浅黄",
 "english": "Light yellow",
-"hex": "#F7BB7D"
+"hex": "#F7BB7D",
+"family": "japanese"
 },
 {
 "id": "yamabuki-iro",
-"kanji": "山吹色",
-"romaji": "Yamabuki-iro",
+"name": "Yamabuki-iro",
+"native": "山吹色",
 "english": "Golden yellow (Kerria japonica)",
-"hex": "#FFA400"
+"hex": "#FFA400",
+"family": "japanese"
 },
 {
 "id": "tamago-iro",
-"kanji": "玉子色",
-"romaji": "Tamago-iro",
+"name": "Tamago-iro",
+"native": "玉子色",
 "english": "Egg-colored",
-"hex": "#FFA631"
+"hex": "#FFA631",
+"family": "japanese"
 },
 {
 "id": "hajizome",
-"kanji": "櫨染",
-"romaji": "Hajizome",
+"name": "Hajizome",
+"native": "櫨染",
 "english": "Sumac-dyed",
-"hex": "#E08A1E"
+"hex": "#E08A1E",
+"family": "japanese"
 },
 {
 "id": "yamabukicha",
-"kanji": "山吹茶",
-"romaji": "Yamabukicha",
+"name": "Yamabukicha",
+"native": "山吹茶",
 "english": "Gold-brown",
-"hex": "#CB7E1F"
+"hex": "#CB7E1F",
+"family": "japanese"
 },
 {
 "id": "kuwazome",
-"kanji": "桑染",
-"romaji": "Kuwazome",
+"name": "Kuwazome",
+"native": "桑染",
 "english": "Mulberry-dyed",
-"hex": "#C57F2E"
+"hex": "#C57F2E",
+"family": "japanese"
 },
 {
 "id": "namakabe-iro",
-"kanji": "生壁色",
-"romaji": "Namakabe-iro",
+"name": "Namakabe-iro",
+"native": "生壁色",
 "english": "The color of undried plaster",
-"hex": "#785E49"
+"hex": "#785E49",
+"family": "japanese"
 },
 {
 "id": "kuchinashi",
-"kanji": "梔子",
-"romaji": "Kuchinashi",
+"name": "Kuchinashi",
+"native": "梔子",
 "english": "Cape jasmine or gardenia",
-"hex": "#FFB95A"
+"hex": "#FFB95A",
+"family": "japanese"
 },
 {
 "id": "tomorokoshi-iro",
-"kanji": "玉蜀黍色",
-"romaji": "Tōmorokoshi-iro",
+"name": "Tōmorokoshi-iro",
+"native": "玉蜀黍色",
 "english": "Corn-colored",
-"hex": "#FAA945"
+"hex": "#FAA945",
+"family": "japanese"
 },
 {
 "id": "shirotsurubami",
-"kanji": "白橡",
-"romaji": "Shirotsurubami",
+"name": "Shirotsurubami",
+"native": "白橡",
 "english": "White oak",
-"hex": "#CE9F6F"
+"hex": "#CE9F6F",
+"family": "japanese"
 },
 {
 "id": "kitsurubami",
-"kanji": "黄橡",
-"romaji": "Kitsurubami",
+"name": "Kitsurubami",
+"native": "黄橡",
 "english": "Golden oak",
-"hex": "#BB8141"
+"hex": "#BB8141",
+"family": "japanese"
 },
 {
 "id": "to-o",
-"kanji": "藤黄",
-"romaji": "Tō'ō",
+"name": "Tō'ō",
+"native": "藤黄",
 "english": "Gamboge",
-"hex": "#FFB61E"
+"hex": "#FFB61E",
+"family": "japanese"
 },
 {
 "id": "torinoko-iro",
-"kanji": "鳥の子色",
-"romaji": "Torinoko-iro",
+"name": "Torinoko-iro",
+"native": "鳥の子色",
 "english": "Eggshell paper-colored",
-"hex": "#E2BE9F"
+"hex": "#E2BE9F",
+"family": "japanese"
 },
 {
 "id": "ukon-iro",
-"kanji": "鬱金色",
-"romaji": "Ukon-iro",
+"name": "Ukon-iro",
+"native": "鬱金色",
 "english": "Turmeric-colored",
-"hex": "#E69B3A"
+"hex": "#E69B3A",
+"family": "japanese"
 },
 {
 "id": "kikuchiba",
-"kanji": "黄朽葉",
-"romaji": "Kikuchiba",
+"name": "Kikuchiba",
+"native": "黄朽葉",
 "english": "Golden fallen leaves",
-"hex": "#E29C45"
+"hex": "#E29C45",
+"family": "japanese"
 },
 {
 "id": "rikyushiracha",
-"kanji": "利休白茶",
-"romaji": "Rikyūshiracha",
+"name": "Rikyūshiracha",
+"native": "利休白茶",
 "english": "Faded Sen no Rikyū's tea",
-"hex": "#B0927A"
+"hex": "#B0927A",
+"family": "japanese"
 },
 {
 "id": "rikyucha",
-"kanji": "利休茶",
-"romaji": "Rikyūcha",
+"name": "Rikyūcha",
+"native": "利休茶",
 "english": "Sen no Rikyū's tea",
-"hex": "#826B58"
+"hex": "#826B58",
+"family": "japanese"
 },
 {
 "id": "aku-iro",
-"kanji": "灰汁色",
-"romaji": "Aku-iro",
+"name": "Aku-iro",
+"native": "灰汁色",
 "english": "Lye-colored",
-"hex": "#7F6B5D"
+"hex": "#7F6B5D",
+"family": "japanese"
 },
 {
 "id": "higosusutake",
-"kanji": "肥後煤竹",
-"romaji": "Higosusutake",
+"name": "Higosusutake",
+"native": "肥後煤竹",
 "english": "Japanese iris and sooty bamboo",
-"hex": "#7F5D3B"
+"hex": "#7F5D3B",
+"family": "japanese"
 },
 {
 "id": "rokocha",
-"kanji": "路考茶",
-"romaji": "Rokōcha",
+"name": "Rokōcha",
+"native": "路考茶",
 "english": "Contemplation in a tea garden",
-"hex": "#665343"
+"hex": "#665343",
+"family": "japanese"
 },
 {
 "id": "mirucha",
-"kanji": "海松茶",
-"romaji": "Mirucha",
+"name": "Mirucha",
+"native": "海松茶",
 "english": "Simmered seaweed",
-"hex": "#4C3D30"
+"hex": "#4C3D30",
+"family": "japanese"
 },
 {
 "id": "nataneyu-iro",
-"kanji": "菜種油色",
-"romaji": "Nataneyu-iro",
+"name": "Nataneyu-iro",
+"native": "菜種油色",
 "english": "Rapeseed oil-colored",
-"hex": "#A17917"
+"hex": "#A17917",
+"family": "japanese"
 },
 {
 "id": "kimirucha",
-"kanji": "黄海松茶",
-"romaji": "Kimirucha",
+"name": "Kimirucha",
+"native": "黄海松茶",
 "english": "Yellow Sea pine-brown",
-"hex": "#896C39"
+"hex": "#896C39",
+"family": "japanese"
 },
 {
 "id": "uguisucha",
-"kanji": "鶯茶",
-"romaji": "Uguisucha",
+"name": "Uguisucha",
+"native": "鶯茶",
 "english": "Japanese bush warbler-brown (greenish brown)",
-"hex": "#5C4827"
+"hex": "#5C4827",
+"family": "japanese"
 },
 {
 "id": "nanohanacha",
-"kanji": "菜の花色",
-"romaji": "Nanohanacha",
+"name": "Nanohanacha",
+"native": "菜の花色",
 "english": "Rape-blossom brown",
-"hex": "#E3B130"
+"hex": "#E3B130",
+"family": "japanese"
 },
 {
 "id": "kariyasu",
-"kanji": "苅萱",
-"romaji": "Kariyasu",
+"name": "Kariyasu",
+"native": "苅萱",
 "english": "Japanese triandra grass (Themeda japonica)",
-"hex": "#E2B13C"
+"hex": "#E2B13C",
+"family": "japanese"
 },
 {
 "id": "kihada",
-"kanji": "黄蘗",
-"romaji": "Kihada",
+"name": "Kihada",
+"native": "黄蘗",
 "english": "Amur cork tree (Phellodendron amurense)",
-"hex": "#F3C13A"
+"hex": "#F3C13A",
+"family": "japanese"
 },
 {
 "id": "mushikuri-iro",
-"kanji": "蒸栗色",
-"romaji": "Mushikuri-iro",
+"name": "Mushikuri-iro",
+"native": "蒸栗色",
 "english": "Steamed chestnut color",
-"hex": "#D3B17D"
+"hex": "#D3B17D",
+"family": "japanese"
 },
 {
 "id": "aokuchiba",
-"kanji": "青朽葉",
-"romaji": "Aokuchiba",
+"name": "Aokuchiba",
+"native": "青朽葉",
 "english": "Pale fallen leaves",
-"hex": "#AA8736"
+"hex": "#AA8736",
+"family": "japanese"
 },
 {
 "id": "hiwacha",
-"kanji": "鶸茶",
-"romaji": "Hiwacha",
+"name": "Hiwacha",
+"native": "鶸茶",
 "english": "Finch-brown (Cardueline finch)",
-"hex": "#957B38"
+"hex": "#957B38",
+"family": "japanese"
 },
 {
 "id": "ominaeshi",
-"kanji": "女郎花",
-"romaji": "Ominaeshi",
+"name": "Ominaeshi",
+"native": "女郎花",
 "english": "Patrinia flowers (Patrinia scabiosaefolia)",
-"hex": "#D9B611"
+"hex": "#D9B611",
+"family": "japanese"
 },
 {
 "id": "uguisu-iro",
-"kanji": "鶯色",
-"romaji": "Uguisu-iro",
+"name": "Uguisu-iro",
+"native": "鶯色",
 "english": "Japanese bush warbler-colored",
-"hex": "#645530"
+"hex": "#645530",
+"family": "japanese"
 },
 {
 "id": "hiwa-iro",
-"kanji": "鶸色",
-"romaji": "Hiwa-iro",
+"name": "Hiwa-iro",
+"native": "鶸色",
 "english": "Greenfinch color",
-"hex": "#BDA928"
+"hex": "#BDA928",
+"family": "japanese"
 },
 {
 "id": "aoshirotsurubami",
-"kanji": "青白橡",
-"romaji": "Aoshirotsurubami",
+"name": "Aoshirotsurubami",
+"native": "青白橡",
 "english": "Pale oak",
-"hex": "#9BA88D"
+"hex": "#9BA88D",
+"family": "japanese"
 },
 {
 "id": "yanagicha",
-"kanji": "柳茶",
-"romaji": "Yanagicha",
+"name": "Yanagicha",
+"native": "柳茶",
 "english": "Willow tea",
-"hex": "#9C8A4D"
+"hex": "#9C8A4D",
+"family": "japanese"
 },
 {
 "id": "rikancha",
-"kanji": "璃寛茶",
-"romaji": "Rikancha",
+"name": "Rikancha",
+"native": "璃寛茶",
 "english": "Rikan brown",
-"hex": "#534A32"
+"hex": "#534A32",
+"family": "japanese"
 },
 {
 "id": "aikobicha",
-"kanji": "藍媚茶",
-"romaji": "Aikobicha",
+"name": "Aikobicha",
+"native": "藍媚茶",
 "english": "Indigo tea",
-"hex": "#473F2D"
+"hex": "#473F2D",
+"family": "japanese"
 },
 {
 "id": "koke-iro",
-"kanji": "苔色",
-"romaji": "Koke-iro",
+"name": "Koke-iro",
+"native": "苔色",
 "english": "Moss color",
-"hex": "#8B7D3A"
+"hex": "#8B7D3A",
+"family": "japanese"
 },
 {
 "id": "miru-iro",
-"kanji": "海松色",
-"romaji": "Miru-iro",
+"name": "Miru-iro",
+"native": "海松色",
 "english": "Codium fragile seaweed color",
-"hex": "#524B2A"
+"hex": "#524B2A",
+"family": "japanese"
 },
 {
 "id": "sensaicha",
-"kanji": "千歳茶",
-"romaji": "Sensaicha",
+"name": "Sensaicha",
+"native": "千歳茶",
 "english": "Thousand year old brown",
-"hex": "#3B3429"
+"hex": "#3B3429",
+"family": "japanese"
 },
 {
 "id": "baikocha",
-"kanji": "梅幸茶",
-"romaji": "Baikōcha",
+"name": "Baikōcha",
+"native": "梅幸茶",
 "english": "Baiko brown",
-"hex": "#857C55"
+"hex": "#857C55",
+"family": "japanese"
 },
 {
 "id": "iwaicha",
-"kanji": "岩井茶",
-"romaji": "Iwaicha",
+"name": "Iwaicha",
+"native": "岩井茶",
 "english": "Iwai brown",
-"hex": "#5E5545"
+"hex": "#5E5545",
+"family": "japanese"
 },
 {
 "id": "hiwamo-egi",
-"kanji": "鶸萌黄",
-"romaji": "Hiwamo'egi",
+"name": "Hiwamo'egi",
+"native": "鶸萌黄",
 "english": "Siskin sprout yellow",
-"hex": "#7A942E"
+"hex": "#7A942E",
+"family": "japanese"
 },
 {
 "id": "yanagisusutake",
-"kanji": "柳煤竹",
-"romaji": "Yanagisusutake",
+"name": "Yanagisusutake",
+"native": "柳煤竹",
 "english": "Sooty willow bamboo",
-"hex": "#4D4B3A"
+"hex": "#4D4B3A",
+"family": "japanese"
 },
 {
 "id": "urahayanagi",
-"kanji": "裏柳",
-"romaji": "Urahayanagi",
+"name": "Urahayanagi",
+"native": "裏柳",
 "english": "Underside of willow leaves",
-"hex": "#BCB58C"
+"hex": "#BCB58C",
+"family": "japanese"
 },
 {
 "id": "usumo-egi",
-"kanji": "淡萌黄",
-"romaji": "Usumo'egi",
+"name": "Usumo'egi",
+"native": "淡萌黄",
 "english": "Pale young green onion",
-"hex": "#8DB255"
+"hex": "#8DB255",
+"family": "japanese"
 },
 {
 "id": "yanagizome",
-"kanji": "柳染",
-"romaji": "Yanagizome",
+"name": "Yanagizome",
+"native": "柳染",
 "english": "Willow-dyed",
-"hex": "#8C9E5E"
+"hex": "#8C9E5E",
+"family": "japanese"
 },
 {
 "id": "mo-egi",
-"kanji": "萌黄",
-"romaji": "Mo'egi",
+"name": "Mo'egi",
+"native": "萌黄",
 "english": "Fresh onion",
-"hex": "#5B8930"
+"hex": "#5B8930",
+"family": "japanese"
 },
 {
 "id": "aoni",
-"kanji": "青丹",
-"romaji": "Aoni",
+"name": "Aoni",
+"native": "青丹",
 "english": "Blue-black clay",
-"hex": "#52593B"
+"hex": "#52593B",
+"family": "japanese"
 },
 {
 "id": "matsuba-iro",
-"kanji": "松葉色",
-"romaji": "Matsuba-iro",
+"name": "Matsuba-iro",
+"native": "松葉色",
 "english": "Pine needle color",
-"hex": "#454D32"
+"hex": "#454D32",
+"family": "japanese"
 },
 {
 "id": "usu-ao",
-"kanji": "薄青",
-"romaji": "Usu'ao",
+"name": "Usu'ao",
+"native": "薄青",
 "english": "Pale blue",
-"hex": "#8C9C76"
+"hex": "#8C9C76",
+"family": "japanese"
 },
 {
 "id": "wakatake-iro",
-"kanji": "若竹色",
-"romaji": "Wakatake-iro",
+"name": "Wakatake-iro",
+"native": "若竹色",
 "english": "Young bamboo color",
-"hex": "#6B9362"
+"hex": "#6B9362",
+"family": "japanese"
 },
 {
 "id": "yanaginezumi",
-"kanji": "柳鼠",
-"romaji": "Yanaginezumi",
+"name": "Yanaginezumi",
+"native": "柳鼠",
 "english": "Willow grey",
-"hex": "#817B69"
+"hex": "#817B69",
+"family": "japanese"
 },
 {
 "id": "oitake-iro",
-"kanji": "老竹色",
-"romaji": "Oitake-iro",
+"name": "Oitake-iro",
+"native": "老竹色",
 "english": "Old bamboo color",
-"hex": "#5E644F"
+"hex": "#5E644F",
+"family": "japanese"
 },
 {
 "id": "chitosemidori",
-"kanji": "千歳緑",
-"romaji": "Chitosemidori",
+"name": "Chitosemidori",
+"native": "千歳緑",
 "english": "Thousand year old green",
-"hex": "#374231"
+"hex": "#374231",
+"family": "japanese"
 },
 {
 "id": "midori",
-"kanji": "緑",
-"romaji": "Midori",
+"name": "Midori",
+"native": "緑",
 "english": "Green",
-"hex": "#2A603B"
+"hex": "#2A603B",
+"family": "japanese"
 },
 {
 "id": "byakuroku",
-"kanji": "白緑",
-"romaji": "Byakuroku",
+"name": "Byakuroku",
+"native": "白緑",
 "english": "Whitish green",
-"hex": "#A5BA93"
+"hex": "#A5BA93",
+"family": "japanese"
 },
 {
 "id": "sabiseiji",
-"kanji": "錆青磁",
-"romaji": "Sabiseiji",
+"name": "Sabiseiji",
+"native": "錆青磁",
 "english": "Rusty celadon",
-"hex": "#898A74"
+"hex": "#898A74",
+"family": "japanese"
 },
 {
 "id": "rokusho",
-"kanji": "緑青",
-"romaji": "Rokushō",
+"name": "Rokushō",
+"native": "緑青",
 "english": "Patina",
-"hex": "#407A52"
+"hex": "#407A52",
+"family": "japanese"
 },
 {
 "id": "tokusa-iro",
-"kanji": "木賊色",
-"romaji": "Tokusa-iro",
+"name": "Tokusa-iro",
+"native": "木賊色",
 "english": "Horsetail color",
-"hex": "#3D5D42"
+"hex": "#3D5D42",
+"family": "japanese"
 },
 {
 "id": "onandocha",
-"kanji": "御納戸茶",
-"romaji": "Onandocha",
+"name": "Onandocha",
+"native": "御納戸茶",
 "english": "Storeroom brown",
-"hex": "#3D4035"
+"hex": "#3D4035",
+"family": "japanese"
 },
 {
 "id": "aotake-iro",
-"kanji": "青竹色",
-"romaji": "Aotake-iro",
+"name": "Aotake-iro",
+"native": "青竹色",
 "english": "Green bamboo color",
-"hex": "#006442"
+"hex": "#006442",
+"family": "japanese"
 },
 {
 "id": "rikyunezumi",
-"kanji": "利休鼠",
-"romaji": "Rikyūnezumi",
+"name": "Rikyūnezumi",
+"native": "利休鼠",
 "english": "Greyish dark green",
-"hex": "#656255"
+"hex": "#656255",
+"family": "japanese"
 },
 {
 "id": "birodo",
-"kanji": "びろうど",
-"romaji": "Birōdo",
+"name": "Birōdo",
+"native": "びろうど",
 "english": "Velvet",
-"hex": "#224634"
+"hex": "#224634",
+"family": "japanese"
 },
 {
 "id": "mushi-ao",
-"kanji": "虫襖",
-"romaji": "Mushi'ao",
+"name": "Mushi'ao",
+"native": "虫襖",
 "english": "Insect screen",
-"hex": "#2D4436"
+"hex": "#2D4436",
+"family": "japanese"
 },
 {
 "id": "aimirucha",
-"kanji": "藍海松茶",
-"romaji": "Aimirucha",
+"name": "Aimirucha",
+"native": "藍海松茶",
 "english": "Indigo Codium fragile seaweed brown",
-"hex": "#2E372E"
+"hex": "#2E372E",
+"family": "japanese"
 },
 {
 "id": "mizu-asagi",
-"kanji": "水浅葱",
-"romaji": "Mizu'asagi",
+"name": "Mizu'asagi",
+"native": "水浅葱",
 "english": "Pale green onion",
-"hex": "#749F8D"
+"hex": "#749F8D",
+"family": "japanese"
 },
 {
 "id": "seiji-iro",
-"kanji": "青磁色",
-"romaji": "Seiji-iro",
+"name": "Seiji-iro",
+"native": "青磁色",
 "english": "Celadon color",
-"hex": "#819C8B"
+"hex": "#819C8B",
+"family": "japanese"
 },
 {
 "id": "seiheki",
-"kanji": "青碧",
-"romaji": "Seiheki",
+"name": "Seiheki",
+"native": "青碧",
 "english": "Blue-green",
-"hex": "#3A6960"
+"hex": "#3A6960",
+"family": "japanese"
 },
 {
 "id": "sabitetsuonando",
-"kanji": "錆鉄御納戸",
-"romaji": "Sabitetsuonando",
+"name": "Sabitetsuonando",
+"native": "錆鉄御納戸",
 "english": "Rusty storeroom",
-"hex": "#3A403B"
+"hex": "#3A403B",
+"family": "japanese"
 },
 {
 "id": "tetsu-iro",
-"kanji": "鉄色",
-"romaji": "Tetsu-iro",
+"name": "Tetsu-iro",
+"native": "鉄色",
 "english": "Iron color",
-"hex": "#2B3733"
+"hex": "#2B3733",
+"family": "japanese"
 },
 {
 "id": "omeshicha",
-"kanji": "御召茶",
-"romaji": "Omeshicha",
+"name": "Omeshicha",
+"native": "御召茶",
 "english": "Silk crepe brown",
-"hex": "#354E4B"
+"hex": "#354E4B",
+"family": "japanese"
 },
 {
 "id": "korainando",
-"kanji": "高麗納戸",
-"romaji": "Kōrainando",
+"name": "Kōrainando",
+"native": "高麗納戸",
 "english": "Goryeo storeroom",
-"hex": "#203838"
+"hex": "#203838",
+"family": "japanese"
 },
 {
 "id": "minatonezumi",
-"kanji": "湊鼠",
-"romaji": "Minatonezumi",
+"name": "Minatonezumi",
+"native": "湊鼠",
 "english": "Harbor rat",
-"hex": "#757D75"
+"hex": "#757D75",
+"family": "japanese"
 },
 {
 "id": "aonibi",
-"kanji": "青鈍",
-"romaji": "Aonibi",
+"name": "Aonibi",
+"native": "青鈍",
 "english": "Dull blue",
-"hex": "#4F4944"
+"hex": "#4F4944",
+"family": "japanese"
 },
 {
 "id": "tetsuonando",
-"kanji": "鉄御納戸",
-"romaji": "Tetsuonando",
+"name": "Tetsuonando",
+"native": "鉄御納戸",
 "english": "Iron storage",
-"hex": "#2B3736"
+"hex": "#2B3736",
+"family": "japanese"
 },
 {
 "id": "mizu-iro",
-"kanji": "水色",
-"romaji": "Mizu-iro",
+"name": "Mizu-iro",
+"native": "水色",
 "english": "Aqua Blue color",
-"hex": "#86ABA5"
+"hex": "#86ABA5",
+"family": "japanese"
 },
 {
 "id": "sabiasagi",
-"kanji": "錆浅葱",
-"romaji": "Sabiasagi",
+"name": "Sabiasagi",
+"native": "錆浅葱",
 "english": "Rusted light-blue",
-"hex": "#6A7F7A"
+"hex": "#6A7F7A",
+"family": "japanese"
 },
 {
 "id": "kamenozoki",
-"kanji": "瓶覗",
-"romaji": "Kamenozoki",
+"name": "Kamenozoki",
+"native": "瓶覗",
 "english": "Inside of a bottle",
-"hex": "#C6C2B6"
+"hex": "#C6C2B6",
+"family": "japanese"
 },
 {
 "id": "asagi-iro",
-"kanji": "浅葱色",
-"romaji": "Asagi-iro",
+"name": "Asagi-iro",
+"native": "浅葱色",
 "english": "Light blue color",
-"hex": "#48929B"
+"hex": "#48929B",
+"family": "japanese"
 },
 {
 "id": "shinbashi-iro",
-"kanji": "新橋色",
-"romaji": "Shinbashi-iro",
+"name": "Shinbashi-iro",
+"native": "新橋色",
 "english": "\"New Bridge\" color",
-"hex": "#006C7F"
+"hex": "#006C7F",
+"family": "japanese"
 },
 {
 "id": "sabionando",
-"kanji": "錆御納戸",
-"romaji": "Sabionando",
+"name": "Sabionando",
+"native": "錆御納戸",
 "english": "Rusty storage",
-"hex": "#455859"
+"hex": "#455859",
+"family": "japanese"
 },
 {
 "id": "ainezumi",
-"kanji": "藍鼠",
-"romaji": "Ainezumi",
+"name": "Ainezumi",
+"native": "藍鼠",
 "english": "Mousy indigo",
-"hex": "#5C544E"
+"hex": "#5C544E",
+"family": "japanese"
 },
 {
 "id": "ai-iro",
-"kanji": "藍色",
-"romaji": "Ai-iro",
+"name": "Ai-iro",
+"native": "藍色",
 "english": "Indigo color",
-"hex": "#264348"
+"hex": "#264348",
+"family": "japanese"
 },
 {
 "id": "onando-iro",
-"kanji": "御納戸色",
-"romaji": "Onando-iro",
+"name": "Onando-iro",
+"native": "御納戸色",
 "english": "Onando color",
-"hex": "#364141"
+"hex": "#364141",
+"family": "japanese"
 },
 {
 "id": "hanaasagi",
-"kanji": "花浅葱",
-"romaji": "Hanaasagi",
+"name": "Hanaasagi",
+"native": "花浅葱",
 "english": "Light blue flower",
-"hex": "#1D697C"
+"hex": "#1D697C",
+"family": "japanese"
 },
 {
 "id": "chigusa-iro",
-"kanji": "千草色",
-"romaji": "Chigusa-iro",
+"name": "Chigusa-iro",
+"native": "千草色",
 "english": "Thousand herb color",
-"hex": "#317589"
+"hex": "#317589",
+"family": "japanese"
 },
 {
 "id": "masuhana-iro",
-"kanji": "舛花色",
-"romaji": "Masuhana-iro",
+"name": "Masuhana-iro",
+"native": "舛花色",
 "english": "Ichikawa family crest blue",
-"hex": "#4D646C"
+"hex": "#4D646C",
+"family": "japanese"
 },
 {
 "id": "hanada",
-"kanji": "縹",
-"romaji": "Hanada",
+"name": "Hanada",
+"native": "縹",
 "english": "Light blue silk",
-"hex": "#044F67"
+"hex": "#044F67",
+"family": "japanese"
 },
 {
 "id": "noshimehana-iro",
-"kanji": "熨斗目花色",
-"romaji": "Noshimehana-iro",
+"name": "Noshimehana-iro",
+"native": "熨斗目花色",
 "english": "Iron head flower color",
-"hex": "#344D56"
+"hex": "#344D56",
+"family": "japanese"
 },
 {
 "id": "omeshionando",
-"kanji": "御召御納戸",
-"romaji": "Omeshionando",
+"name": "Omeshionando",
+"native": "御召御納戸",
 "english": "Kimono storage",
-"hex": "#3D4C51"
+"hex": "#3D4C51",
+"family": "japanese"
 },
 {
 "id": "sora-iro",
-"kanji": "空色",
-"romaji": "Sora-iro",
+"name": "Sora-iro",
+"native": "空色",
 "english": "Sky Blue color",
-"hex": "#4D8FAC"
+"hex": "#4D8FAC",
+"family": "japanese"
 },
 {
 "id": "kurotsurubami",
-"kanji": "黒橡",
-"romaji": "Kurotsurubami",
+"name": "Kurotsurubami",
+"native": "黒橡",
 "english": "Black chestnut oak",
-"hex": "#252321"
+"hex": "#252321",
+"family": "japanese"
 },
 {
 "id": "gunjo-iro",
-"kanji": "群青色",
-"romaji": "Gunjō-iro",
+"name": "Gunjō-iro",
+"native": "群青色",
 "english": "Ultramarine color",
-"hex": "#5D8CAE"
+"hex": "#5D8CAE",
+"family": "japanese"
 },
 {
 "id": "kon",
-"kanji": "紺",
-"romaji": "Kon",
+"name": "Kon",
+"native": "紺",
 "english": "Dark blue",
-"hex": "#192236"
+"hex": "#192236",
+"family": "japanese"
 },
 {
 "id": "kachi-iro",
-"kanji": "褐色",
-"romaji": "Kachi-iro",
+"name": "Kachi-iro",
+"native": "褐色",
 "english": "Coarse wool color",
-"hex": "#181B26"
+"hex": "#181B26",
+"family": "japanese"
 },
 {
 "id": "ruri-iro",
-"kanji": "瑠璃色",
-"romaji": "Ruri-iro",
+"name": "Ruri-iro",
+"native": "瑠璃色",
 "english": "Lapis lazuli color",
-"hex": "#1F4788"
+"hex": "#1F4788",
+"family": "japanese"
 },
 {
 "id": "konjo-iro",
-"kanji": "紺青色",
-"romaji": "Konjō-iro",
+"name": "Konjō-iro",
+"native": "紺青色",
 "english": "Prussian blue color",
-"hex": "#003171"
+"hex": "#003171",
+"family": "japanese"
 },
 {
 "id": "rurikon",
-"kanji": "瑠璃紺",
-"romaji": "Rurikon",
+"name": "Rurikon",
+"native": "瑠璃紺",
 "english": "Dark blue lapis lazuli",
-"hex": "#1B294B"
+"hex": "#1B294B",
+"family": "japanese"
 },
 {
 "id": "benimidori",
-"kanji": "紅碧",
-"romaji": "Benimidori",
+"name": "Benimidori",
+"native": "紅碧",
 "english": "Stained red",
-"hex": "#78779B"
+"hex": "#78779B",
+"family": "japanese"
 },
 {
 "id": "konkikyo",
-"kanji": "紺桔梗",
-"romaji": "Konkikyō",
+"name": "Konkikyō",
+"native": "紺桔梗",
 "english": "Navy blue bellflower",
-"hex": "#191F45"
+"hex": "#191F45",
+"family": "japanese"
 },
 {
 "id": "fujinezumi",
-"kanji": "藤鼠",
-"romaji": "Fujinezumi",
+"name": "Fujinezumi",
+"native": "藤鼠",
 "english": "Mousy wisteria",
-"hex": "#766980"
+"hex": "#766980",
+"family": "japanese"
 },
 {
 "id": "benikakehana-iro",
-"kanji": "紅掛花色",
-"romaji": "Benikakehana-iro",
+"name": "Benikakehana-iro",
+"native": "紅掛花色",
 "english": "Safflower color",
-"hex": "#5A4F74"
+"hex": "#5A4F74",
+"family": "japanese"
 },
 {
 "id": "fuji-iro",
-"kanji": "藤色",
-"romaji": "Fuji-iro",
+"name": "Fuji-iro",
+"native": "藤色",
 "english": "Wisteria color",
-"hex": "#89729E"
+"hex": "#89729E",
+"family": "japanese"
 },
 {
 "id": "futa-ai",
-"kanji": "二藍",
-"romaji": "Futa'ai",
+"name": "Futa'ai",
+"native": "二藍",
 "english": "Dark indigo",
-"hex": "#614E6E"
+"hex": "#614E6E",
+"family": "japanese"
 },
 {
 "id": "fujimurasaki",
-"kanji": "藤紫",
-"romaji": "Fujimurasaki",
+"name": "Fujimurasaki",
+"native": "藤紫",
 "english": "Wisteria purple",
-"hex": "#875F9A"
+"hex": "#875F9A",
+"family": "japanese"
 },
 {
 "id": "kikyo-iro",
-"kanji": "桔梗色",
-"romaji": "Kikyō-iro",
+"name": "Kikyō-iro",
+"native": "桔梗色",
 "english": "Bellflower color",
-"hex": "#5D3F6A"
+"hex": "#5D3F6A",
+"family": "japanese"
 },
 {
 "id": "shion-iro",
-"kanji": "紫苑色",
-"romaji": "Shion-iro",
+"name": "Shion-iro",
+"native": "紫苑色",
 "english": "Tatarian aster color",
-"hex": "#976E9A"
+"hex": "#976E9A",
+"family": "japanese"
 },
 {
 "id": "shikon",
-"kanji": "紫紺",
-"romaji": "Shikon",
+"name": "Shikon",
+"native": "紫紺",
 "english": "Blue-violet",
-"hex": "#2B2028"
+"hex": "#2B2028",
+"family": "japanese"
 },
 {
 "id": "kokimurasaki",
-"kanji": "深紫",
-"romaji": "Kokimurasaki",
+"name": "Kokimurasaki",
+"native": "深紫",
 "english": "Deep purple",
-"hex": "#3A243B"
+"hex": "#3A243B",
+"family": "japanese"
 },
 {
 "id": "usu-iro",
-"kanji": "薄色",
-"romaji": "Usu-iro",
+"name": "Usu-iro",
+"native": "薄色",
 "english": "Thin color",
-"hex": "#A87CA0"
+"hex": "#A87CA0",
+"family": "japanese"
 },
 {
 "id": "hashita-iro",
-"kanji": "半色",
-"romaji": "Hashita-iro",
+"name": "Hashita-iro",
+"native": "半色",
 "english": "Half color",
-"hex": "#8D608C"
+"hex": "#8D608C",
+"family": "japanese"
 },
 {
 "id": "sumire-iro",
-"kanji": "菫色",
-"romaji": "Sumire-iro",
+"name": "Sumire-iro",
+"native": "菫色",
 "english": "Violet color",
-"hex": "#5B3256"
+"hex": "#5B3256",
+"family": "japanese"
 },
 {
 "id": "murasaki",
-"kanji": "紫",
-"romaji": "Murasaki",
+"name": "Murasaki",
+"native": "紫",
 "english": "Purple",
-"hex": "#4F284B"
+"hex": "#4F284B",
+"family": "japanese"
 },
 {
 "id": "kurobeni",
-"kanji": "黒紅",
-"romaji": "Kurobeni",
+"name": "Kurobeni",
+"native": "黒紅",
 "english": "Dark red",
-"hex": "#23191E"
+"hex": "#23191E",
+"family": "japanese"
 },
 {
 "id": "ayame-iro",
-"kanji": "菖蒲色",
-"romaji": "Ayame-iro",
+"name": "Ayame-iro",
+"native": "菖蒲色",
 "english": "Iris color",
-"hex": "#763568"
+"hex": "#763568",
+"family": "japanese"
 },
 {
 "id": "benifuji",
-"kanji": "紅藤",
-"romaji": "Benifuji",
+"name": "Benifuji",
+"native": "紅藤",
 "english": "Red wisteria",
-"hex": "#BB7796"
+"hex": "#BB7796",
+"family": "japanese"
 },
 {
 "id": "kakitsubata",
-"kanji": "杜若",
-"romaji": "Kakitsubata",
+"name": "Kakitsubata",
+"native": "杜若",
 "english": "Rabbit-ear iris",
-"hex": "#491E3C"
+"hex": "#491E3C",
+"family": "japanese"
 },
 {
 "id": "hatobanezumi",
-"kanji": "鳩羽鼠",
-"romaji": "Hatobanezumi",
+"name": "Hatobanezumi",
+"native": "鳩羽鼠",
 "english": "Dove feather grey",
-"hex": "#755D5B"
+"hex": "#755D5B",
+"family": "japanese"
 },
 {
 "id": "budonezumi",
-"kanji": "葡萄鼠",
-"romaji": "Budōnezumi",
+"name": "Budōnezumi",
+"native": "葡萄鼠",
 "english": "Grape mouse",
-"hex": "#63424B"
+"hex": "#63424B",
+"family": "japanese"
 },
 {
 "id": "ebizome",
-"kanji": "蒲萄",
-"romaji": "Ebizome",
+"name": "Ebizome",
+"native": "蒲萄",
 "english": "Vine grape",
-"hex": "#6D2B50"
+"hex": "#6D2B50",
+"family": "japanese"
 },
 {
 "id": "fujisusutake",
-"kanji": "藤煤竹",
-"romaji": "Fujisusutake",
+"name": "Fujisusutake",
+"native": "藤煤竹",
 "english": "Wisteria and burnt-bamboo",
-"hex": "#4D3B3C"
+"hex": "#4D3B3C",
+"family": "japanese"
 },
 {
 "id": "botan",
-"kanji": "牡丹",
-"romaji": "Bōtan",
+"name": "Bōtan",
+"native": "牡丹",
 "english": "Tree peony",
-"hex": "#A4345D"
+"hex": "#A4345D",
+"family": "japanese"
 },
 {
 "id": "umemurasaki",
-"kanji": "梅紫",
-"romaji": "Umemurasaki",
+"name": "Umemurasaki",
+"native": "梅紫",
 "english": "Plum purple",
-"hex": "#8F4155"
+"hex": "#8F4155",
+"family": "japanese"
 },
 {
 "id": "nisemurasaki",
-"kanji": "似せ紫",
-"romaji": "Nisemurasaki",
+"name": "Nisemurasaki",
+"native": "似せ紫",
 "english": "Fake purple",
-"hex": "#43242A"
+"hex": "#43242A",
+"family": "japanese"
 },
 {
 "id": "murasakitobi",
-"kanji": "紫鳶",
-"romaji": "Murasakitobi",
+"name": "Murasakitobi",
+"native": "紫鳶",
 "english": "Purple kite",
-"hex": "#512C31"
+"hex": "#512C31",
+"family": "japanese"
 },
 {
 "id": "su-o",
-"kanji": "蘇芳",
-"romaji": "Su'ō",
+"name": "Su'ō",
+"native": "蘇芳",
 "english": "Sappanwood",
-"hex": "#7E2639"
+"hex": "#7E2639",
+"family": "japanese"
 },
 {
 "id": "benikeshinezumi",
-"kanji": "紅消鼠",
-"romaji": "Benikeshinezumi",
+"name": "Benikeshinezumi",
+"native": "紅消鼠",
 "english": "Vanishing red mouse",
-"hex": "#44312E"
+"hex": "#44312E",
+"family": "japanese"
 },
 {
 "id": "shironeri",
-"kanji": "白練",
-"romaji": "Shironeri",
+"name": "Shironeri",
+"native": "白練",
 "english": "Unbleached silk",
-"hex": "#FFDDCA"
+"hex": "#FFDDCA",
+"family": "japanese"
 },
 {
 "id": "shironezumi",
-"kanji": "白鼠",
-"romaji": "Shironezumi",
+"name": "Shironezumi",
+"native": "白鼠",
 "english": "White mouse",
-"hex": "#B9A193"
+"hex": "#B9A193",
+"family": "japanese"
 },
 {
 "id": "ginnezumi",
-"kanji": "銀鼠",
-"romaji": "Ginnezumi",
+"name": "Ginnezumi",
+"native": "銀鼠",
 "english": "Silver-grey",
-"hex": "#97867C"
+"hex": "#97867C",
+"family": "japanese"
 },
 {
 "id": "sunezumi",
-"kanji": "素鼠",
-"romaji": "Sunezumi",
+"name": "Sunezumi",
+"native": "素鼠",
 "english": "Plain mouse",
-"hex": "#6E5F57"
+"hex": "#6E5F57",
+"family": "japanese"
 },
 {
 "id": "dobunezumi",
-"kanji": "丼鼠",
-"romaji": "Dobunezumi",
+"name": "Dobunezumi",
+"native": "丼鼠",
 "english": "Brown rat grey",
-"hex": "#4B3C39"
+"hex": "#4B3C39",
+"family": "japanese"
 },
 {
 "id": "aisumicha",
-"kanji": "藍墨茶",
-"romaji": "Aisumicha",
+"name": "Aisumicha",
+"native": "藍墨茶",
 "english": "Indigo ink brown",
-"hex": "#393432"
+"hex": "#393432",
+"family": "japanese"
 },
 {
 "id": "binrojizome",
-"kanji": "檳榔子染",
-"romaji": "Binrōjizome",
+"name": "Binrōjizome",
+"native": "檳榔子染",
 "english": "Betel nut-dyed",
-"hex": "#352925"
+"hex": "#352925",
+"family": "japanese"
 },
 {
 "id": "sumi-iro",
-"kanji": "墨色",
-"romaji": "Sumi-iro",
+"name": "Sumi-iro",
+"native": "墨色",
 "english": "Ink color",
-"hex": "#27221F"
+"hex": "#27221F",
+"family": "japanese"
 },
 {
 "id": "kokushoku",
-"kanji": "黒色",
-"romaji": "Kokushoku",
+"name": "Kokushoku",
+"native": "黒色",
 "english": "Black",
-"hex": "#171412"
+"hex": "#171412",
+"family": "japanese"
 },
 {
 "id": "aijiro",
-"kanji": "藍白",
-"romaji": "Aijiro",
+"name": "Aijiro",
+"native": "藍白",
 "english": "Indigo white",
-"hex": "#EBF6F7"
+"hex": "#EBF6F7",
+"family": "japanese"
+},
+{
+"id": "hermosa-pink",
+"name": "Hermosa Pink",
+"native": "",
+"english": "",
+"hex": "#F9C1CE",
+"family": "wada"
+},
+{
+"id": "corinthian-pink",
+"name": "Corinthian Pink",
+"native": "",
+"english": "",
+"hex": "#F8B6BA",
+"family": "wada"
+},
+{
+"id": "cameo-pink",
+"name": "Cameo Pink",
+"native": "",
+"english": "",
+"hex": "#E0B3B6",
+"family": "wada"
+},
+{
+"id": "fawn",
+"name": "Fawn",
+"native": "",
+"english": "",
+"hex": "#D1B0A7",
+"family": "wada"
+},
+{
+"id": "light-brown-drab",
+"name": "Light Brown Drab",
+"native": "",
+"english": "",
+"hex": "#B59392",
+"family": "wada"
+},
+{
+"id": "coral-red",
+"name": "Coral Red",
+"native": "",
+"english": "",
+"hex": "#F58E84",
+"family": "wada"
+},
+{
+"id": "fresh-color",
+"name": "Fresh Color",
+"native": "",
+"english": "",
+"hex": "#F6917E",
+"family": "wada"
+},
+{
+"id": "grenadine-pink",
+"name": "Grenadine Pink",
+"native": "",
+"english": "",
+"hex": "#F48067",
+"family": "wada"
+},
+{
+"id": "eosine-pink",
+"name": "Eosine Pink",
+"native": "",
+"english": "",
+"hex": "#F37F94",
+"family": "wada"
+},
+{
+"id": "spinel-red",
+"name": "Spinel Red",
+"native": "",
+"english": "",
+"hex": "#F27291",
+"family": "wada"
+},
+{
+"id": "old-rose",
+"name": "Old Rose",
+"native": "",
+"english": "",
+"hex": "#D46D7A",
+"family": "wada"
+},
+{
+"id": "eugenia-red-a",
+"name": "Eugenia Red | A",
+"native": "",
+"english": "",
+"hex": "#E2625E",
+"family": "wada"
+},
+{
+"id": "eugenia-red-b",
+"name": "Eugenia Red | B",
+"native": "",
+"english": "",
+"hex": "#DA525D",
+"family": "wada"
+},
+{
+"id": "raw-sienna",
+"name": "Raw Sienna",
+"native": "",
+"english": "",
+"hex": "#BB7125",
+"family": "wada"
+},
+{
+"id": "vinaceous-tawny",
+"name": "Vinaceous Tawny",
+"native": "",
+"english": "",
+"hex": "#C56127",
+"family": "wada"
+},
+{
+"id": "jasper-red",
+"name": "Jasper Red",
+"native": "",
+"english": "",
+"hex": "#EB5324",
+"family": "wada"
+},
+{
+"id": "spectrum-red",
+"name": "Spectrum Red",
+"native": "",
+"english": "",
+"hex": "#E31F26",
+"family": "wada"
+},
+{
+"id": "red-orange",
+"name": "Red Orange",
+"native": "",
+"english": "",
+"hex": "#DD4027",
+"family": "wada"
+},
+{
+"id": "etruscan-red",
+"name": "Etruscan Red",
+"native": "",
+"english": "",
+"hex": "#C55347",
+"family": "wada"
+},
+{
+"id": "burnt-sienna",
+"name": "Burnt Sienna",
+"native": "",
+"english": "",
+"hex": "#AE5224",
+"family": "wada"
+},
+{
+"id": "ochre-red",
+"name": "Ochre Red",
+"native": "",
+"english": "",
+"hex": "#AB544D",
+"family": "wada"
+},
+{
+"id": "scarlet",
+"name": "Scarlet",
+"native": "",
+"english": "",
+"hex": "#CB2F43",
+"family": "wada"
+},
+{
+"id": "carmine",
+"name": "Carmine",
+"native": "",
+"english": "",
+"hex": "#CC1236",
+"family": "wada"
+},
+{
+"id": "indian-lake",
+"name": "Indian Lake",
+"native": "",
+"english": "",
+"hex": "#C53C69",
+"family": "wada"
+},
+{
+"id": "rosolanc-purple",
+"name": "Rosolanc Purple",
+"native": "",
+"english": "",
+"hex": "#B73F74",
+"family": "wada"
+},
+{
+"id": "pomegranite-purple",
+"name": "Pomegranite Purple",
+"native": "",
+"english": "",
+"hex": "#B71F57",
+"family": "wada"
+},
+{
+"id": "hydrangea-red",
+"name": "Hydrangea Red",
+"native": "",
+"english": "",
+"hex": "#A94151",
+"family": "wada"
+},
+{
+"id": "brick-red",
+"name": "Brick Red",
+"native": "",
+"english": "",
+"hex": "#A84222",
+"family": "wada"
+},
+{
+"id": "carmine-red",
+"name": "Carmine Red",
+"native": "",
+"english": "",
+"hex": "#A62C37",
+"family": "wada"
+},
+{
+"id": "pompeian-red",
+"name": "Pompeian Red",
+"native": "",
+"english": "",
+"hex": "#AB2439",
+"family": "wada"
+},
+{
+"id": "red",
+"name": "Red",
+"native": "",
+"english": "",
+"hex": "#A72144",
+"family": "wada"
+},
+{
+"id": "brown",
+"name": "Brown",
+"native": "",
+"english": "",
+"hex": "#7C4226",
+"family": "wada"
+},
+{
+"id": "hay-s-russet",
+"name": "Hay's Russet",
+"native": "",
+"english": "",
+"hex": "#793327",
+"family": "wada"
+},
+{
+"id": "vandyke-red",
+"name": "Vandyke Red",
+"native": "",
+"english": "",
+"hex": "#82241F",
+"family": "wada"
+},
+{
+"id": "pansy-purple",
+"name": "Pansy Purple",
+"native": "",
+"english": "",
+"hex": "#7D133A",
+"family": "wada"
+},
+{
+"id": "pale-burnt-lake",
+"name": "Pale Burnt Lake",
+"native": "",
+"english": "",
+"hex": "#802626",
+"family": "wada"
+},
+{
+"id": "violet-red",
+"name": "Violet Red",
+"native": "",
+"english": "",
+"hex": "#642D5E",
+"family": "wada"
+},
+{
+"id": "vistoris-lake",
+"name": "Vistoris Lake",
+"native": "",
+"english": "",
+"hex": "#6D4145",
+"family": "wada"
+},
+{
+"id": "sulpher-yellow",
+"name": "Sulpher Yellow",
+"native": "",
+"english": "",
+"hex": "#F5ECC2",
+"family": "wada"
+},
+{
+"id": "pale-lemon-yellow",
+"name": "Pale Lemon Yellow",
+"native": "",
+"english": "",
+"hex": "#FFEFAE",
+"family": "wada"
+},
+{
+"id": "naples-yellow",
+"name": "Naples Yellow",
+"native": "",
+"english": "",
+"hex": "#FBE6A0",
+"family": "wada"
+},
+{
+"id": "ivory-buff",
+"name": "Ivory Buff",
+"native": "",
+"english": "",
+"hex": "#EBD3A2",
+"family": "wada"
+},
+{
+"id": "seashell-pink",
+"name": "Seashell Pink",
+"native": "",
+"english": "",
+"hex": "#FDD4BD",
+"family": "wada"
+},
+{
+"id": "light-pinkish-cinnamon",
+"name": "Light Pinkish Cinnamon",
+"native": "",
+"english": "",
+"hex": "#FCC79B",
+"family": "wada"
+},
+{
+"id": "pinkish-cinnamon",
+"name": "Pinkish Cinnamon",
+"native": "",
+"english": "",
+"hex": "#EEB480",
+"family": "wada"
+},
+{
+"id": "cinnamon-buff",
+"name": "Cinnamon Buff",
+"native": "",
+"english": "",
+"hex": "#FDC57E",
+"family": "wada"
+},
+{
+"id": "cream-yellow",
+"name": "Cream Yellow",
+"native": "",
+"english": "",
+"hex": "#FDBF68",
+"family": "wada"
+},
+{
+"id": "golden-yellow",
+"name": "Golden Yellow",
+"native": "",
+"english": "",
+"hex": "#F3A257",
+"family": "wada"
+},
+{
+"id": "vinaceous-cinnamon",
+"name": "Vinaceous Cinnamon",
+"native": "",
+"english": "",
+"hex": "#EEA78C",
+"family": "wada"
+},
+{
+"id": "ochraceous-salmon",
+"name": "Ochraceous Salmon",
+"native": "",
+"english": "",
+"hex": "#D8A37B",
+"family": "wada"
+},
+{
+"id": "isabella-color",
+"name": "Isabella Color",
+"native": "",
+"english": "",
+"hex": "#C5A56E",
+"family": "wada"
+},
+{
+"id": "maple",
+"name": "Maple",
+"native": "",
+"english": "",
+"hex": "#C59F6B",
+"family": "wada"
+},
+{
+"id": "olive-buff",
+"name": "Olive Buff",
+"native": "",
+"english": "",
+"hex": "#C1C494",
+"family": "wada"
+},
+{
+"id": "ecru",
+"name": "Ecru",
+"native": "",
+"english": "",
+"hex": "#C2AE93",
+"family": "wada"
+},
+{
+"id": "yellow",
+"name": "Yellow",
+"native": "",
+"english": "",
+"hex": "#FFF200",
+"family": "wada"
+},
+{
+"id": "lemon-yellow",
+"name": "Lemon Yellow",
+"native": "",
+"english": "",
+"hex": "#F8ED43",
+"family": "wada"
+},
+{
+"id": "apricot-yellow",
+"name": "Apricot Yellow",
+"native": "",
+"english": "",
+"hex": "#FFDD00",
+"family": "wada"
+},
+{
+"id": "pyrite-yellow",
+"name": "Pyrite Yellow",
+"native": "",
+"english": "",
+"hex": "#CAB356",
+"family": "wada"
+},
+{
+"id": "olive-ocher",
+"name": "Olive Ocher",
+"native": "",
+"english": "",
+"hex": "#D6B43E",
+"family": "wada"
+},
+{
+"id": "yellow-ocher",
+"name": "Yellow Ocher",
+"native": "",
+"english": "",
+"hex": "#E2B540",
+"family": "wada"
+},
+{
+"id": "orange-yellow",
+"name": "Orange Yellow",
+"native": "",
+"english": "",
+"hex": "#FCB315",
+"family": "wada"
+},
+{
+"id": "yellow-orange",
+"name": "Yellow Orange",
+"native": "",
+"english": "",
+"hex": "#F99D1B",
+"family": "wada"
+},
+{
+"id": "apricot-orange",
+"name": "Apricot Orange",
+"native": "",
+"english": "",
+"hex": "#F68C50",
+"family": "wada"
+},
+{
+"id": "orange",
+"name": "Orange",
+"native": "",
+"english": "",
+"hex": "#F37420",
+"family": "wada"
+},
+{
+"id": "peach-red",
+"name": "Peach Red",
+"native": "",
+"english": "",
+"hex": "#F15A30",
+"family": "wada"
+},
+{
+"id": "english-red",
+"name": "English Red",
+"native": "",
+"english": "",
+"hex": "#D96629",
+"family": "wada"
+},
+{
+"id": "cinnamon-rufous",
+"name": "Cinnamon Rufous",
+"native": "",
+"english": "",
+"hex": "#C27544",
+"family": "wada"
+},
+{
+"id": "orange-rufous",
+"name": "Orange Rufous",
+"native": "",
+"english": "",
+"hex": "#C16B27",
+"family": "wada"
+},
+{
+"id": "sulphine-yellow",
+"name": "Sulphine Yellow",
+"native": "",
+"english": "",
+"hex": "#C19F2C",
+"family": "wada"
+},
+{
+"id": "khaki",
+"name": "Khaki",
+"native": "",
+"english": "",
+"hex": "#BC892B",
+"family": "wada"
+},
+{
+"id": "citron-yellow",
+"name": "Citron Yellow",
+"native": "",
+"english": "",
+"hex": "#B2B73E",
+"family": "wada"
+},
+{
+"id": "citrine",
+"name": "Citrine",
+"native": "",
+"english": "",
+"hex": "#B09F36",
+"family": "wada"
+},
+{
+"id": "buffy-citrine",
+"name": "Buffy Citrine",
+"native": "",
+"english": "",
+"hex": "#96874D",
+"family": "wada"
+},
+{
+"id": "dark-citrine",
+"name": "Dark Citrine",
+"native": "",
+"english": "",
+"hex": "#8B835B",
+"family": "wada"
+},
+{
+"id": "light-grayish-olive",
+"name": "Light Grayish Olive",
+"native": "",
+"english": "",
+"hex": "#848061",
+"family": "wada"
+},
+{
+"id": "krongbergs-green",
+"name": "Krongbergs Green",
+"native": "",
+"english": "",
+"hex": "#84875E",
+"family": "wada"
+},
+{
+"id": "olive",
+"name": "Olive",
+"native": "",
+"english": "",
+"hex": "#837E31",
+"family": "wada"
+},
+{
+"id": "orange-citrine",
+"name": "Orange Citrine",
+"native": "",
+"english": "",
+"hex": "#986F2D",
+"family": "wada"
+},
+{
+"id": "sudan-brown",
+"name": "Sudan Brown",
+"native": "",
+"english": "",
+"hex": "#A36752",
+"family": "wada"
+},
+{
+"id": "olive-green",
+"name": "Olive Green",
+"native": "",
+"english": "",
+"hex": "#6B7140",
+"family": "wada"
+},
+{
+"id": "light-brownish-olive",
+"name": "Light Brownish Olive",
+"native": "",
+"english": "",
+"hex": "#806E4B",
+"family": "wada"
+},
+{
+"id": "deep-grayish-olive",
+"name": "Deep Grayish Olive",
+"native": "",
+"english": "",
+"hex": "#635A3A",
+"family": "wada"
+},
+{
+"id": "pale-raw-umber",
+"name": "Pale Raw Umber",
+"native": "",
+"english": "",
+"hex": "#71502F",
+"family": "wada"
+},
+{
+"id": "sepia",
+"name": "Sepia",
+"native": "",
+"english": "",
+"hex": "#644B1E",
+"family": "wada"
+},
+{
+"id": "madder-brown",
+"name": "Madder Brown",
+"native": "",
+"english": "",
+"hex": "#762C19",
+"family": "wada"
+},
+{
+"id": "mars-brown-tobacco",
+"name": "Mars Brown Tobacco",
+"native": "",
+"english": "",
+"hex": "#653514",
+"family": "wada"
+},
+{
+"id": "vandyke-brown",
+"name": "Vandyke Brown",
+"native": "",
+"english": "",
+"hex": "#4B3317",
+"family": "wada"
+},
+{
+"id": "turquoise-green",
+"name": "Turquoise Green",
+"native": "",
+"english": "",
+"hex": "#B5DECC",
+"family": "wada"
+},
+{
+"id": "glaucous-green",
+"name": "Glaucous Green",
+"native": "",
+"english": "",
+"hex": "#B4CDC2",
+"family": "wada"
+},
+{
+"id": "dark-greenish-glaucous",
+"name": "Dark Greenish Glaucous",
+"native": "",
+"english": "",
+"hex": "#B7C2A9",
+"family": "wada"
+},
+{
+"id": "yellow-green",
+"name": "Yellow Green",
+"native": "",
+"english": "",
+"hex": "#AFD472",
+"family": "wada"
+},
+{
+"id": "light-green-yellow",
+"name": "Light Green Yellow",
+"native": "",
+"english": "",
+"hex": "#C7D14F",
+"family": "wada"
+},
+{
+"id": "night-green",
+"name": "Night Green",
+"native": "",
+"english": "",
+"hex": "#87C540",
+"family": "wada"
+},
+{
+"id": "olive-yellow",
+"name": "Olive Yellow",
+"native": "",
+"english": "",
+"hex": "#A6A159",
+"family": "wada"
+},
+{
+"id": "artemesia-green",
+"name": "Artemesia Green",
+"native": "",
+"english": "",
+"hex": "#709390",
+"family": "wada"
+},
+{
+"id": "andover-green",
+"name": "Andover Green",
+"native": "",
+"english": "",
+"hex": "#6D7E77",
+"family": "wada"
+},
+{
+"id": "rainette-green",
+"name": "Rainette Green",
+"native": "",
+"english": "",
+"hex": "#8FA071",
+"family": "wada"
+},
+{
+"id": "chromium-green",
+"name": "Chromium Green",
+"native": "",
+"english": "",
+"hex": "#719470",
+"family": "wada"
+},
+{
+"id": "pistachio-green",
+"name": "Pistachio Green",
+"native": "",
+"english": "",
+"hex": "#648F7B",
+"family": "wada"
+},
+{
+"id": "sea-green",
+"name": "Sea Green",
+"native": "",
+"english": "",
+"hex": "#00B49B",
+"family": "wada"
+},
+{
+"id": "benzol-green",
+"name": "Benzol Green",
+"native": "",
+"english": "",
+"hex": "#00978D",
+"family": "wada"
+},
+{
+"id": "light-porcelain-green",
+"name": "Light Porcelain Green",
+"native": "",
+"english": "",
+"hex": "#00908A",
+"family": "wada"
+},
+{
+"id": "green",
+"name": "Green",
+"native": "",
+"english": "",
+"hex": "#489B6E",
+"family": "wada"
+},
+{
+"id": "dull-viridian-green",
+"name": "Dull Viridian Green",
+"native": "",
+"english": "",
+"hex": "#009465",
+"family": "wada"
+},
+{
+"id": "oil-green",
+"name": "Oil Green",
+"native": "",
+"english": "",
+"hex": "#819238",
+"family": "wada"
+},
+{
+"id": "diamine-green",
+"name": "Diamine Green",
+"native": "",
+"english": "",
+"hex": "#1A7444",
+"family": "wada"
+},
+{
+"id": "cossack-green",
+"name": "Cossack Green",
+"native": "",
+"english": "",
+"hex": "#437742",
+"family": "wada"
+},
+{
+"id": "lincoln-green",
+"name": "Lincoln Green",
+"native": "",
+"english": "",
+"hex": "#555832",
+"family": "wada"
+},
+{
+"id": "blackish-olive",
+"name": "Blackish Olive",
+"native": "",
+"english": "",
+"hex": "#42533E",
+"family": "wada"
+},
+{
+"id": "deep-slate-olive",
+"name": "Deep Slate Olive",
+"native": "",
+"english": "",
+"hex": "#253122",
+"family": "wada"
+},
+{
+"id": "nile-blue",
+"name": "Nile Blue",
+"native": "",
+"english": "",
+"hex": "#BCE4E5",
+"family": "wada"
+},
+{
+"id": "pale-king-s-blue",
+"name": "Pale King's Blue",
+"native": "",
+"english": "",
+"hex": "#A7D4E4",
+"family": "wada"
+},
+{
+"id": "light-glaucous-blue",
+"name": "Light Glaucous Blue",
+"native": "",
+"english": "",
+"hex": "#A5C8D1",
+"family": "wada"
+},
+{
+"id": "salvia-blue",
+"name": "Salvia Blue",
+"native": "",
+"english": "",
+"hex": "#97ACC8",
+"family": "wada"
+},
+{
+"id": "cobalt-green",
+"name": "Cobalt Green",
+"native": "",
+"english": "",
+"hex": "#96D1AA",
+"family": "wada"
+},
+{
+"id": "calamine-blue",
+"name": "Calamine BLue",
+"native": "",
+"english": "",
+"hex": "#78CDD0",
+"family": "wada"
+},
+{
+"id": "venice-green",
+"name": "Venice Green",
+"native": "",
+"english": "",
+"hex": "#62C6BF",
+"family": "wada"
+},
+{
+"id": "cerulian-blue",
+"name": "Cerulian Blue",
+"native": "",
+"english": "",
+"hex": "#0093A5",
+"family": "wada"
+},
+{
+"id": "peacock-blue",
+"name": "Peacock Blue",
+"native": "",
+"english": "",
+"hex": "#00939B",
+"family": "wada"
+},
+{
+"id": "green-blue",
+"name": "Green Blue",
+"native": "",
+"english": "",
+"hex": "#099197",
+"family": "wada"
+},
+{
+"id": "olympic-blue",
+"name": "Olympic Blue",
+"native": "",
+"english": "",
+"hex": "#5A82B3",
+"family": "wada"
+},
+{
+"id": "blue",
+"name": "Blue",
+"native": "",
+"english": "",
+"hex": "#006EB8",
+"family": "wada"
+},
+{
+"id": "antwarp-blue",
+"name": "Antwarp Blue",
+"native": "",
+"english": "",
+"hex": "#007190",
+"family": "wada"
+},
+{
+"id": "helvetia-blue",
+"name": "Helvetia Blue",
+"native": "",
+"english": "",
+"hex": "#005B8D",
+"family": "wada"
+},
+{
+"id": "dark-medici-blue",
+"name": "Dark Medici Blue",
+"native": "",
+"english": "",
+"hex": "#547076",
+"family": "wada"
+},
+{
+"id": "dusky-green",
+"name": "Dusky Green",
+"native": "",
+"english": "",
+"hex": "#004F46",
+"family": "wada"
+},
+{
+"id": "deep-lyons-blue",
+"name": "Deep Lyons Blue",
+"native": "",
+"english": "",
+"hex": "#1C4286",
+"family": "wada"
+},
+{
+"id": "violet-blue",
+"name": "Violet Blue",
+"native": "",
+"english": "",
+"hex": "#40456A",
+"family": "wada"
+},
+{
+"id": "vandar-poel-s-blue",
+"name": "Vandar Poel's Blue",
+"native": "",
+"english": "",
+"hex": "#064F6E",
+"family": "wada"
+},
+{
+"id": "dark-tyrian-blue",
+"name": "Dark Tyrian Blue",
+"native": "",
+"english": "",
+"hex": "#12354E",
+"family": "wada"
+},
+{
+"id": "dull-violet-black",
+"name": "Dull Violet Black",
+"native": "",
+"english": "",
+"hex": "#1E0E3F",
+"family": "wada"
+},
+{
+"id": "deep-indigo",
+"name": "Deep Indigo",
+"native": "",
+"english": "",
+"hex": "#051230",
+"family": "wada"
+},
+{
+"id": "deep-slate-green",
+"name": "Deep Slate Green",
+"native": "",
+"english": "",
+"hex": "#112F2C",
+"family": "wada"
+},
+{
+"id": "grayish-lavender-a",
+"name": "Grayish Lavender - A",
+"native": "",
+"english": "",
+"hex": "#B5B1D8",
+"family": "wada"
+},
+{
+"id": "grayish-lavender-b",
+"name": "Grayish Lavender - B",
+"native": "",
+"english": "",
+"hex": "#C0A9B3",
+"family": "wada"
+},
+{
+"id": "laelia-pink",
+"name": "Laelia Pink",
+"native": "",
+"english": "",
+"hex": "#CA92A8",
+"family": "wada"
+},
+{
+"id": "lilac",
+"name": "Lilac",
+"native": "",
+"english": "",
+"hex": "#B984AF",
+"family": "wada"
+},
+{
+"id": "eupatorium-purple",
+"name": "Eupatorium Purple",
+"native": "",
+"english": "",
+"hex": "#BF5892",
+"family": "wada"
+},
+{
+"id": "light-mauve",
+"name": "Light Mauve",
+"native": "",
+"english": "",
+"hex": "#9A72AA",
+"family": "wada"
+},
+{
+"id": "aconite-violet",
+"name": "Aconite Violet",
+"native": "",
+"english": "",
+"hex": "#A36AA5",
+"family": "wada"
+},
+{
+"id": "dull-blue-violet",
+"name": "Dull Blue Violet",
+"native": "",
+"english": "",
+"hex": "#80719E",
+"family": "wada"
+},
+{
+"id": "dark-soft-violet",
+"name": "Dark Soft Violet",
+"native": "",
+"english": "",
+"hex": "#66629C",
+"family": "wada"
+},
+{
+"id": "blue-violet",
+"name": "Blue Violet",
+"native": "",
+"english": "",
+"hex": "#6450A1",
+"family": "wada"
+},
+{
+"id": "purple-drab",
+"name": "Purple Drab",
+"native": "",
+"english": "",
+"hex": "#84565B",
+"family": "wada"
+},
+{
+"id": "deep-violet-plumbeous",
+"name": "Deep Violet / Plumbeous",
+"native": "",
+"english": "",
+"hex": "#70727C",
+"family": "wada"
+},
+{
+"id": "veronia-purple",
+"name": "Veronia Purple",
+"native": "",
+"english": "",
+"hex": "#8C4C62",
+"family": "wada"
+},
+{
+"id": "dark-slate-purple",
+"name": "Dark Slate Purple",
+"native": "",
+"english": "",
+"hex": "#704357",
+"family": "wada"
+},
+{
+"id": "taupe-brown",
+"name": "Taupe Brown",
+"native": "",
+"english": "",
+"hex": "#7A4456",
+"family": "wada"
+},
+{
+"id": "violet-carmine",
+"name": "Violet Carmine",
+"native": "",
+"english": "",
+"hex": "#713B4C",
+"family": "wada"
+},
+{
+"id": "violet",
+"name": "Violet",
+"native": "",
+"english": "",
+"hex": "#4F4086",
+"family": "wada"
+},
+{
+"id": "red-violet",
+"name": "Red Violet",
+"native": "",
+"english": "",
+"hex": "#59256A",
+"family": "wada"
+},
+{
+"id": "cotinga-purple",
+"name": "Cotinga Purple",
+"native": "",
+"english": "",
+"hex": "#501345",
+"family": "wada"
+},
+{
+"id": "dusky-madder-violet",
+"name": "Dusky Madder Violet",
+"native": "",
+"english": "",
+"hex": "#4E1D4C",
+"family": "wada"
+},
+{
+"id": "white",
+"name": "White",
+"native": "",
+"english": "",
+"hex": "#FFFFFF",
+"family": "wada"
+},
+{
+"id": "neutral-gray",
+"name": "Neutral Gray",
+"native": "",
+"english": "",
+"hex": "#B6BFC1",
+"family": "wada"
+},
+{
+"id": "mineral-gray",
+"name": "Mineral Gray",
+"native": "",
+"english": "",
+"hex": "#A2B0AD",
+"family": "wada"
+},
+{
+"id": "warm-gray",
+"name": "Warm Gray",
+"native": "",
+"english": "",
+"hex": "#A1A39A",
+"family": "wada"
+},
+{
+"id": "slate-color",
+"name": "Slate Color",
+"native": "",
+"english": "",
+"hex": "#34454C",
+"family": "wada"
+},
+{
+"id": "black",
+"name": "Black",
+"native": "",
+"english": "",
+"hex": "#111314",
+"family": "wada"
+},
+{
+"id": "cheong",
+"name": "Cheong",
+"native": "청",
+"english": "Blue, east",
+"hex": "#1F4E9E",
+"family": "korean"
+},
+{
+"id": "jeok",
+"name": "Jeok",
+"native": "적",
+"english": "Red, south",
+"hex": "#C2262E",
+"family": "korean"
+},
+{
+"id": "hwang",
+"name": "Hwang",
+"native": "황",
+"english": "Yellow, centre",
+"hex": "#F2C230",
+"family": "korean"
+},
+{
+"id": "baek",
+"name": "Baek",
+"native": "백",
+"english": "White, west",
+"hex": "#F5F2E8",
+"family": "korean"
+},
+{
+"id": "heuk",
+"name": "Heuk",
+"native": "흑",
+"english": "Black, north",
+"hex": "#1C1B1A",
+"family": "korean"
+},
+{
+"id": "nok",
+"name": "Nok",
+"native": "녹",
+"english": "Green",
+"hex": "#3F8F4F",
+"family": "korean"
+},
+{
+"id": "byeok",
+"name": "Byeok",
+"native": "벽",
+"english": "Sky blue",
+"hex": "#7FB6D9",
+"family": "korean"
+},
+{
+"id": "hong",
+"name": "Hong",
+"native": "홍",
+"english": "Pink red",
+"hex": "#E0566E",
+"family": "korean"
+},
+{
+"id": "yuhwang",
+"name": "Yuhwang",
+"native": "유황",
+"english": "Sulphur yellow",
+"hex": "#D9C36A",
+"family": "korean"
+},
+{
+"id": "ja",
+"name": "Ja",
+"native": "자",
+"english": "Purple",
+"hex": "#6B3F7A",
+"family": "korean"
+},
+{
+"id": "juhwang",
+"name": "Juhwang",
+"native": "주황",
+"english": "Orange",
+"hex": "#E8792B",
+"family": "korean"
+},
+{
+"id": "namsaek",
+"name": "Namsaek",
+"native": "남색",
+"english": "Indigo",
+"hex": "#1E2F5C",
+"family": "korean"
+},
+{
+"id": "jaju",
+"name": "Jaju",
+"native": "자주",
+"english": "Red purple",
+"hex": "#8E2A5B",
+"family": "korean"
+},
+{
+"id": "oksaek",
+"name": "Oksaek",
+"native": "옥색",
+"english": "Jade",
+"hex": "#9FD3C1",
+"family": "korean"
+},
+{
+"id": "bisaek",
+"name": "Bisaek",
+"native": "비색",
+"english": "Celadon",
+"hex": "#8FB9A8",
+"family": "korean"
+},
+{
+"id": "chija",
+"name": "Chija",
+"native": "치자색",
+"english": "Gardenia yellow",
+"hex": "#F0B323",
+"family": "korean"
+},
+{
+"id": "songhwa",
+"name": "Songhwa",
+"native": "송화색",
+"english": "Pine pollen yellow",
+"hex": "#E6D58A",
+"family": "korean"
+},
+{
+"id": "dahong",
+"name": "Dahong",
+"native": "다홍",
+"english": "Scarlet",
+"hex": "#E03A2F",
+"family": "korean"
+},
+{
+"id": "bunhong",
+"name": "Bunhong",
+"native": "분홍",
+"english": "Pink",
+"hex": "#F2A7B5",
+"family": "korean"
+},
+{
+"id": "yeondu",
+"name": "Yeondu",
+"native": "연두",
+"english": "Yellow green",
+"hex": "#A8CF5A",
+"family": "korean"
+},
+{
+"id": "jjok",
+"name": "Jjok",
+"native": "쪽빛",
+"english": "Indigo plant blue",
+"hex": "#2E5E8C",
+"family": "korean"
+},
+{
+"id": "hoesaek",
+"name": "Hoesaek",
+"native": "회색",
+"english": "Grey",
+"hex": "#8C8C88",
+"family": "korean"
+},
+{
+"id": "galsaek",
+"name": "Galsaek",
+"native": "갈색",
+"english": "Brown",
+"hex": "#6E4B33",
+"family": "korean"
+},
+{
+"id": "seokganju",
+"name": "Seokganju",
+"native": "석간주",
+"english": "Red ochre (dancheong)",
+"hex": "#8B3A2B",
+"family": "korean"
+},
+{
+"id": "noerok",
+"name": "Noerok",
+"native": "뇌록",
+"english": "Base green (dancheong)",
+"hex": "#5F8F7A",
+"family": "korean"
+},
+{
+"id": "samcheong",
+"name": "Samcheong",
+"native": "삼청",
+"english": "Bright blue (dancheong)",
+"hex": "#2F6FB0",
+"family": "korean"
+},
+{
+"id": "yuksaek",
+"name": "Yuksaek",
+"native": "육색",
+"english": "Flesh pink (dancheong)",
+"hex": "#F0C4A8",
+"family": "korean"
+},
+{
+"id": "jangdan",
+"name": "Jangdan",
+"native": "장단",
+"english": "Orange red (dancheong)",
+"hex": "#E4572E",
+"family": "korean"
+},
+{
+"id": "yangnok",
+"name": "Yangnok",
+"native": "양록",
+"english": "Bright green (dancheong)",
+"hex": "#4FB06A",
+"family": "korean"
+},
+{
+"id": "hayeop",
+"name": "Hayeop",
+"native": "하엽",
+"english": "Lotus leaf green (dancheong)",
+"hex": "#2F5D45",
+"family": "korean"
 }
 ]

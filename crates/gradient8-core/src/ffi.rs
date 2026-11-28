@@ -30,6 +30,18 @@ pub struct SizePreset {
     pub height: u32,
 }
 
+#[derive(uniffi::Record)]
+pub struct Family {
+    pub id: String,
+    pub title: String,
+}
+
+/// The collections of colours and presets, in display order.
+#[uniffi::export]
+pub fn all_families() -> Vec<Family> {
+    crate::FAMILIES.iter().map(|&(id, title)| Family { id: id.into(), title: title.into() }).collect()
+}
+
 /// Straight RGBA8, `width * height * 4` bytes.
 #[uniffi::export]
 pub fn render_rgba(spec: Spec, width: u32, height: u32) -> Result<Vec<u8>, GradientError> {
@@ -87,5 +99,6 @@ mod tests {
         assert_eq!(color_hex("ai-iro".into()).unwrap(), crate::palette().iter().find(|c| c.id == "ai-iro").unwrap().hex);
         assert!(mono_spec("nope".into()).is_err());
         assert_eq!(all_sizes().len(), crate::sizes::SIZES.len());
+        assert_eq!(all_families().len(), crate::FAMILIES.len());
     }
 }
