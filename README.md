@@ -52,6 +52,16 @@ kasane render --mono ai-iro --format swift,css,svg
 `--size` and `--format` take several values, so one run can produce every preset at every size.
 Colours are palette ids (`kasane list colors`) or `#RRGGBB`.
 
+## Use it from Claude
+
+`skills/kasane` is a [Claude skill](https://code.claude.com/docs/en/skills) that teaches Claude to
+drive the `kasane` command: ask for "a calm dark wallpaper for my iPhone" or "a pastel hero
+background and its CSS" and it picks colours, renders, checks the result and hands you the file.
+
+```sh
+cp -R skills/kasane ~/.claude/skills/      # needs the `kasane` command on your PATH
+```
+
 ## Build from source
 
 You need Rust 1.88 or later, Xcode 26 or later, and [XcodeGen](https://github.com/yonaskolb/XcodeGen).

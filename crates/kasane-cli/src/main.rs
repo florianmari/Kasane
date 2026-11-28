@@ -5,7 +5,7 @@ use std::path::PathBuf;
 use std::process::ExitCode;
 
 #[derive(Parser)]
-#[command(name = "kasane", about = "Generate gradients from traditional and app colour collections, at any size")]
+#[command(name = "kasane", version, about = "Generate gradients from traditional and app colour collections, at any size")]
 struct Cli {
     #[command(subcommand)]
     command: Command,
