@@ -34,6 +34,8 @@ final class Model {
     private(set) var collections = Shelf.load()
     /// The saved file the gradient on screen came from; nil for a built-in preset, which is never written to.
     private(set) var opened: URL?
+    /// The Save panel is up. Here, not in the view, so File > Save can raise it.
+    var saving = false
     var search = ""
     /// Closed sidebar folders, as "presets/wada" or "colours/korean". The first family starts open.
     var closedFolders: Set<String>
@@ -124,6 +126,11 @@ final class Model {
             return
         }
         write(name: name, to: folder.appending(path: "\(UUID().uuidString).json"))
+    }
+
+    /// File > Save: a saved gradient is written straight back; anything else asks where to go.
+    func saveCommand() {
+        if opened != nil { update(name: spec.name) } else { saving = true }
     }
 
     /// Overwrites the saved gradient that is open.

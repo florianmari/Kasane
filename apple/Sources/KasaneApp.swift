@@ -3,6 +3,9 @@ import SwiftUI
 @main
 struct KasaneApp: App {
     @State private var model = Model()
+    #if os(macOS)
+    @AppStorage("sidebarShown") private var sidebarShown = true
+    #endif
 
     var body: some Scene {
         WindowGroup {
@@ -24,6 +27,18 @@ struct KasaneApp: App {
         .commands {
             CommandGroup(after: .appInfo) {
                 Button("Install Command Line Tool…") { CommandLineTool.install() }
+            }
+            CommandGroup(replacing: .saveItem) {
+                Button("Save") { model.saveCommand() }
+                    .keyboardShortcut("s")
+                Button("Save As…") { model.saving = true }
+                    .keyboardShortcut("s", modifiers: [.command, .shift])
+            }
+            CommandGroup(replacing: .sidebar) {
+                Button(sidebarShown ? "Hide Sidebar" : "Show Sidebar") {
+                    withAnimation(Metrics.arrive) { sidebarShown.toggle() }
+                }
+                .keyboardShortcut("d")
             }
         }
         #endif
@@ -84,13 +99,8 @@ struct ContentView: View {
         }
         .background { Chrome() }
         .background { WindowLights(visible: docked || peeking) }
-        // ⌘S works whether or not the sidebar, and the button in it, is on screen.
-        .background {
-            Button("Show or hide the sidebar", action: toggle)
-                .keyboardShortcut("s", modifiers: .command)
-                .opacity(0)
-                .accessibilityHidden(true)
-        }
+        // ⌘D in the View menu flips `docked` from outside this view.
+        .onChange(of: docked) { peeking = false }
         .containerBackground(.ultraThinMaterial, for: .window)
         .ignoresSafeArea()
         .task(id: model.previewKey) { await model.refreshPreview() }

@@ -24,7 +24,7 @@ struct Sidebar: View {
                 .buttonStyle(.glass)
                 .buttonBorderShape(.circle)
                 .controlSize(.large)
-                .help(pinned ? "Hide the sidebar (⌘S)" : "Keep the sidebar open (⌘S)")
+                .help(pinned ? "Hide the sidebar (⌘D)" : "Keep the sidebar open (⌘D)")
                 Spacer()
             }
             .padding(.leading, 94)

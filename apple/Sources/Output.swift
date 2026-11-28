@@ -11,11 +11,11 @@ struct OutputButtons: View {
     @Environment(\.compact) private var compact
     @State private var sizing = false
     @State private var exporting = false
-    @State private var saving = false
     /// Off when the header is too narrow for the gradient's name and the size's name together.
     var namesSize = true
 
     var body: some View {
+        @Bindable var model = model
         GlassEffectContainer {
             HStack(spacing: 8) {
                 Button { sizing = true } label: {
@@ -33,11 +33,11 @@ struct OutputButtons: View {
                 .help("Choose the canvas size")
                 .popover(isPresented: $sizing, arrowEdge: .top) { SizePanel().presentationCompactAdaptation(.popover) }
 
-                Button("Save", systemImage: "bookmark") { saving = true }
+                Button("Save", systemImage: "bookmark") { model.saving = true }
                     .labelStyle(RoomyLabel())
                     .buttonStyle(.glass)
-                    .help("Keep this gradient in a collection")
-                    .popover(isPresented: $saving, arrowEdge: .top) { SavePanel { saving = false }.presentationCompactAdaptation(.popover) }
+                    .help("Keep this gradient in a collection (⌘S)")
+                    .popover(isPresented: $model.saving, arrowEdge: .top) { SavePanel { model.saving = false }.presentationCompactAdaptation(.popover) }
 
                 Button("Export", systemImage: "square.and.arrow.up") { exporting = true }
                     .labelStyle(RoomyLabel())
