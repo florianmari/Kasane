@@ -3,8 +3,6 @@ import SwiftUI
 /// The slim bar under the artwork: colours, style, and two popovers for the fine controls.
 struct Composer: View {
     @Environment(Model.self) private var model
-    /// Index of the stop whose editor is open.
-    @State private var editing: Int?
     @State private var adjusting = false
     @State private var graining = false
 
@@ -43,7 +41,6 @@ struct Composer: View {
                 let selected = index == model.stop
                 Button {
                     withAnimation(.bouncy(duration: 0.25)) { model.stop = index }
-                    editing = index
                 } label: {
                     Circle()
                         .fill(Color(gradient: value))
@@ -53,7 +50,7 @@ struct Composer: View {
                         .shadow(color: Color(gradient: value).opacity(selected ? 0.6 : 0), radius: 8)
                 }
                 .buttonStyle(.plain)
-                .help("Click to edit, right-click for more")
+                .help("Click to edit in the panel on the right, right-click for more")
                 .transition(.scale(scale: 0.2).combined(with: .opacity))
                 .contextMenu {
                     Button("Make Shades of This Colour", systemImage: "circle.lefthalf.filled") {
@@ -66,49 +63,12 @@ struct Composer: View {
                     }
                     .disabled(model.spec.colors.count <= 2)
                 }
-                .popover(isPresented: Binding(get: { editing == index }, set: { if !$0 { editing = nil } }), arrowEdge: .top) {
-                    StopEditor { editing = nil }
-                }
             }
             Button("Add a colour", systemImage: "plus") { model.addStop() }
                 .labelStyle(.iconOnly)
                 .buttonBorderShape(.circle)
                 .help("Add a colour")
         }
-    }
-}
-
-/// Edits the selected colour stop.
-private struct StopEditor: View {
-    @Environment(Model.self) private var model
-    let close: () -> Void
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: 12) {
-            ColourPicker()
-            Text("Traditional colours are in the sidebar under Colours.")
-                .font(.caption)
-                .foregroundStyle(.secondary)
-                .fixedSize(horizontal: false, vertical: true)
-
-            Divider()
-
-            Button("Make shades of this colour", systemImage: "circle.lefthalf.filled") {
-                model.makeMono()
-                close()
-            }
-            Text("Replaces every colour in the gradient with five tones of this one, from light to dark.")
-                .font(.caption)
-                .foregroundStyle(.secondary)
-                .fixedSize(horizontal: false, vertical: true)
-            Button("Remove this colour", systemImage: "trash", role: .destructive) {
-                model.removeStop()
-                close()
-            }
-            .disabled(model.spec.colors.count <= 2)
-        }
-        .padding(16)
-        .frame(width: 300)
     }
 }
 

@@ -6,7 +6,7 @@ Kasane (襲) is the Heian court art of layering colours. This is a native macOS 
 tool and a Rust engine for making gradients out of colours that have names and histories, and
 exporting them as images or as code.
 
-![Kasane showing a dawn gradient built from five traditional Japanese colours](docs/screenshot.png)
+![Kasane showing a dawn gradient built from five traditional Japanese colours, with the OKLCH picker](docs/screenshot.png)
 
 ## What it does
 
@@ -26,9 +26,10 @@ exporting them as images or as code.
 - **Any size.** Device presets from iPhone and iPad to Pro Display XDR, or any width × height.
   A 16 000 × 16 000 PNG takes about four seconds on an M-series Mac.
 - **Seven export formats.** PNG, JPG and TIFF images; SVG, CSS and SwiftUI code; JSON presets.
-- **Three colour pickers.** OKLCH with a gamut disc, a saturation/brightness square, and a hue wheel.
+- **Three colour pickers** in a panel beside the gradient, so the artwork is never covered: OKLCH
+  with a gamut disc, a saturation/brightness square, and a hue wheel.
 
-![The OKLCH colour picker, showing which colours the screen can display at this lightness](docs/picker.png)
+![An air gradient in hydrangea colours, with the hue wheel picker](docs/picker.png)
 
 ## Install
 
@@ -63,6 +64,8 @@ cargo build --release -p kasane-cli                 # the `kasane` command
 ./apple/build-rust.sh                               # engine for macOS and iOS, plus Swift bindings
 cd apple && xcodegen && open Kasane.xcodeproj       # then build and run in Xcode
 ```
+
+`apple/release.sh` builds a Developer ID-signed, notarised `Kasane.zip`; its header says what it needs.
 
 `build-rust.sh` needs the `aarch64-apple-darwin`, `aarch64-apple-ios` and `aarch64-apple-ios-sim`
 Rust targets (`rustup target add …`).

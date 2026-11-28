@@ -33,7 +33,13 @@ struct ContentView: View {
                 .overlay(RoundedRectangle(cornerRadius: Metrics.card, style: .continuous).strokeBorder(.white.opacity(0.1)))
                 .shadow(color: .black.opacity(0.14), radius: 24, y: 8)
                 .padding(.leading, docked ? Metrics.sidebar : Metrics.inset)
-                .padding([.vertical, .trailing], Metrics.inset)
+                .padding(.trailing, Metrics.inspector)
+                .padding(.vertical, Metrics.inset)
+
+            // The colour panel is always there, so the gradient is never covered.
+            Inspector()
+                .frame(width: Metrics.inspector)
+                .frame(maxWidth: .infinity, alignment: .trailing)
 
             if !docked {
                 // Wider than the window's own resize margin, which swallows the first few points.
@@ -126,6 +132,7 @@ enum Metrics {
     static let inset: CGFloat = 8
     static let card: CGFloat = window - inset
     static let sidebar: CGFloat = 236
+    static let inspector: CGFloat = 292
     static let header: CGFloat = 52
     /// A quiet warm sand instead of system blue, for folders, sliders and toggles.
     /// Applied where needed, not app-wide: as a global tint it floods every glass button.
