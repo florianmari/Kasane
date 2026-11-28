@@ -1,0 +1,91 @@
+//! The surface exposed to Swift through UniFFI. Thin wrappers only: no logic lives here.
+
+use crate::export::Format;
+use crate::{PaletteColor, Spec};
+use std::path::Path;
+
+#[derive(Debug, uniffi::Error)]
+#[uniffi(flat_error)]
+pub enum GradientError {
+    Invalid(String),
+}
+
+impl std::fmt::Display for GradientError {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        let Self::Invalid(message) = self;
+        f.write_str(message)
+    }
+}
+
+impl From<String> for GradientError {
+    fn from(message: String) -> Self {
+        Self::Invalid(message)
+    }
+}
+
+#[derive(uniffi::Record)]
+pub struct SizePreset {
+    pub name: String,
+    pub width: u32,
+    pub height: u32,
+}
+
+/// Straight RGBA8, `width * height * 4` bytes.
+#[uniffi::export]
+pub fn render_rgba(spec: Spec, width: u32, height: u32) -> Result<Vec<u8>, GradientError> {
+    Ok(crate::render(&spec, width, height)?)
+}
+
+#[uniffi::export]
+pub fn export_file(spec: Spec, width: u32, height: u32, format: Format, path: String) -> Result<(), GradientError> {
+    Ok(crate::export::export(&spec, width, height, format, Path::new(&path))?)
+}
+
+/// SVG, CSS, SwiftUI or JSON as text.
+#[uniffi::export]
+pub fn export_code(spec: Spec, width: u32, height: u32, format: Format) -> Result<String, GradientError> {
+    Ok(crate::export::code(&spec, width, height, format)?)
+}
+
+#[uniffi::export]
+pub fn all_presets() -> Vec<Spec> {
+    crate::presets().to_vec()
+}
+
+#[uniffi::export]
+pub fn all_colors() -> Vec<PaletteColor> {
+    crate::palette().to_vec()
+}
+
+#[uniffi::export]
+pub fn all_sizes() -> Vec<SizePreset> {
+    crate::sizes::SIZES.iter().map(|&(name, width, height)| SizePreset { name: name.into(), width, height }).collect()
+}
+
+/// A light-to-dark gradient through one colour (palette id or #RRGGBB).
+#[uniffi::export]
+pub fn mono_spec(color: String) -> Result<Spec, GradientError> {
+    Ok(crate::mono(&color)?)
+}
+
+/// A palette id or #RRGGBB as #RRGGBB.
+#[uniffi::export]
+pub fn color_hex(color: String) -> Result<String, GradientError> {
+    Ok(crate::color::to_hex(crate::resolve(&color)?))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn wrappers_pass_results_and_errors_through() {
+        let spec = all_presets().remove(0);
+        assert_eq!(render_rgba(spec.clone(), 8, 4).unwrap().len(), 8 * 4 * 4);
+        assert!(render_rgba(spec.clone(), 0, 4).unwrap_err().to_string().contains("1x1"));
+        assert!(export_code(spec, 8, 4, Format::Css).unwrap().contains("gradient("));
+        assert_eq!(color_hex("ai-iro".into()).unwrap(), crate::palette().iter().find(|c| c.id == "ai-iro").unwrap().hex);
+        assert!(mono_spec("nope".into()).is_err());
+        assert_eq!(all_sizes().len(), crate::sizes::SIZES.len());
+    }
+}

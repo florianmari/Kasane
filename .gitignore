@@ -1,0 +1,8 @@
+target/
+out/
+apple/Generated/
+apple/Gradient8Core.xcframework/
+apple/Gradient8.xcodeproj/
+apple/build/
+.DS_Store
+xcuserdata/

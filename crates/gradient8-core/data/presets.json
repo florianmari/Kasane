@@ -1,0 +1,475 @@
+[
+ {
+  "name": "haru-akebono",
+  "style": "linear",
+  "colors": [
+   "sakura-iro",
+   "akebono-iro",
+   "fuji-iro"
+  ]
+ },
+ {
+  "name": "sakura",
+  "style": "linear",
+  "colors": [
+   "shironeri",
+   "sakura-iro",
+   "momo-iro"
+  ]
+ },
+ {
+  "name": "kobai",
+  "style": "linear",
+  "colors": [
+   "sakura-iro",
+   "kobai-iro",
+   "nakabeni"
+  ],
+  "angle": 160
+ },
+ {
+  "name": "fuji-dana",
+  "style": "linear",
+  "colors": [
+   "fuji-iro",
+   "fujimurasaki",
+   "kikyo-iro"
+  ]
+ },
+ {
+  "name": "wakatake",
+  "style": "linear",
+  "colors": [
+   "byakuroku",
+   "wakatake-iro",
+   "aotake-iro"
+  ],
+  "angle": 200
+ },
+ {
+  "name": "matsu",
+  "style": "linear",
+  "colors": [
+   "usumo-egi",
+   "mo-egi",
+   "matsuba-iro",
+   "chitosemidori"
+  ]
+ },
+ {
+  "name": "natsu-umi",
+  "style": "linear",
+  "colors": [
+   "kamenozoki",
+   "asagi-iro",
+   "hanada",
+   "kon"
+  ]
+ },
+ {
+  "name": "ai-zome",
+  "style": "linear",
+  "colors": [
+   "kamenozoki",
+   "mizu-asagi",
+   "asagi-iro",
+   "hanada",
+   "ai-iro",
+   "kon"
+  ],
+  "angle": 90
+ },
+ {
+  "name": "yuyake",
+  "style": "linear",
+  "colors": [
+   "shikon",
+   "enji-iro",
+   "shu-iro",
+   "kanzo-iro",
+   "yamabuki-iro"
+  ]
+ },
+ {
+  "name": "momiji",
+  "style": "linear",
+  "colors": [
+   "kariyasu",
+   "kuchiba-iro",
+   "akakuchiba",
+   "benihi",
+   "ebicha"
+  ],
+  "angle": 135
+ },
+ {
+  "name": "kaki",
+  "style": "linear",
+  "colors": [
+   "usugaki",
+   "araigaki",
+   "terigaki",
+   "kakishibu-iro"
+  ]
+ },
+ {
+  "name": "yoake",
+  "style": "linear",
+  "colors": [
+   "kon",
+   "konkikyo",
+   "fuji-iro",
+   "akebono-iro",
+   "tamago-iro"
+  ]
+ },
+ {
+  "name": "fuyu-zora",
+  "style": "linear",
+  "colors": [
+   "shironezumi",
+   "minatonezumi",
+   "ainezumi",
+   "tetsu-iro"
+  ]
+ },
+ {
+  "name": "yuki",
+  "style": "linear",
+  "colors": [
+   "shironeri",
+   "shironezumi",
+   "ginnezumi"
+  ],
+  "angle": 160
+ },
+ {
+  "name": "sumi",
+  "style": "linear",
+  "colors": [
+   "shironeri",
+   "ginnezumi",
+   "sunezumi",
+   "sumi-iro",
+   "kokushoku"
+  ]
+ },
+ {
+  "name": "murasaki",
+  "style": "linear",
+  "colors": [
+   "usu-iro",
+   "hashita-iro",
+   "murasaki",
+   "kokimurasaki"
+  ]
+ },
+ {
+  "name": "beni",
+  "style": "linear",
+  "colors": [
+   "usubeni",
+   "karakurenai",
+   "akabeni",
+   "enji-iro"
+  ],
+  "angle": 135
+ },
+ {
+  "name": "cha",
+  "style": "linear",
+  "colors": [
+   "shiracha",
+   "kincha",
+   "kabacha",
+   "kogecha"
+  ]
+ },
+ {
+  "name": "rikyu",
+  "style": "linear",
+  "colors": [
+   "rikyushiracha",
+   "rikyucha",
+   "rikyunezumi"
+  ],
+  "angle": 45
+ },
+ {
+  "name": "koke-niwa",
+  "style": "linear",
+  "colors": [
+   "hiwa-iro",
+   "koke-iro",
+   "miru-iro",
+   "sensaicha"
+  ]
+ },
+ {
+  "name": "ruri",
+  "style": "linear",
+  "colors": [
+   "sora-iro",
+   "gunjo-iro",
+   "ruri-iro",
+   "rurikon"
+  ]
+ },
+ {
+  "name": "kikyo",
+  "style": "linear",
+  "colors": [
+   "fujinezumi",
+   "kikyo-iro",
+   "konkikyo"
+  ],
+  "angle": 200
+ },
+ {
+  "name": "ayame",
+  "style": "linear",
+  "colors": [
+   "benifuji",
+   "ayame-iro",
+   "kakitsubata"
+  ],
+  "angle": 135
+ },
+ {
+  "name": "botan",
+  "style": "linear",
+  "colors": [
+   "sakura-iro",
+   "botan",
+   "umemurasaki"
+  ]
+ },
+ {
+  "name": "tasogare",
+  "style": "linear",
+  "colors": [
+   "kachi-iro",
+   "konjo-iro",
+   "shion-iro",
+   "benikakehana-iro",
+   "kanzo-iro"
+  ]
+ },
+ {
+  "name": "seiji",
+  "style": "linear",
+  "colors": [
+   "byakuroku",
+   "seiji-iro",
+   "sabiseiji"
+  ],
+  "angle": 120
+ },
+ {
+  "name": "kohaku",
+  "style": "linear",
+  "colors": [
+   "tamago-iro",
+   "kohaku-iro",
+   "kitsune-iro"
+  ]
+ },
+ {
+  "name": "yamabuki",
+  "style": "linear",
+  "colors": [
+   "torinoko-iro",
+   "tamago-iro",
+   "yamabuki-iro",
+   "ukon-iro"
+  ],
+  "angle": 150
+ },
+ {
+  "name": "hinode",
+  "style": "radial",
+  "colors": [
+   "yamabuki-iro",
+   "shu-iro",
+   "enji-iro",
+   "kachi-iro"
+  ],
+  "center_y": 1.0
+ },
+ {
+  "name": "tsuki",
+  "style": "radial",
+  "colors": [
+   "torinoko-iro",
+   "minatonezumi",
+   "kon",
+   "kachi-iro"
+  ],
+  "center_y": 0.35
+ },
+ {
+  "name": "hotaru",
+  "style": "radial",
+  "colors": [
+   "hiwa-iro",
+   "tokusa-iro",
+   "tetsu-iro",
+   "kokushoku"
+  ],
+  "center_y": 0.6
+ },
+ {
+  "name": "chochin",
+  "style": "radial",
+  "colors": [
+   "tamago-iro",
+   "kanzo-iro",
+   "benihi",
+   "kurotobi"
+  ]
+ },
+ {
+  "name": "kasumi",
+  "style": "air",
+  "colors": [
+   "sakura-iro",
+   "fuji-iro",
+   "mizu-iro",
+   "shironeri"
+  ],
+  "softness": 0.3,
+  "seed": 3
+ },
+ {
+  "name": "asagiri",
+  "style": "air",
+  "colors": [
+   "shironezumi",
+   "kamenozoki",
+   "byakuroku",
+   "usu-iro"
+  ],
+  "softness": 0.35,
+  "seed": 8
+ },
+ {
+  "name": "ajisai",
+  "style": "air",
+  "colors": [
+   "fuji-iro",
+   "sora-iro",
+   "kikyo-iro",
+   "mizu-iro",
+   "benifuji"
+  ],
+  "softness": 0.25,
+  "seed": 5
+ },
+ {
+  "name": "hanabi",
+  "style": "air",
+  "colors": [
+   "kon",
+   "botan",
+   "yamabuki-iro",
+   "asagi-iro",
+   "kachi-iro"
+  ],
+  "softness": 0.22,
+  "seed": 12
+ },
+ {
+  "name": "shinryoku",
+  "style": "air",
+  "colors": [
+   "hiwa-iro",
+   "wakatake-iro",
+   "mo-egi",
+   "byakuroku"
+  ],
+  "softness": 0.3,
+  "seed": 21
+ },
+ {
+  "name": "yugure",
+  "style": "air",
+  "colors": [
+   "shu-iro",
+   "ebizome",
+   "konjo-iro",
+   "kanzo-iro"
+  ],
+  "softness": 0.3,
+  "seed": 4
+ },
+ {
+  "name": "umi-no-soko",
+  "style": "air",
+  "colors": [
+   "ruri-iro",
+   "tetsu-iro",
+   "asagi-iro",
+   "kachi-iro"
+  ],
+  "softness": 0.28,
+  "seed": 9
+ },
+ {
+  "name": "dither-ai",
+  "style": "dither",
+  "colors": [
+   "shironeri",
+   "ai-iro"
+  ],
+  "pattern": "bayer4"
+ },
+ {
+  "name": "dither-sumi",
+  "style": "dither",
+  "colors": [
+   "shironeri",
+   "kokushoku"
+  ],
+  "pattern": "bayer8",
+  "angle": 135
+ },
+ {
+  "name": "dither-shu",
+  "style": "dither",
+  "colors": [
+   "torinoko-iro",
+   "shu-iro"
+  ],
+  "pattern": "dot",
+  "cells": 120
+ },
+ {
+  "name": "dither-matsu",
+  "style": "dither",
+  "colors": [
+   "byakuroku",
+   "chitosemidori"
+  ],
+  "pattern": "lines"
+ },
+ {
+  "name": "dither-kon",
+  "style": "dither",
+  "colors": [
+   "sora-iro",
+   "kon"
+  ],
+  "pattern": "noise",
+  "cells": 240
+ },
+ {
+  "name": "dither-beni",
+  "style": "dither",
+  "colors": [
+   "sakura-iro",
+   "enji-iro"
+  ],
+  "pattern": "bayer2",
+  "angle": 90
+ }
+]

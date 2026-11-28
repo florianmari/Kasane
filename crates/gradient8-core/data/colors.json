@@ -1,0 +1,1570 @@
+[
+{
+"id": "ikkonzome",
+"kanji": "一斤染",
+"romaji": "Ikkonzome",
+"english": "One kin () dye",
+"hex": "#F08F90"
+},
+{
+"id": "momo-iro",
+"kanji": "桃色",
+"romaji": "Momo-iro",
+"english": "Peach-colored",
+"hex": "#F47983"
+},
+{
+"id": "kobai-iro",
+"kanji": "紅梅色",
+"romaji": "Kōbai-iro",
+"english": "Red plum colored",
+"hex": "#DB5A6B"
+},
+{
+"id": "nakabeni",
+"kanji": "中紅",
+"romaji": "Nakabeni",
+"english": "Medium crimson (dye)",
+"hex": "#C93756"
+},
+{
+"id": "sakura-iro",
+"kanji": "桜色",
+"romaji": "Sakura-iro",
+"english": "Cherry blossom color",
+"hex": "#FCC9B9"
+},
+{
+"id": "arazome",
+"kanji": "退紅",
+"romaji": "Arazome",
+"english": "Washed-out crimson (dye)",
+"hex": "#FFB3A7"
+},
+{
+"id": "usubeni",
+"kanji": "薄紅",
+"romaji": "Usubeni",
+"english": "Pale crimson (dye)",
+"hex": "#F2666C"
+},
+{
+"id": "tokiha-iro",
+"kanji": "鴇羽色",
+"romaji": "Tokiha-iro",
+"english": "Ibis wing color",
+"hex": "#F58F84"
+},
+{
+"id": "sakuranezumi",
+"kanji": "桜鼠",
+"romaji": "Sakuranezumi",
+"english": "Cherry blossom mouse grey",
+"hex": "#AC8181"
+},
+{
+"id": "choshun-iro",
+"kanji": "長春色",
+"romaji": "Chōshun-iro",
+"english": "Long spring (season) color",
+"hex": "#B95754"
+},
+{
+"id": "karakurenai",
+"kanji": "唐紅/韓紅",
+"romaji": "Karakurenai",
+"english": "Foreign crimson (here also  means Korea;  means red), people started to call the deep red formerly known as  by the new designation  (here, however,  means China).\"}}",
+"hex": "#C91F37"
+},
+{
+"id": "enji-iro",
+"kanji": "臙脂色",
+"romaji": "Enji-iro",
+"english": "Cochineal red/rouge",
+"hex": "#9D2933"
+},
+{
+"id": "kokiake",
+"kanji": "深緋",
+"romaji": "Kokiake",
+"english": "Deep scarlet",
+"hex": "#7B3B3A"
+},
+{
+"id": "jinzamomi",
+"kanji": "甚三紅",
+"romaji": "Jinzamomi",
+"english": "Thrice-dyed crimson",
+"hex": "#F7665A"
+},
+{
+"id": "mizugaki",
+"kanji": "水がき",
+"romaji": "Mizugaki",
+"english": "Water persimmon",
+"hex": "#B56C60"
+},
+{
+"id": "umenezumi",
+"kanji": "梅鼠",
+"romaji": "Umenezumi",
+"english": "Plum-blossom mouse grey",
+"hex": "#97645A"
+},
+{
+"id": "su-oko",
+"kanji": "蘇芳香",
+"romaji": "Su'ōkō",
+"english": "Sappanwood incense",
+"hex": "#A24F46"
+},
+{
+"id": "akabeni",
+"kanji": "赤紅",
+"romaji": "Akabeni",
+"english": "Pure crimson (dye)",
+"hex": "#C3272B"
+},
+{
+"id": "shinshu",
+"kanji": "真朱",
+"romaji": "Shinshu",
+"english": "True red",
+"hex": "#8F1D21"
+},
+{
+"id": "azuki-iro",
+"kanji": "小豆色",
+"romaji": "Azuki-iro",
+"english": "Azuki bean color",
+"hex": "#672422"
+},
+{
+"id": "ginshu",
+"kanji": "銀朱",
+"romaji": "Ginshu",
+"english": "Greyed red (lit. silvered red)",
+"hex": "#BC2D29"
+},
+{
+"id": "ebicha",
+"kanji": "海老茶",
+"romaji": "Ebicha",
+"english": "Maroon (shrimp brown)",
+"hex": "#5E2824"
+},
+{
+"id": "kiriume",
+"kanji": "栗梅",
+"romaji": "Kiriume",
+"english": "Red-brown (lit. chestnut-plum)",
+"hex": "#8B352D"
+},
+{
+"id": "akebono-iro",
+"kanji": "曙色",
+"romaji": "Akebono-iro",
+"english": "Dawn-color",
+"hex": "#FA7B62"
+},
+{
+"id": "sango-iro",
+"kanji": "珊瑚色",
+"romaji": "Sango-iro",
+"english": "Coral color",
+"hex": "#F8674F"
+},
+{
+"id": "shojohi",
+"kanji": "猩々緋",
+"romaji": "Shōjōhi",
+"english": "Red-orange (lit. orangutan-colored)",
+"hex": "#DC3023"
+},
+{
+"id": "shikancha",
+"kanji": "芝翫茶",
+"romaji": "Shikancha",
+"english": "Wilted brown (lit. wilted lawn-clippings)",
+"hex": "#AB4C3D"
+},
+{
+"id": "kakishibu-iro",
+"kanji": "柿渋色",
+"romaji": "Kakishibu-iro",
+"english": "Persimmon-juice color",
+"hex": "#934337"
+},
+{
+"id": "benikaba",
+"kanji": "紅樺",
+"romaji": "Benikaba",
+"english": "Red birch",
+"hex": "#9D2B22"
+},
+{
+"id": "benitobi",
+"kanji": "紅鳶",
+"romaji": "Benitobi",
+"english": "Red kite (bird species)",
+"hex": "#913228"
+},
+{
+"id": "benihibata",
+"kanji": "紅檜皮",
+"romaji": "Benihibata",
+"english": "Cypress bark red",
+"hex": "#6F3028"
+},
+{
+"id": "kurotobi",
+"kanji": "黒鳶",
+"romaji": "Kurotobi",
+"english": "Black kite (bird species)",
+"hex": "#351E1C"
+},
+{
+"id": "benihi",
+"kanji": "紅緋",
+"romaji": "Benihi",
+"english": "Blood red",
+"hex": "#F35336"
+},
+{
+"id": "terigaki",
+"kanji": "照柿",
+"romaji": "Terigaki",
+"english": "Glazed persimmon",
+"hex": "#D34E36"
+},
+{
+"id": "ake",
+"kanji": "緋",
+"romaji": "Ake",
+"english": "Scarlet (blood)",
+"hex": "#CF3A24"
+},
+{
+"id": "edocha",
+"kanji": "江戸茶",
+"romaji": "Edocha",
+"english": "Red-brown (Edo brown)",
+"hex": "#A13D2D"
+},
+{
+"id": "bengara-iro",
+"kanji": "紅柄色",
+"romaji": "Bengara-iro",
+"english": "Dyestalk red (lit. the color from dying with the stalk of the  (safflower) plant)",
+"hex": "#913225"
+},
+{
+"id": "hihada-iro",
+"kanji": "檜皮色",
+"romaji": "Hihada-iro",
+"english": "Cypress bark color",
+"hex": "#752E23"
+},
+{
+"id": "shishi-iro",
+"kanji": "宍色",
+"romaji": "Shishi-iro",
+"english": "Meat-color",
+"hex": "#F9906F"
+},
+{
+"id": "araishu",
+"kanji": "洗朱",
+"romaji": "Araishu",
+"english": "Rinsed-out red",
+"hex": "#FF7952"
+},
+{
+"id": "akako-iro",
+"kanji": "赤香色",
+"romaji": "Akakō-iro",
+"english": "Red incense-colored",
+"hex": "#F07F5E"
+},
+{
+"id": "tokigaracha",
+"kanji": "ときがら茶",
+"romaji": "Tokigaracha",
+"english": "Brewed mustard-brown",
+"hex": "#E68364"
+},
+{
+"id": "otan",
+"kanji": "黄丹",
+"romaji": "Ōtan",
+"english": "Ochre (earthen yellow-red-brown)",
+"hex": "#FF4E20"
+},
+{
+"id": "sohi",
+"kanji": "蘇比",
+"romaji": "Sohi",
+"english": "Overdyed/refreshed red-brown",
+"hex": "#E35C38"
+},
+{
+"id": "enshucha",
+"kanji": "遠州茶",
+"romaji": "Enshūcha",
+"english": "Muddy brown (lit. the brown of a distant river)",
+"hex": "#CB6649"
+},
+{
+"id": "karacha",
+"kanji": "唐茶",
+"romaji": "Karacha",
+"english": "Spicy red-brown (Chinese tea brown)",
+"hex": "#B35C44"
+},
+{
+"id": "kabacha",
+"kanji": "樺茶",
+"romaji": "Kabacha",
+"english": "Birch brown",
+"hex": "#B14A30"
+},
+{
+"id": "sodenkaracha",
+"kanji": "宗傳唐茶",
+"romaji": "Sōdenkaracha",
+"english": "Faded spicy red-brown",
+"hex": "#9B533F"
+},
+{
+"id": "suzumecha",
+"kanji": "雀茶",
+"romaji": "Suzumecha",
+"english": "Sparrow-brown",
+"hex": "#8C4736"
+},
+{
+"id": "kurikawacha",
+"kanji": "栗皮茶",
+"romaji": "Kurikawacha",
+"english": "Chestnut-leather brown",
+"hex": "#60281E"
+},
+{
+"id": "momoshiocha",
+"kanji": "百塩茶",
+"romaji": "Momoshiocha",
+"english": "Boiled red bean brown",
+"hex": "#542D24"
+},
+{
+"id": "tobi-iro",
+"kanji": "鳶色",
+"romaji": "Tobi-iro",
+"english": "Ibis-color",
+"hex": "#4C221B"
+},
+{
+"id": "shu-iro",
+"kanji": "朱色",
+"romaji": "Shu-iro",
+"english": "Cinnabar-color",
+"hex": "#FF3500"
+},
+{
+"id": "kurumizome",
+"kanji": "胡桃染",
+"romaji": "Kurumizome",
+"english": "Walnut-dyed",
+"hex": "#9F7462"
+},
+{
+"id": "kaba-iro",
+"kanji": "蒲色",
+"romaji": "Kaba-iro",
+"english": "Cattail color",
+"hex": "#B64925"
+},
+{
+"id": "korozen",
+"kanji": "黄櫨染",
+"romaji": "Kōrozen",
+"english": "Sumac-dyed",
+"hex": "#592B1F"
+},
+{
+"id": "kogecha",
+"kanji": "焦茶",
+"romaji": "Kogecha",
+"english": "Scorched brown",
+"hex": "#351F19"
+},
+{
+"id": "kokikuchinashi",
+"kanji": "深支子",
+"romaji": "Kokikuchinashi",
+"english": "Rich gardenia",
+"hex": "#F57F4F"
+},
+{
+"id": "araigaki",
+"kanji": "洗柿",
+"romaji": "Araigaki",
+"english": "Washed-out persimmon",
+"hex": "#EC8254"
+},
+{
+"id": "taisha-iro",
+"kanji": "代赭色",
+"romaji": "Taisha-iro",
+"english": "Red ochre color",
+"hex": "#9F5233"
+},
+{
+"id": "akashirotsurubami",
+"kanji": "赤白橡",
+"romaji": "Akashirotsurubami",
+"english": "Sawtooth oak",
+"hex": "#EC956C"
+},
+{
+"id": "tonocha",
+"kanji": "礪茶",
+"romaji": "Tonocha",
+"english": "Polished brown",
+"hex": "#985538"
+},
+{
+"id": "sencha-iro",
+"kanji": "煎茶色",
+"romaji": "Sencha-iro",
+"english": "Green tea-colored",
+"hex": "#824B35"
+},
+{
+"id": "sharegaki",
+"kanji": "洒落柿",
+"romaji": "Sharegaki",
+"english": "Stylish persimmon",
+"hex": "#FFA26B"
+},
+{
+"id": "usugaki",
+"kanji": "薄柿",
+"romaji": "Usugaki",
+"english": "Pale persimmon",
+"hex": "#FCA474"
+},
+{
+"id": "kanzo-iro",
+"kanji": "萱草色",
+"romaji": "Kanzō-iro",
+"english": "Daylily-colored",
+"hex": "#FF8936"
+},
+{
+"id": "umezome",
+"kanji": "梅染",
+"romaji": "Umezome",
+"english": "Plum-dyed",
+"hex": "#FA9258"
+},
+{
+"id": "beni-ukon",
+"kanji": "紅鬱金",
+"romaji": "Beni'ukon",
+"english": "Red-bronze (lit. red dye and turmeric)",
+"hex": "#FB8136"
+},
+{
+"id": "chojicha",
+"kanji": "丁子茶",
+"romaji": "Chōjicha",
+"english": "Clove-brown",
+"hex": "#8F583C"
+},
+{
+"id": "kenpozome",
+"kanji": "憲法染",
+"romaji": "Kenpōzome",
+"english": "named after the swordsman Yoshioka Kenpo (lit. Legal dye)",
+"hex": "#2E211B"
+},
+{
+"id": "biwacha",
+"kanji": "枇杷茶",
+"romaji": "Biwacha",
+"english": "Loquat tree-brown",
+"hex": "#AB6134"
+},
+{
+"id": "kohaku-iro",
+"kanji": "琥珀色",
+"romaji": "Kohaku-iro",
+"english": "Amber color",
+"hex": "#CA6924"
+},
+{
+"id": "usuko",
+"kanji": "淡香",
+"romaji": "Usukō",
+"english": "Pale incense",
+"hex": "#FFA565"
+},
+{
+"id": "kuchiba-iro",
+"kanji": "朽葉色",
+"romaji": "Kuchiba-iro",
+"english": "Decaying leaves color",
+"hex": "#D57835"
+},
+{
+"id": "kincha",
+"kanji": "金茶",
+"romaji": "Kincha",
+"english": "Golden brown",
+"hex": "#C66B27"
+},
+{
+"id": "chojizome",
+"kanji": "丁子染",
+"romaji": "Chōjizome",
+"english": "Clove-dyed",
+"hex": "#A96232"
+},
+{
+"id": "kitsune-iro",
+"kanji": "狐色",
+"romaji": "Kitsune-iro",
+"english": "Fox-color",
+"hex": "#985629"
+},
+{
+"id": "fushizome",
+"kanji": "柴染",
+"romaji": "Fushizome",
+"english": "Brushwood-dyed",
+"hex": "#8C5939"
+},
+{
+"id": "kyara-iro",
+"kanji": "伽羅色",
+"romaji": "Kyara-iro",
+"english": "Aloewood-color",
+"hex": "#6A432D"
+},
+{
+"id": "susutake-iro",
+"kanji": "煤竹色",
+"romaji": "Susutake-iro",
+"english": "Weathered bamboo (lit. \"sooty\")",
+"hex": "#593A27"
+},
+{
+"id": "shiracha",
+"kanji": "白茶",
+"romaji": "Shiracha",
+"english": "White tea-colored",
+"hex": "#C48E69"
+},
+{
+"id": "odo-iro",
+"kanji": "黄土色",
+"romaji": "Ōdo-iro",
+"english": "Ochre (lit. earthen yellow)",
+"hex": "#BE7F51"
+},
+{
+"id": "kinsusutake",
+"kanji": "銀煤竹",
+"romaji": "Kinsusutake",
+"english": "Golden-grey bamboo (dried and weathered)",
+"hex": "#7D4E2D"
+},
+{
+"id": "kigaracha",
+"kanji": "黄唐茶",
+"romaji": "Kigaracha",
+"english": "Chinese yellow tea-colored",
+"hex": "#B7702D"
+},
+{
+"id": "kobicha",
+"kanji": "媚茶",
+"romaji": "Kobicha",
+"english": "Kobi tea",
+"hex": "#6B4423"
+},
+{
+"id": "akakuchiba",
+"kanji": "赤朽葉",
+"romaji": "Akakuchiba",
+"english": "Red fallen leaves",
+"hex": "#DB8449"
+},
+{
+"id": "asagi",
+"kanji": "浅黄",
+"romaji": "Asagi",
+"english": "Light yellow",
+"hex": "#F7BB7D"
+},
+{
+"id": "yamabuki-iro",
+"kanji": "山吹色",
+"romaji": "Yamabuki-iro",
+"english": "Golden yellow (Kerria japonica)",
+"hex": "#FFA400"
+},
+{
+"id": "tamago-iro",
+"kanji": "玉子色",
+"romaji": "Tamago-iro",
+"english": "Egg-colored",
+"hex": "#FFA631"
+},
+{
+"id": "hajizome",
+"kanji": "櫨染",
+"romaji": "Hajizome",
+"english": "Sumac-dyed",
+"hex": "#E08A1E"
+},
+{
+"id": "yamabukicha",
+"kanji": "山吹茶",
+"romaji": "Yamabukicha",
+"english": "Gold-brown",
+"hex": "#CB7E1F"
+},
+{
+"id": "kuwazome",
+"kanji": "桑染",
+"romaji": "Kuwazome",
+"english": "Mulberry-dyed",
+"hex": "#C57F2E"
+},
+{
+"id": "namakabe-iro",
+"kanji": "生壁色",
+"romaji": "Namakabe-iro",
+"english": "The color of undried plaster",
+"hex": "#785E49"
+},
+{
+"id": "kuchinashi",
+"kanji": "梔子",
+"romaji": "Kuchinashi",
+"english": "Cape jasmine or gardenia",
+"hex": "#FFB95A"
+},
+{
+"id": "tomorokoshi-iro",
+"kanji": "玉蜀黍色",
+"romaji": "Tōmorokoshi-iro",
+"english": "Corn-colored",
+"hex": "#FAA945"
+},
+{
+"id": "shirotsurubami",
+"kanji": "白橡",
+"romaji": "Shirotsurubami",
+"english": "White oak",
+"hex": "#CE9F6F"
+},
+{
+"id": "kitsurubami",
+"kanji": "黄橡",
+"romaji": "Kitsurubami",
+"english": "Golden oak",
+"hex": "#BB8141"
+},
+{
+"id": "to-o",
+"kanji": "藤黄",
+"romaji": "Tō'ō",
+"english": "Gamboge",
+"hex": "#FFB61E"
+},
+{
+"id": "torinoko-iro",
+"kanji": "鳥の子色",
+"romaji": "Torinoko-iro",
+"english": "Eggshell paper-colored",
+"hex": "#E2BE9F"
+},
+{
+"id": "ukon-iro",
+"kanji": "鬱金色",
+"romaji": "Ukon-iro",
+"english": "Turmeric-colored",
+"hex": "#E69B3A"
+},
+{
+"id": "kikuchiba",
+"kanji": "黄朽葉",
+"romaji": "Kikuchiba",
+"english": "Golden fallen leaves",
+"hex": "#E29C45"
+},
+{
+"id": "rikyushiracha",
+"kanji": "利休白茶",
+"romaji": "Rikyūshiracha",
+"english": "Faded Sen no Rikyū's tea",
+"hex": "#B0927A"
+},
+{
+"id": "rikyucha",
+"kanji": "利休茶",
+"romaji": "Rikyūcha",
+"english": "Sen no Rikyū's tea",
+"hex": "#826B58"
+},
+{
+"id": "aku-iro",
+"kanji": "灰汁色",
+"romaji": "Aku-iro",
+"english": "Lye-colored",
+"hex": "#7F6B5D"
+},
+{
+"id": "higosusutake",
+"kanji": "肥後煤竹",
+"romaji": "Higosusutake",
+"english": "Japanese iris and sooty bamboo",
+"hex": "#7F5D3B"
+},
+{
+"id": "rokocha",
+"kanji": "路考茶",
+"romaji": "Rokōcha",
+"english": "Contemplation in a tea garden",
+"hex": "#665343"
+},
+{
+"id": "mirucha",
+"kanji": "海松茶",
+"romaji": "Mirucha",
+"english": "Simmered seaweed",
+"hex": "#4C3D30"
+},
+{
+"id": "nataneyu-iro",
+"kanji": "菜種油色",
+"romaji": "Nataneyu-iro",
+"english": "Rapeseed oil-colored",
+"hex": "#A17917"
+},
+{
+"id": "kimirucha",
+"kanji": "黄海松茶",
+"romaji": "Kimirucha",
+"english": "Yellow Sea pine-brown",
+"hex": "#896C39"
+},
+{
+"id": "uguisucha",
+"kanji": "鶯茶",
+"romaji": "Uguisucha",
+"english": "Japanese bush warbler-brown (greenish brown)",
+"hex": "#5C4827"
+},
+{
+"id": "nanohanacha",
+"kanji": "菜の花色",
+"romaji": "Nanohanacha",
+"english": "Rape-blossom brown",
+"hex": "#E3B130"
+},
+{
+"id": "kariyasu",
+"kanji": "苅萱",
+"romaji": "Kariyasu",
+"english": "Japanese triandra grass (Themeda japonica)",
+"hex": "#E2B13C"
+},
+{
+"id": "kihada",
+"kanji": "黄蘗",
+"romaji": "Kihada",
+"english": "Amur cork tree (Phellodendron amurense)",
+"hex": "#F3C13A"
+},
+{
+"id": "mushikuri-iro",
+"kanji": "蒸栗色",
+"romaji": "Mushikuri-iro",
+"english": "Steamed chestnut color",
+"hex": "#D3B17D"
+},
+{
+"id": "aokuchiba",
+"kanji": "青朽葉",
+"romaji": "Aokuchiba",
+"english": "Pale fallen leaves",
+"hex": "#AA8736"
+},
+{
+"id": "hiwacha",
+"kanji": "鶸茶",
+"romaji": "Hiwacha",
+"english": "Finch-brown (Cardueline finch)",
+"hex": "#957B38"
+},
+{
+"id": "ominaeshi",
+"kanji": "女郎花",
+"romaji": "Ominaeshi",
+"english": "Patrinia flowers (Patrinia scabiosaefolia)",
+"hex": "#D9B611"
+},
+{
+"id": "uguisu-iro",
+"kanji": "鶯色",
+"romaji": "Uguisu-iro",
+"english": "Japanese bush warbler-colored",
+"hex": "#645530"
+},
+{
+"id": "hiwa-iro",
+"kanji": "鶸色",
+"romaji": "Hiwa-iro",
+"english": "Greenfinch color",
+"hex": "#BDA928"
+},
+{
+"id": "aoshirotsurubami",
+"kanji": "青白橡",
+"romaji": "Aoshirotsurubami",
+"english": "Pale oak",
+"hex": "#9BA88D"
+},
+{
+"id": "yanagicha",
+"kanji": "柳茶",
+"romaji": "Yanagicha",
+"english": "Willow tea",
+"hex": "#9C8A4D"
+},
+{
+"id": "rikancha",
+"kanji": "璃寛茶",
+"romaji": "Rikancha",
+"english": "Rikan brown",
+"hex": "#534A32"
+},
+{
+"id": "aikobicha",
+"kanji": "藍媚茶",
+"romaji": "Aikobicha",
+"english": "Indigo tea",
+"hex": "#473F2D"
+},
+{
+"id": "koke-iro",
+"kanji": "苔色",
+"romaji": "Koke-iro",
+"english": "Moss color",
+"hex": "#8B7D3A"
+},
+{
+"id": "miru-iro",
+"kanji": "海松色",
+"romaji": "Miru-iro",
+"english": "Codium fragile seaweed color",
+"hex": "#524B2A"
+},
+{
+"id": "sensaicha",
+"kanji": "千歳茶",
+"romaji": "Sensaicha",
+"english": "Thousand year old brown",
+"hex": "#3B3429"
+},
+{
+"id": "baikocha",
+"kanji": "梅幸茶",
+"romaji": "Baikōcha",
+"english": "Baiko brown",
+"hex": "#857C55"
+},
+{
+"id": "iwaicha",
+"kanji": "岩井茶",
+"romaji": "Iwaicha",
+"english": "Iwai brown",
+"hex": "#5E5545"
+},
+{
+"id": "hiwamo-egi",
+"kanji": "鶸萌黄",
+"romaji": "Hiwamo'egi",
+"english": "Siskin sprout yellow",
+"hex": "#7A942E"
+},
+{
+"id": "yanagisusutake",
+"kanji": "柳煤竹",
+"romaji": "Yanagisusutake",
+"english": "Sooty willow bamboo",
+"hex": "#4D4B3A"
+},
+{
+"id": "urahayanagi",
+"kanji": "裏柳",
+"romaji": "Urahayanagi",
+"english": "Underside of willow leaves",
+"hex": "#BCB58C"
+},
+{
+"id": "usumo-egi",
+"kanji": "淡萌黄",
+"romaji": "Usumo'egi",
+"english": "Pale young green onion",
+"hex": "#8DB255"
+},
+{
+"id": "yanagizome",
+"kanji": "柳染",
+"romaji": "Yanagizome",
+"english": "Willow-dyed",
+"hex": "#8C9E5E"
+},
+{
+"id": "mo-egi",
+"kanji": "萌黄",
+"romaji": "Mo'egi",
+"english": "Fresh onion",
+"hex": "#5B8930"
+},
+{
+"id": "aoni",
+"kanji": "青丹",
+"romaji": "Aoni",
+"english": "Blue-black clay",
+"hex": "#52593B"
+},
+{
+"id": "matsuba-iro",
+"kanji": "松葉色",
+"romaji": "Matsuba-iro",
+"english": "Pine needle color",
+"hex": "#454D32"
+},
+{
+"id": "usu-ao",
+"kanji": "薄青",
+"romaji": "Usu'ao",
+"english": "Pale blue",
+"hex": "#8C9C76"
+},
+{
+"id": "wakatake-iro",
+"kanji": "若竹色",
+"romaji": "Wakatake-iro",
+"english": "Young bamboo color",
+"hex": "#6B9362"
+},
+{
+"id": "yanaginezumi",
+"kanji": "柳鼠",
+"romaji": "Yanaginezumi",
+"english": "Willow grey",
+"hex": "#817B69"
+},
+{
+"id": "oitake-iro",
+"kanji": "老竹色",
+"romaji": "Oitake-iro",
+"english": "Old bamboo color",
+"hex": "#5E644F"
+},
+{
+"id": "chitosemidori",
+"kanji": "千歳緑",
+"romaji": "Chitosemidori",
+"english": "Thousand year old green",
+"hex": "#374231"
+},
+{
+"id": "midori",
+"kanji": "緑",
+"romaji": "Midori",
+"english": "Green",
+"hex": "#2A603B"
+},
+{
+"id": "byakuroku",
+"kanji": "白緑",
+"romaji": "Byakuroku",
+"english": "Whitish green",
+"hex": "#A5BA93"
+},
+{
+"id": "sabiseiji",
+"kanji": "錆青磁",
+"romaji": "Sabiseiji",
+"english": "Rusty celadon",
+"hex": "#898A74"
+},
+{
+"id": "rokusho",
+"kanji": "緑青",
+"romaji": "Rokushō",
+"english": "Patina",
+"hex": "#407A52"
+},
+{
+"id": "tokusa-iro",
+"kanji": "木賊色",
+"romaji": "Tokusa-iro",
+"english": "Horsetail color",
+"hex": "#3D5D42"
+},
+{
+"id": "onandocha",
+"kanji": "御納戸茶",
+"romaji": "Onandocha",
+"english": "Storeroom brown",
+"hex": "#3D4035"
+},
+{
+"id": "aotake-iro",
+"kanji": "青竹色",
+"romaji": "Aotake-iro",
+"english": "Green bamboo color",
+"hex": "#006442"
+},
+{
+"id": "rikyunezumi",
+"kanji": "利休鼠",
+"romaji": "Rikyūnezumi",
+"english": "Greyish dark green",
+"hex": "#656255"
+},
+{
+"id": "birodo",
+"kanji": "びろうど",
+"romaji": "Birōdo",
+"english": "Velvet",
+"hex": "#224634"
+},
+{
+"id": "mushi-ao",
+"kanji": "虫襖",
+"romaji": "Mushi'ao",
+"english": "Insect screen",
+"hex": "#2D4436"
+},
+{
+"id": "aimirucha",
+"kanji": "藍海松茶",
+"romaji": "Aimirucha",
+"english": "Indigo Codium fragile seaweed brown",
+"hex": "#2E372E"
+},
+{
+"id": "mizu-asagi",
+"kanji": "水浅葱",
+"romaji": "Mizu'asagi",
+"english": "Pale green onion",
+"hex": "#749F8D"
+},
+{
+"id": "seiji-iro",
+"kanji": "青磁色",
+"romaji": "Seiji-iro",
+"english": "Celadon color",
+"hex": "#819C8B"
+},
+{
+"id": "seiheki",
+"kanji": "青碧",
+"romaji": "Seiheki",
+"english": "Blue-green",
+"hex": "#3A6960"
+},
+{
+"id": "sabitetsuonando",
+"kanji": "錆鉄御納戸",
+"romaji": "Sabitetsuonando",
+"english": "Rusty storeroom",
+"hex": "#3A403B"
+},
+{
+"id": "tetsu-iro",
+"kanji": "鉄色",
+"romaji": "Tetsu-iro",
+"english": "Iron color",
+"hex": "#2B3733"
+},
+{
+"id": "omeshicha",
+"kanji": "御召茶",
+"romaji": "Omeshicha",
+"english": "Silk crepe brown",
+"hex": "#354E4B"
+},
+{
+"id": "korainando",
+"kanji": "高麗納戸",
+"romaji": "Kōrainando",
+"english": "Goryeo storeroom",
+"hex": "#203838"
+},
+{
+"id": "minatonezumi",
+"kanji": "湊鼠",
+"romaji": "Minatonezumi",
+"english": "Harbor rat",
+"hex": "#757D75"
+},
+{
+"id": "aonibi",
+"kanji": "青鈍",
+"romaji": "Aonibi",
+"english": "Dull blue",
+"hex": "#4F4944"
+},
+{
+"id": "tetsuonando",
+"kanji": "鉄御納戸",
+"romaji": "Tetsuonando",
+"english": "Iron storage",
+"hex": "#2B3736"
+},
+{
+"id": "mizu-iro",
+"kanji": "水色",
+"romaji": "Mizu-iro",
+"english": "Aqua Blue color",
+"hex": "#86ABA5"
+},
+{
+"id": "sabiasagi",
+"kanji": "錆浅葱",
+"romaji": "Sabiasagi",
+"english": "Rusted light-blue",
+"hex": "#6A7F7A"
+},
+{
+"id": "kamenozoki",
+"kanji": "瓶覗",
+"romaji": "Kamenozoki",
+"english": "Inside of a bottle",
+"hex": "#C6C2B6"
+},
+{
+"id": "asagi-iro",
+"kanji": "浅葱色",
+"romaji": "Asagi-iro",
+"english": "Light blue color",
+"hex": "#48929B"
+},
+{
+"id": "shinbashi-iro",
+"kanji": "新橋色",
+"romaji": "Shinbashi-iro",
+"english": "\"New Bridge\" color",
+"hex": "#006C7F"
+},
+{
+"id": "sabionando",
+"kanji": "錆御納戸",
+"romaji": "Sabionando",
+"english": "Rusty storage",
+"hex": "#455859"
+},
+{
+"id": "ainezumi",
+"kanji": "藍鼠",
+"romaji": "Ainezumi",
+"english": "Mousy indigo",
+"hex": "#5C544E"
+},
+{
+"id": "ai-iro",
+"kanji": "藍色",
+"romaji": "Ai-iro",
+"english": "Indigo color",
+"hex": "#264348"
+},
+{
+"id": "onando-iro",
+"kanji": "御納戸色",
+"romaji": "Onando-iro",
+"english": "Onando color",
+"hex": "#364141"
+},
+{
+"id": "hanaasagi",
+"kanji": "花浅葱",
+"romaji": "Hanaasagi",
+"english": "Light blue flower",
+"hex": "#1D697C"
+},
+{
+"id": "chigusa-iro",
+"kanji": "千草色",
+"romaji": "Chigusa-iro",
+"english": "Thousand herb color",
+"hex": "#317589"
+},
+{
+"id": "masuhana-iro",
+"kanji": "舛花色",
+"romaji": "Masuhana-iro",
+"english": "Ichikawa family crest blue",
+"hex": "#4D646C"
+},
+{
+"id": "hanada",
+"kanji": "縹",
+"romaji": "Hanada",
+"english": "Light blue silk",
+"hex": "#044F67"
+},
+{
+"id": "noshimehana-iro",
+"kanji": "熨斗目花色",
+"romaji": "Noshimehana-iro",
+"english": "Iron head flower color",
+"hex": "#344D56"
+},
+{
+"id": "omeshionando",
+"kanji": "御召御納戸",
+"romaji": "Omeshionando",
+"english": "Kimono storage",
+"hex": "#3D4C51"
+},
+{
+"id": "sora-iro",
+"kanji": "空色",
+"romaji": "Sora-iro",
+"english": "Sky Blue color",
+"hex": "#4D8FAC"
+},
+{
+"id": "kurotsurubami",
+"kanji": "黒橡",
+"romaji": "Kurotsurubami",
+"english": "Black chestnut oak",
+"hex": "#252321"
+},
+{
+"id": "gunjo-iro",
+"kanji": "群青色",
+"romaji": "Gunjō-iro",
+"english": "Ultramarine color",
+"hex": "#5D8CAE"
+},
+{
+"id": "kon",
+"kanji": "紺",
+"romaji": "Kon",
+"english": "Dark blue",
+"hex": "#192236"
+},
+{
+"id": "kachi-iro",
+"kanji": "褐色",
+"romaji": "Kachi-iro",
+"english": "Coarse wool color",
+"hex": "#181B26"
+},
+{
+"id": "ruri-iro",
+"kanji": "瑠璃色",
+"romaji": "Ruri-iro",
+"english": "Lapis lazuli color",
+"hex": "#1F4788"
+},
+{
+"id": "konjo-iro",
+"kanji": "紺青色",
+"romaji": "Konjō-iro",
+"english": "Prussian blue color",
+"hex": "#003171"
+},
+{
+"id": "rurikon",
+"kanji": "瑠璃紺",
+"romaji": "Rurikon",
+"english": "Dark blue lapis lazuli",
+"hex": "#1B294B"
+},
+{
+"id": "benimidori",
+"kanji": "紅碧",
+"romaji": "Benimidori",
+"english": "Stained red",
+"hex": "#78779B"
+},
+{
+"id": "konkikyo",
+"kanji": "紺桔梗",
+"romaji": "Konkikyō",
+"english": "Navy blue bellflower",
+"hex": "#191F45"
+},
+{
+"id": "fujinezumi",
+"kanji": "藤鼠",
+"romaji": "Fujinezumi",
+"english": "Mousy wisteria",
+"hex": "#766980"
+},
+{
+"id": "benikakehana-iro",
+"kanji": "紅掛花色",
+"romaji": "Benikakehana-iro",
+"english": "Safflower color",
+"hex": "#5A4F74"
+},
+{
+"id": "fuji-iro",
+"kanji": "藤色",
+"romaji": "Fuji-iro",
+"english": "Wisteria color",
+"hex": "#89729E"
+},
+{
+"id": "futa-ai",
+"kanji": "二藍",
+"romaji": "Futa'ai",
+"english": "Dark indigo",
+"hex": "#614E6E"
+},
+{
+"id": "fujimurasaki",
+"kanji": "藤紫",
+"romaji": "Fujimurasaki",
+"english": "Wisteria purple",
+"hex": "#875F9A"
+},
+{
+"id": "kikyo-iro",
+"kanji": "桔梗色",
+"romaji": "Kikyō-iro",
+"english": "Bellflower color",
+"hex": "#5D3F6A"
+},
+{
+"id": "shion-iro",
+"kanji": "紫苑色",
+"romaji": "Shion-iro",
+"english": "Tatarian aster color",
+"hex": "#976E9A"
+},
+{
+"id": "shikon",
+"kanji": "紫紺",
+"romaji": "Shikon",
+"english": "Blue-violet",
+"hex": "#2B2028"
+},
+{
+"id": "kokimurasaki",
+"kanji": "深紫",
+"romaji": "Kokimurasaki",
+"english": "Deep purple",
+"hex": "#3A243B"
+},
+{
+"id": "usu-iro",
+"kanji": "薄色",
+"romaji": "Usu-iro",
+"english": "Thin color",
+"hex": "#A87CA0"
+},
+{
+"id": "hashita-iro",
+"kanji": "半色",
+"romaji": "Hashita-iro",
+"english": "Half color",
+"hex": "#8D608C"
+},
+{
+"id": "sumire-iro",
+"kanji": "菫色",
+"romaji": "Sumire-iro",
+"english": "Violet color",
+"hex": "#5B3256"
+},
+{
+"id": "murasaki",
+"kanji": "紫",
+"romaji": "Murasaki",
+"english": "Purple",
+"hex": "#4F284B"
+},
+{
+"id": "kurobeni",
+"kanji": "黒紅",
+"romaji": "Kurobeni",
+"english": "Dark red",
+"hex": "#23191E"
+},
+{
+"id": "ayame-iro",
+"kanji": "菖蒲色",
+"romaji": "Ayame-iro",
+"english": "Iris color",
+"hex": "#763568"
+},
+{
+"id": "benifuji",
+"kanji": "紅藤",
+"romaji": "Benifuji",
+"english": "Red wisteria",
+"hex": "#BB7796"
+},
+{
+"id": "kakitsubata",
+"kanji": "杜若",
+"romaji": "Kakitsubata",
+"english": "Rabbit-ear iris",
+"hex": "#491E3C"
+},
+{
+"id": "hatobanezumi",
+"kanji": "鳩羽鼠",
+"romaji": "Hatobanezumi",
+"english": "Dove feather grey",
+"hex": "#755D5B"
+},
+{
+"id": "budonezumi",
+"kanji": "葡萄鼠",
+"romaji": "Budōnezumi",
+"english": "Grape mouse",
+"hex": "#63424B"
+},
+{
+"id": "ebizome",
+"kanji": "蒲萄",
+"romaji": "Ebizome",
+"english": "Vine grape",
+"hex": "#6D2B50"
+},
+{
+"id": "fujisusutake",
+"kanji": "藤煤竹",
+"romaji": "Fujisusutake",
+"english": "Wisteria and burnt-bamboo",
+"hex": "#4D3B3C"
+},
+{
+"id": "botan",
+"kanji": "牡丹",
+"romaji": "Bōtan",
+"english": "Tree peony",
+"hex": "#A4345D"
+},
+{
+"id": "umemurasaki",
+"kanji": "梅紫",
+"romaji": "Umemurasaki",
+"english": "Plum purple",
+"hex": "#8F4155"
+},
+{
+"id": "nisemurasaki",
+"kanji": "似せ紫",
+"romaji": "Nisemurasaki",
+"english": "Fake purple",
+"hex": "#43242A"
+},
+{
+"id": "murasakitobi",
+"kanji": "紫鳶",
+"romaji": "Murasakitobi",
+"english": "Purple kite",
+"hex": "#512C31"
+},
+{
+"id": "su-o",
+"kanji": "蘇芳",
+"romaji": "Su'ō",
+"english": "Sappanwood",
+"hex": "#7E2639"
+},
+{
+"id": "benikeshinezumi",
+"kanji": "紅消鼠",
+"romaji": "Benikeshinezumi",
+"english": "Vanishing red mouse",
+"hex": "#44312E"
+},
+{
+"id": "shironeri",
+"kanji": "白練",
+"romaji": "Shironeri",
+"english": "Unbleached silk",
+"hex": "#FFDDCA"
+},
+{
+"id": "shironezumi",
+"kanji": "白鼠",
+"romaji": "Shironezumi",
+"english": "White mouse",
+"hex": "#B9A193"
+},
+{
+"id": "ginnezumi",
+"kanji": "銀鼠",
+"romaji": "Ginnezumi",
+"english": "Silver-grey",
+"hex": "#97867C"
+},
+{
+"id": "sunezumi",
+"kanji": "素鼠",
+"romaji": "Sunezumi",
+"english": "Plain mouse",
+"hex": "#6E5F57"
+},
+{
+"id": "dobunezumi",
+"kanji": "丼鼠",
+"romaji": "Dobunezumi",
+"english": "Brown rat grey",
+"hex": "#4B3C39"
+},
+{
+"id": "aisumicha",
+"kanji": "藍墨茶",
+"romaji": "Aisumicha",
+"english": "Indigo ink brown",
+"hex": "#393432"
+},
+{
+"id": "binrojizome",
+"kanji": "檳榔子染",
+"romaji": "Binrōjizome",
+"english": "Betel nut-dyed",
+"hex": "#352925"
+},
+{
+"id": "sumi-iro",
+"kanji": "墨色",
+"romaji": "Sumi-iro",
+"english": "Ink color",
+"hex": "#27221F"
+},
+{
+"id": "kokushoku",
+"kanji": "黒色",
+"romaji": "Kokushoku",
+"english": "Black",
+"hex": "#171412"
+},
+{
+"id": "aijiro",
+"kanji": "藍白",
+"romaji": "Aijiro",
+"english": "Indigo white",
+"hex": "#EBF6F7"
+}
+]

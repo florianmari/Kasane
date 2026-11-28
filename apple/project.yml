@@ -1,0 +1,30 @@
+# Generate the Xcode project with `xcodegen` (run ./build-rust.sh first).
+name: Gradient8
+options:
+  bundleIdPrefix: app.gradient8
+  deploymentTarget:
+    macOS: "26.0"
+  createIntermediateGroups: true
+targets:
+  Gradient8:
+    type: application
+    platform: macOS
+    sources:
+      - Sources
+      - path: Generated/gradient8_core.swift
+        group: Generated
+    dependencies:
+      - framework: Gradient8Core.xcframework
+        embed: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.gradient8.Gradient8
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.graphics-design
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        # The UniFFI-generated file is written for Swift 5 concurrency rules.
+        SWIFT_VERSION: "5.0"
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_IDENTITY: "-"
+        ENABLE_HARDENED_RUNTIME: NO
