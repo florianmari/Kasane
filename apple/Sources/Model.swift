@@ -28,10 +28,21 @@ final class Model {
     var preview: CGImage?
     var status = ""
     /// Sidebar state lives here so the docked and floating sidebars agree.
-    var showingColours = false
+    enum Tab { case presets, colours, saved }
+    var tab = Tab.presets
+    /// Your own gradients, in folders on disk.
+    private(set) var collections = Shelf.load()
+    /// The saved file the gradient on screen came from; nil for a built-in preset, which is never written to.
+    private(set) var opened: URL?
     var search = ""
     /// Closed sidebar folders, as "presets/wada" or "colours/korean". The first family starts open.
     var closedFolders: Set<String>
+    /// iPhone and iPad: which of the Mac's side panels is up as a sheet.
+    enum Panel: String, Identifiable {
+        case library, colour
+        var id: Self { self }
+    }
+    var panel: Panel?
 
     init() {
         // Start on the first preset of the first family, the folder that opens by default.
@@ -91,6 +102,72 @@ final class Model {
         next.grainMono = spec.grainMono
         spec = next
         stop = 0
+        opened = nil
+    }
+
+    /// The gradient's name as shown: presets are ids ("first-light"), saved gradients are as you typed them.
+    var title: String {
+        opened == nil ? spec.name.replacingOccurrences(of: "-", with: " ").capitalized : spec.name
+    }
+
+    /// Opens a saved gradient exactly as it was saved, grain included.
+    func open(_ saved: Saved) {
+        spec = saved.spec
+        stop = 0
+        opened = saved.url
+    }
+
+    /// Writes the gradient on screen as a new file in a collection, creating the collection if needed.
+    func save(name: String, in collection: String) {
+        guard let folder = Shelf.folder(named: collection) else {
+            status = "Not saved: the collection needs a name"
+            return
+        }
+        write(name: name, to: folder.appending(path: "\(UUID().uuidString).json"))
+    }
+
+    /// Overwrites the saved gradient that is open.
+    func update(name: String) {
+        if let opened { write(name: name, to: opened) }
+    }
+
+    private func write(name: String, to url: URL) {
+        let name = name.trimmingCharacters(in: .whitespacesAndNewlines)
+        var copy = spec
+        copy.name = name.isEmpty ? title : name
+        do {
+            try Shelf.write(copy, to: url)
+            spec = copy
+            opened = url
+            collections = Shelf.load()
+            tab = .saved
+            closedFolders.remove("saved/\(url.deletingLastPathComponent().lastPathComponent)")
+            status = "Saved to \(url.deletingLastPathComponent().lastPathComponent)"
+        } catch {
+            status = "Not saved: \(error.localizedDescription)"
+        }
+    }
+
+    func newCollection(_ name: String) {
+        guard let folder = Shelf.folder(named: name) else { return }
+        do {
+            try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+            collections = Shelf.load()
+        } catch {
+            status = "Not created: \(error.localizedDescription)"
+        }
+    }
+
+    /// Deletes a saved gradient's file, or a collection's folder with everything in it.
+    func delete(_ url: URL) {
+        do {
+            try FileManager.default.removeItem(at: url)
+            // The gradient stays on screen, but it is no longer a saved one.
+            if let opened, opened == url || opened.deletingLastPathComponent() == url { self.opened = nil }
+            collections = Shelf.load()
+        } catch {
+            status = "Not deleted: \(error.localizedDescription)"
+        }
     }
 
     func paint(_ color: String) {
@@ -140,7 +217,7 @@ final class Model {
         }
     }
 
-    func export(to url: URL) {
+    func export(to url: URL, then done: @escaping @MainActor () -> Void = {}) {
         let (spec, format, size) = (spec, format, size)
         status = "Exporting \(size.width) × \(size.height)…"
         Task {
@@ -148,7 +225,9 @@ final class Model {
                 Result { try exportFile(spec: spec, width: UInt32(size.width), height: UInt32(size.height), format: format, path: url.path) }
             }.value
             switch result {
-            case .success: status = "Saved \(url.path)"
+            case .success:
+                status = "Saved \(url.path)"
+                done()
             case .failure(let error): status = "Not exported: \(error.localizedDescription)"
             }
         }

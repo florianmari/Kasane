@@ -3,8 +3,15 @@ import SwiftUI
 /// The slim bar under the artwork: colours, style, and two popovers for the fine controls.
 struct Composer: View {
     @Environment(Model.self) private var model
+    @Environment(\.compact) private var compact
     @State private var adjusting = false
     @State private var graining = false
+    // The popovers open upwards. iOS names the edge the arrow sits on, macOS the edge of the button.
+    #if os(iOS)
+    private static let above = Edge.bottom
+    #else
+    private static let above = Edge.top
+    #endif
 
     var body: some View {
         @Bindable var model = model
@@ -19,16 +26,17 @@ struct Composer: View {
 
                 HStack(spacing: 12) {
                     GlassSegments(options: [(Style.linear, "Linear"), (.radial, "Radial"), (.air, "Air"), (.dither, "Dither")], selection: $model.spec.style, onGlass: true)
-                    Divider().frame(height: 22)
+                    if !compact { Divider().frame(height: 22) }
                     Button("Adjust", systemImage: "slider.horizontal.3") { adjusting = true }
-                        .popover(isPresented: $adjusting, arrowEdge: .top) { StyleKnobs() }
+                        .popover(isPresented: $adjusting, arrowEdge: Self.above) { StyleKnobs().presentationCompactAdaptation(.popover) }
                     Button("Grain", systemImage: "circle.dotted") { graining = true }
-                        .popover(isPresented: $graining, arrowEdge: .top) { GrainKnobs() }
+                        .popover(isPresented: $graining, arrowEdge: Self.above) { GrainKnobs().presentationCompactAdaptation(.popover) }
                 }
+                .labelStyle(RoomyLabel())
                 .buttonStyle(.glass)
                 .buttonBorderShape(.capsule)
-                .padding(.horizontal, 16)
-                .padding(.vertical, 10)
+                .padding(.horizontal, compact ? 8 : 16)
+                .padding(.vertical, compact ? 8 : 10)
                 .glassEffect(.regular, in: .capsule)
             }
         }
@@ -41,6 +49,7 @@ struct Composer: View {
                 let selected = index == model.stop
                 Button {
                     withAnimation(.bouncy(duration: 0.25)) { model.stop = index }
+                    if compact { model.panel = .colour }
                 } label: {
                     Circle()
                         .fill(Color(gradient: value))

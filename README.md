@@ -26,6 +26,9 @@ exporting them as images or as code.
 - **Any size.** Device presets from iPhone and iPad to Pro Display XDR, or any width × height.
   A 16 000 × 16 000 PNG takes about four seconds on an M-series Mac.
 - **Seven export formats.** PNG, JPG and TIFF images; SVG, CSS and SwiftUI code; JSON presets.
+- **Collections.** Save your own gradients into named collections in the Saved tab. Built-in
+  presets are never changed: saving one makes a copy. Each saved gradient is a JSON preset file
+  under `Application Support/Kasane/Collections`, so `kasane render --spec` reads it too.
 - **Three colour pickers** in a panel beside the gradient, so the artwork is never covered: OKLCH
   with a gamut disc, a saturation/brightness square, and a hue wheel.
 
@@ -37,6 +40,12 @@ Download `Kasane.zip` from the [latest release](../../releases/latest), unzip it
 `Kasane.app` to Applications. It needs macOS 26 on Apple silicon.
 
 The app is signed with a Developer ID and notarised by Apple, so it opens normally.
+
+The `kasane` command is inside the app: choose **Kasane > Install Command Line Tool…** to link it
+into `/usr/local/bin`.
+
+There is an iPhone and iPad app too, built from the same sources (target `Kasane-iOS`). It is not
+on the App Store; see *Build from source*.
 
 ## Command line
 
@@ -75,6 +84,8 @@ cd apple && xcodegen && open Kasane.xcodeproj       # then build and run in Xcod
 ```
 
 `apple/release.sh` builds a Developer ID-signed, notarised `Kasane.zip`; its header says what it needs.
+`apple/ota.sh` builds the iOS app for your own registered devices and serves it for install over
+Tailscale.
 
 `build-rust.sh` needs the `aarch64-apple-darwin`, `aarch64-apple-ios` and `aarch64-apple-ios-sim`
 Rust targets (`rustup target add …`).
@@ -85,11 +96,12 @@ Rust targets (`rustup target add …`).
 crates/kasane-core   The engine: colour maths, rendering, export, colour and preset data.
                      Optional UniFFI bindings (feature `ffi`).
 crates/kasane-cli    The `kasane` command.
-apple/               The SwiftUI app. It calls the engine through UniFFI for every pixel.
+apple/               The SwiftUI app for macOS, iPhone and iPad. It calls the engine through
+                     UniFFI for every pixel.
 ```
 
-The engine has no knowledge of the app, so the same crate can sit under an iOS app; the build
-script already compiles it for iPhone and the simulator.
+The engine has no knowledge of the app, so the same crate sits under the Mac and iOS apps; the
+build script compiles it for macOS, iPhone and the simulator.
 
 ## Limits
 

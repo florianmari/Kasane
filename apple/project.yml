@@ -4,6 +4,7 @@ options:
   bundleIdPrefix: app.kasane
   deploymentTarget:
     macOS: "26.0"
+    iOS: "26.0"
   createIntermediateGroups: true
 targets:
   Kasane:
@@ -14,6 +15,13 @@ targets:
       - Assets.xcassets
       - path: Generated/kasane_core.swift
         group: Generated
+      # The kasane command. Not in Contents/MacOS: on a case-insensitive disk it would be the app itself.
+      - path: ../target/aarch64-apple-darwin/release/kasane
+        group: Generated
+        buildPhase:
+          copyFiles:
+            destination: wrapper
+            subpath: Contents/Helpers
     dependencies:
       - framework: KasaneCore.xcframework
         embed: false
@@ -23,10 +31,39 @@ targets:
         GENERATE_INFOPLIST_FILE: YES
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.graphics-design
-        MARKETING_VERSION: "0.2.0"
-        CURRENT_PROJECT_VERSION: "2"
+        MARKETING_VERSION: "0.3.0"
+        CURRENT_PROJECT_VERSION: "3"
         # The UniFFI-generated file is written for Swift 5 concurrency rules.
         SWIFT_VERSION: "5.0"
         CODE_SIGN_STYLE: Automatic
         CODE_SIGN_IDENTITY: "-"
         ENABLE_HARDENED_RUNTIME: NO
+  # iPhone and iPad: the same sources; the Mac's side panels become sheets (Sources/Phone.swift).
+  Kasane-iOS:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+      - Assets.xcassets
+      - path: Generated/kasane_core.swift
+        group: Generated
+    dependencies:
+      - framework: KasaneCore.xcframework
+        embed: false
+    settings:
+      base:
+        PRODUCT_NAME: Kasane
+        PRODUCT_BUNDLE_IDENTIFIER: app.kasane.Kasane
+        GENERATE_INFOPLIST_FILE: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        # The share sheet's "Save Image" crashes without this.
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: Kasane saves the gradients you export to your photo library.
+        INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
+        TARGETED_DEVICE_FAMILY: "1,2"
+        MARKETING_VERSION: "0.3.0"
+        CURRENT_PROJECT_VERSION: "3"
+        SWIFT_VERSION: "5.0"
+        CODE_SIGN_STYLE: Automatic

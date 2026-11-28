@@ -10,12 +10,14 @@ cargo run -q --release -p kasane-cli -- render --colors kon,konkikyo,fuji-iro,ak
 cargo run -q --release -p kasane-cli -- render --colors torinoko-iro,tamago-iro,shu-iro \
     --angle 180 --size 512x512 -o "$TMP/sun"
 swift apple/Icon/compose.swift "$TMP/sky/custom-1024x1024.png" "$TMP/sun/custom-512x512.png" "$TMP/icon.png"
+swift apple/Icon/compose.swift "$TMP/sky/custom-1024x1024.png" "$TMP/sun/custom-512x512.png" "$TMP/icon-ios.png" full
 
 rm -rf "$SET"
 mkdir -p "$SET"
 for px in 16 32 64 128 256 512 1024; do
     sips -z $px $px "$TMP/icon.png" --out "$SET/icon-$px.png" >/dev/null
 done
+cp "$TMP/icon-ios.png" "$SET/icon-ios-1024.png"
 cat > "$SET/Contents.json" <<'JSON'
 {
   "images" : [
@@ -28,7 +30,8 @@ cat > "$SET/Contents.json" <<'JSON'
     { "idiom" : "mac", "size" : "256x256", "scale" : "1x", "filename" : "icon-256.png" },
     { "idiom" : "mac", "size" : "256x256", "scale" : "2x", "filename" : "icon-512.png" },
     { "idiom" : "mac", "size" : "512x512", "scale" : "1x", "filename" : "icon-512.png" },
-    { "idiom" : "mac", "size" : "512x512", "scale" : "2x", "filename" : "icon-1024.png" }
+    { "idiom" : "mac", "size" : "512x512", "scale" : "2x", "filename" : "icon-1024.png" },
+    { "idiom" : "universal", "platform" : "ios", "size" : "1024x1024", "filename" : "icon-ios-1024.png" }
   ],
   "info" : { "author" : "xcode", "version" : 1 }
 }

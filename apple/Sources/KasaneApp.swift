@@ -6,17 +6,31 @@ struct KasaneApp: App {
 
     var body: some Scene {
         WindowGroup {
+            #if os(macOS)
             ContentView()
                 .environment(model)
                 .frame(minWidth: 1040, minHeight: 700)
                 .preferredColorScheme(.dark)
+            #else
+            PhoneView()
+                .environment(model)
+                .preferredColorScheme(.dark)
+            #endif
         }
+        #if os(macOS)
         .windowStyle(.hiddenTitleBar)
         .windowBackgroundDragBehavior(.enabled)
         .defaultSize(width: 1320, height: 880)
+        .commands {
+            CommandGroup(after: .appInfo) {
+                Button("Install Command Line Tool…") { CommandLineTool.install() }
+            }
+        }
+        #endif
     }
 }
 
+#if os(macOS)
 struct ContentView: View {
     @Environment(Model.self) private var model
     /// Docked beside the stage. Remembered between launches.
@@ -91,7 +105,6 @@ struct ContentView: View {
     }
 }
 
-#if os(macOS)
 /// Shows the window's close, minimise and zoom buttons only while the sidebar is out.
 private struct WindowLights: NSViewRepresentable {
     let visible: Bool
@@ -128,6 +141,12 @@ private struct WindowLights: NSViewRepresentable {
 
 /// One set of proportions: a shape inside another takes the outer radius minus the inset.
 enum Metrics {
+    /// iPhone and iPad: touch-sized fields.
+    #if os(iOS)
+    static let phone = true
+    #else
+    static let phone = false
+    #endif
     static let window: CGFloat = 18
     static let inset: CGFloat = 8
     static let card: CGFloat = window - inset
@@ -141,8 +160,61 @@ enum Metrics {
     static let arrive = Animation.timingCurve(0.2, 0.8, 0.2, 1, duration: 0.22)
 }
 
+#if os(macOS)
+/// The `kasane` command ships inside the app; this puts it on the PATH.
+enum CommandLineTool {
+    static let link = "/usr/local/bin/kasane"
+
+    @MainActor static func install() {
+        let alert = NSAlert()
+        let tool = Bundle.main.bundleURL.appendingPathComponent("Contents/Helpers/kasane")
+        guard FileManager.default.isExecutableFile(atPath: tool.path) else {
+            alert.messageText = "This copy of Kasane has no command line tool inside it."
+            alert.runModal()
+            return
+        }
+        // /usr/local/bin belongs to root, so macOS asks for an administrator password.
+        let quoted = tool.path.replacingOccurrences(of: "\\", with: "\\\\").replacingOccurrences(of: "\"", with: "\\\"")
+        let source = "do shell script \"mkdir -p /usr/local/bin && ln -sf \" & quoted form of \"\(quoted)\" & \" \(link)\" with administrator privileges"
+        var error: NSDictionary?
+        NSAppleScript(source: source)?.executeAndReturnError(&error)
+        if let error {
+            // -128: the password prompt was cancelled.
+            if error[NSAppleScript.errorNumber] as? Int == -128 { return }
+            alert.alertStyle = .warning
+            alert.messageText = "The command line tool was not installed."
+            alert.informativeText = error[NSAppleScript.errorMessage] as? String ?? ""
+        } else {
+            alert.messageText = "The kasane command is installed."
+            alert.informativeText = "Open Terminal and type kasane --help. It is a link at \(link) to this app, so install again if you move Kasane."
+        }
+        alert.runModal()
+    }
+}
+#endif
+
+extension EnvironmentValues {
+    /// A phone-width window (an iPhone, or an iPad in a narrow split): the side panels become sheets.
+    @Entry var compact = false
+}
+
+/// Drops a button's title when the window is phone-width; VoiceOver still reads it.
+struct RoomyLabel: LabelStyle {
+    @Environment(\.compact) private var narrow
+    /// Set to decide here instead of by the window's width.
+    var iconOnly: Bool?
+
+    func makeBody(configuration: Configuration) -> some View {
+        if iconOnly ?? narrow {
+            Label(configuration).labelStyle(.iconOnly)
+        } else {
+            Label(configuration)
+        }
+    }
+}
+
 /// The window's own surface: frosted desktop, tinted by the gradient being edited.
-private struct Chrome: View {
+struct Chrome: View {
     @Environment(Model.self) private var model
     /// The floating sidebar needs a ground of its own; the docked one shows the window's.
     var solid = false

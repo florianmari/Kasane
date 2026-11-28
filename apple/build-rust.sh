@@ -10,6 +10,9 @@ for target in $TARGETS; do
     cargo build --release -p kasane-core --features ffi --target "$target"
 done
 
+# The command line tool, copied into the Mac app (Kasane > Install Command Line Tool).
+cargo build --release -p kasane-cli --target aarch64-apple-darwin
+
 GEN=apple/Generated
 rm -rf "$GEN" apple/KasaneCore.xcframework
 cargo run --release -p kasane-core --features ffi-bindgen --bin uniffi-bindgen -- \

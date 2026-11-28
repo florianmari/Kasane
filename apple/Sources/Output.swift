@@ -1,13 +1,19 @@
 import SwiftUI
 #if os(macOS)
 import AppKit
+#else
+import UIKit
 #endif
 
 /// Top right of the stage: which canvas, and Export.
 struct OutputButtons: View {
     @Environment(Model.self) private var model
+    @Environment(\.compact) private var compact
     @State private var sizing = false
     @State private var exporting = false
+    @State private var saving = false
+    /// Off when the header is too narrow for the gradient's name and the size's name together.
+    var namesSize = true
 
     var body: some View {
         GlassEffectContainer {
@@ -15,23 +21,34 @@ struct OutputButtons: View {
                 Button { sizing = true } label: {
                     Label {
                         Text(model.sizeTitle)
-                        Text("\(model.size.width) × \(model.size.height)").foregroundStyle(.secondary).monospacedDigit()
+                        if !compact {
+                            Text("\(model.size.width) × \(model.size.height)").foregroundStyle(.secondary).monospacedDigit()
+                        }
                     } icon: {
                         Image(systemName: Model.icon(for: model.sizeName))
                     }
                 }
+                .labelStyle(RoomyLabel(iconOnly: !namesSize))
                 .buttonStyle(.glass)
                 .help("Choose the canvas size")
-                .popover(isPresented: $sizing, arrowEdge: .top) { SizePanel() }
+                .popover(isPresented: $sizing, arrowEdge: .top) { SizePanel().presentationCompactAdaptation(.popover) }
+
+                Button("Save", systemImage: "bookmark") { saving = true }
+                    .labelStyle(RoomyLabel())
+                    .buttonStyle(.glass)
+                    .help("Keep this gradient in a collection")
+                    .popover(isPresented: $saving, arrowEdge: .top) { SavePanel { saving = false }.presentationCompactAdaptation(.popover) }
 
                 Button("Export", systemImage: "square.and.arrow.up") { exporting = true }
+                    .labelStyle(RoomyLabel())
                     .buttonStyle(.glass)
                     .fontWeight(.semibold)
                     .keyboardShortcut("e", modifiers: .command)
                     .help("Export this gradient (⌘E)")
-                    .popover(isPresented: $exporting, arrowEdge: .top) { ExportPanel { exporting = false } }
+                    .popover(isPresented: $exporting, arrowEdge: .top) { ExportPanel { exporting = false }.presentationCompactAdaptation(.popover) }
             }
-            .controlSize(.large)
+            .controlSize(compact ? .regular : .large)
+            .font(compact ? .subheadline : nil)
             .buttonBorderShape(.capsule)
         }
     }
@@ -69,15 +86,26 @@ private struct SizePanel: View {
                 }
                 .buttonStyle(.plain)
                 Spacer()
-                TextField("Width", value: $model.customWidth, format: .number.grouping(.never)).frame(width: 68)
+                field("Width", $model.customWidth)
                 Text("×").foregroundStyle(.secondary)
-                TextField("Height", value: $model.customHeight, format: .number.grouping(.never)).frame(width: 68)
+                field("Height", $model.customHeight)
             }
-            .textFieldStyle(.roundedBorder)
             .onChange(of: [model.customWidth, model.customHeight]) { model.sizeName = "custom" }
             .padding(12)
         }
         .frame(width: 320, height: 440)
+    }
+
+    private func field(_ title: String, _ value: Binding<Int>) -> some View {
+        TextField(title, value: value, format: .number.grouping(.never))
+            // The bordered style is a black box on iOS; this is the quiet capsule the other fields use.
+            .textFieldStyle(.plain)
+            .multilineTextAlignment(.center)
+            #if os(iOS)
+            .keyboardType(.numberPad)
+            #endif
+            .frame(width: 76, height: Metrics.phone ? 34 : 26)
+            .background(.white.opacity(0.1), in: .capsule)
     }
 
     @ViewBuilder private func section(_ title: String, _ sizes: [SizePreset]) -> some View {
@@ -108,10 +136,68 @@ private struct SizePanel: View {
     }
 }
 
+/// Save into a collection: a name, which collection, then Save (or Update for one you opened).
+private struct SavePanel: View {
+    @Environment(Model.self) private var model
+    let close: () -> Void
+    @State private var name = ""
+    /// An existing collection's name, or empty for a new one.
+    @State private var collection = ""
+    @State private var fresh = "My Gradients"
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            Text(model.opened == nil ? "Save to a Collection" : "Saved Gradient").font(.headline)
+            field("Name", $name)
+            Picker("Collection", selection: $collection) {
+                ForEach(model.collections) { Text($0.name).tag($0.name) }
+                Text("New Collection…").tag("")
+            }
+            if collection.isEmpty { field("Collection name", $fresh) }
+            HStack {
+                if model.opened != nil {
+                    Button("Save as New") { saveNew() }.buttonStyle(.glass)
+                }
+                Spacer()
+                Button(model.opened == nil ? "Save" : "Update", systemImage: "bookmark.fill") {
+                    if model.opened == nil { saveNew() } else { model.update(name: name); close() }
+                }
+                .buttonStyle(.glass)
+                .fontWeight(.semibold)
+                .keyboardShortcut(.defaultAction)
+            }
+            .controlSize(.large)
+        }
+        .padding(16)
+        .frame(width: 300)
+        .onAppear {
+            name = model.title
+            collection = model.opened?.deletingLastPathComponent().lastPathComponent ?? model.collections.first?.name ?? ""
+        }
+    }
+
+    private func saveNew() {
+        model.save(name: name, in: collection.isEmpty ? fresh : collection)
+        close()
+    }
+
+    private func field(_ title: String, _ text: Binding<String>) -> some View {
+        TextField(title, text: text)
+            .textFieldStyle(.plain)
+            .padding(.horizontal, 12)
+            .frame(height: Metrics.phone ? 36 : 28)
+            .background(.white.opacity(0.1), in: .capsule)
+    }
+}
+
 /// Export in two choices: the format, then where it goes.
 private struct ExportPanel: View {
     @Environment(Model.self) private var model
     let close: () -> Void
+    #if os(iOS)
+    /// The exported file, on its way to the share sheet.
+    @State private var shared: URL?
+    #endif
 
     private static let formats: [(format: Format, name: String, about: String)] = [
         (.png, "PNG", "Image, full quality"),
@@ -181,30 +267,57 @@ private struct ExportPanel: View {
         }
         .padding(16)
         .frame(width: 340)
-    }
-
-    private func copy() {
-        #if os(macOS)
-        do {
-            let code = try exportCode(spec: model.spec, width: UInt32(model.size.width), height: UInt32(model.size.height), format: model.format)
-            NSPasteboard.general.clearContents()
-            NSPasteboard.general.setString(code, forType: .string)
-            model.status = "Copied as \(model.format.fileExtension.uppercased())"
-        } catch {
-            model.status = "Not copied: \(error.localizedDescription)"
+        #if os(iOS)
+        .sheet(isPresented: Binding(get: { shared != nil }, set: { if !$0 { shared = nil } })) {
+            if let shared { ShareSheet(url: shared) }
         }
         #endif
     }
 
+    private func copy() {
+        do {
+            let code = try exportCode(spec: model.spec, width: UInt32(model.size.width), height: UInt32(model.size.height), format: model.format)
+            #if os(macOS)
+            NSPasteboard.general.clearContents()
+            NSPasteboard.general.setString(code, forType: .string)
+            #else
+            UIPasteboard.general.string = code
+            #endif
+            model.status = "Copied as \(model.format.fileExtension.uppercased())"
+        } catch {
+            model.status = "Not copied: \(error.localizedDescription)"
+        }
+    }
+
     private func save() {
+        let name = "\(model.spec.name)-\(model.size.width)x\(model.size.height).\(model.format.fileExtension)"
         #if os(macOS)
         let panel = NSSavePanel()
-        panel.nameFieldStringValue = "\(model.spec.name)-\(model.size.width)x\(model.size.height).\(model.format.fileExtension)"
+        panel.nameFieldStringValue = name
         panel.canCreateDirectories = true
         close()
         if panel.runModal() == .OK, let url = panel.url {
             model.export(to: url)
         }
+        #else
+        // No save panel here: write a temporary file and hand it to the share sheet (Photos, Files, AirDrop).
+        let url = FileManager.default.temporaryDirectory.appendingPathComponent(name)
+        model.export(to: url) {
+            model.status = ""
+            shared = url
+        }
         #endif
     }
 }
+
+#if os(iOS)
+private struct ShareSheet: UIViewControllerRepresentable {
+    let url: URL
+
+    func makeUIViewController(context: Context) -> UIActivityViewController {
+        UIActivityViewController(activityItems: [url], applicationActivities: nil)
+    }
+
+    func updateUIViewController(_ controller: UIActivityViewController, context: Context) {}
+}
+#endif

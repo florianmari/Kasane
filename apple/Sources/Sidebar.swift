@@ -5,10 +5,15 @@ struct Sidebar: View {
     /// Docked, as opposed to floating over the stage.
     let pinned: Bool
     let toggle: () -> Void
+    @State private var naming = false
+    @State private var newName = ""
+    /// The collection waiting for its delete confirmation.
+    @State private var doomed: Collection?
 
     var body: some View {
         @Bindable var model = model
         VStack(spacing: 8) {
+            #if os(macOS)
             // The traffic lights sit at the start of this band; the button follows them.
             HStack {
                 Button(action: toggle) {
@@ -24,11 +29,14 @@ struct Sidebar: View {
             }
             .padding(.leading, 94)
             .frame(height: Metrics.header)
+            #else
+            Spacer().frame(height: 12)
+            #endif
 
-            GlassSegments(options: [(false, "Presets"), (true, "Colours")], selection: $model.showingColours, fills: true)
+            GlassSegments(options: [(Model.Tab.presets, "Presets"), (.colours, "Colours"), (.saved, "Saved")], selection: $model.tab, fills: true)
                 .padding(.horizontal, Metrics.inset)
 
-            if model.showingColours {
+            if model.tab == .colours {
                 HStack(spacing: 6) {
                     Image(systemName: "magnifyingglass").foregroundStyle(.secondary)
                     TextField("Search \(model.palette.count) colours", text: $model.search).textFieldStyle(.plain)
@@ -42,8 +50,9 @@ struct Sidebar: View {
 
             ScrollView {
                 LazyVStack(spacing: 5) {
-                    ForEach(model.families, id: \.id) { family in
-                        if model.showingColours {
+                    if model.tab == .saved { saved }
+                    ForEach(model.tab == .saved ? [] : model.families, id: \.id) { family in
+                        if model.tab == .colours {
                             let colors = matches(in: family)
                             // While searching, every folder with a match is open.
                             if !colors.isEmpty {
@@ -63,6 +72,40 @@ struct Sidebar: View {
                 .padding(.bottom, 12)
             }
             .scrollIndicators(.never)
+        }
+        .alert("New Collection", isPresented: $naming) {
+            TextField("Name", text: $newName)
+            Button("Create") { model.newCollection(newName) }
+            Button("Cancel", role: .cancel) {}
+        }
+        .confirmationDialog("Delete “\(doomed?.name ?? "")” and the \(doomed?.gradients.count ?? 0) gradients in it?",
+                            isPresented: Binding(get: { doomed != nil }, set: { if !$0 { doomed = nil } }), titleVisibility: .visible) {
+            Button("Delete Collection", role: .destructive) {
+                if let doomed { model.delete(doomed.url) }
+            }
+        }
+    }
+
+    /// Your collections: a folder each, then the row that makes a new one.
+    @ViewBuilder private var saved: some View {
+        if model.collections.isEmpty {
+            Text("Nothing saved yet. Press Save above the gradient to keep it in a collection.")
+                .font(.system(size: 12))
+                .foregroundStyle(.secondary)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding(8)
+        }
+        ForEach(model.collections) { collection in
+            Folder(key: "saved/\(collection.name)", title: collection.name, count: collection.gradients.count, forcedOpen: false, delete: { doomed = collection }) {
+                ForEach(collection.gradients) { SavedRow(saved: $0) }
+            }
+        }
+        RowButton {
+            newName = ""
+            naming = true
+        } label: {
+            Image(systemName: "plus").font(.system(size: 13)).foregroundStyle(Metrics.accent).frame(width: 22)
+            Text("New Collection").font(.system(size: 13))
         }
     }
 
@@ -85,6 +128,7 @@ struct GlassSegments<Value: Hashable>: View {
     /// Inside a bar that is already glass, draw a plain track instead of glass on glass.
     var onGlass = false
     @Namespace private var thumb
+    @Environment(\.compact) private var compact
 
     var body: some View {
         let track = HStack(spacing: 2) {
@@ -96,7 +140,7 @@ struct GlassSegments<Value: Hashable>: View {
                     Text(option.title)
                         .font(.system(size: 12, weight: selected ? .semibold : .regular))
                         .foregroundStyle(.white.opacity(selected ? 1 : 0.7))
-                        .padding(.horizontal, 14)
+                        .padding(.horizontal, fills ? 4 : compact ? 10 : 14)
                         .frame(maxWidth: fills ? .infinity : nil)
                         .frame(height: 26)
                         .background {
@@ -130,6 +174,8 @@ private struct Folder<Rows: View>: View {
     let title: String
     let count: Int
     let forcedOpen: Bool
+    /// Set for your own collections: adds Delete to the folder's menu.
+    var delete: (() -> Void)?
     @ViewBuilder let rows: Rows
 
     var body: some View {
@@ -153,6 +199,9 @@ private struct Folder<Rows: View>: View {
                 .font(.system(size: 11).monospacedDigit())
                 .foregroundStyle(.tertiary)
                 .fixedSize()
+        }
+        .contextMenu {
+            if let delete { Button("Delete Collection…", systemImage: "trash", role: .destructive, action: delete) }
         }
         if open {
             rows
@@ -213,6 +262,32 @@ private struct PresetRow: View {
             Text("\(preset.colors.count)")
                 .font(.system(size: 11).monospacedDigit())
                 .foregroundStyle(.tertiary)
+        }
+    }
+}
+
+private struct SavedRow: View {
+    @Environment(Model.self) private var model
+    let saved: Saved
+
+    var body: some View {
+        RowButton(selected: model.opened == saved.url) {
+            withAnimation(.smooth(duration: 0.3)) { model.open(saved) }
+        } label: {
+            if let thumbnail = saved.thumbnail {
+                Image(decorative: thumbnail, scale: 2)
+                    .resizable()
+                    .frame(width: 40, height: 25)
+                    .clipShape(.rect(cornerRadius: 6, style: .continuous))
+                    .overlay(RoundedRectangle(cornerRadius: 6, style: .continuous).strokeBorder(.white.opacity(0.12)))
+            }
+            Text(saved.spec.name)
+                .font(.system(size: 13))
+                .lineLimit(1)
+            Spacer(minLength: 0)
+        }
+        .contextMenu {
+            Button("Delete", systemImage: "trash", role: .destructive) { model.delete(saved.url) }
         }
     }
 }

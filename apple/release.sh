@@ -16,6 +16,8 @@ TEAM=$(security find-identity -v -p codesigning | sed -n 's/.*"Developer ID Appl
 [ -n "$TEAM" ] || { echo "error: no Developer ID Application certificate in the keychain" >&2; exit 1; }
 
 ./build-rust.sh
+# The bundled kasane command must carry the same signature as the app, or notarisation rejects it.
+codesign --force --options runtime --timestamp --sign "Developer ID Application" ../target/aarch64-apple-darwin/release/kasane
 xcodegen generate
 # Hardened runtime and a secure timestamp are what notarisation requires. A plain `build` also adds
 # the debugging entitlement (get-task-allow), which Apple rejects, so that injection is turned off.

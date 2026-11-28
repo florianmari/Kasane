@@ -59,6 +59,12 @@ pub fn export_code(spec: Spec, width: u32, height: u32, format: Format) -> Resul
     Ok(crate::export::code(&spec, width, height, format)?)
 }
 
+/// Reads a gradient written with the JSON format.
+#[uniffi::export]
+pub fn spec_from_json(json: String) -> Result<Spec, GradientError> {
+    Ok(serde_json::from_str(&json).map_err(|e| e.to_string())?)
+}
+
 #[uniffi::export]
 pub fn all_presets() -> Vec<Spec> {
     crate::presets().to_vec()
@@ -130,7 +136,9 @@ mod tests {
         let spec = all_presets().remove(0);
         assert_eq!(render_rgba(spec.clone(), 8, 4).unwrap().len(), 8 * 4 * 4);
         assert!(render_rgba(spec.clone(), 0, 4).unwrap_err().to_string().contains("1x1"));
-        assert!(export_code(spec, 8, 4, Format::Css).unwrap().contains("gradient("));
+        assert!(export_code(spec.clone(), 8, 4, Format::Css).unwrap().contains("gradient("));
+        assert_eq!(spec_from_json(export_code(spec.clone(), 8, 4, Format::Json).unwrap()).unwrap(), spec);
+        assert!(spec_from_json("{ not json".into()).is_err());
         assert_eq!(color_hex("ai-iro".into()).unwrap(), crate::palette().iter().find(|c| c.id == "ai-iro").unwrap().hex);
         assert!(mono_spec("nope".into()).is_err());
         assert_eq!(all_sizes().len(), crate::sizes::SIZES.len());
